@@ -94,4 +94,4 @@ own copy of the game, which isn't included here.
 
 ## License
 
-[MIT](LICENSE). Queen's Domain and its assets belong to their owners; nothing from the game is distributed here.
+[MIT](LICENSE). Queen's Domain and its assets belong to their owners; no game files are included here.
