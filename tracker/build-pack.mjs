@@ -192,7 +192,13 @@ for (const [title, test] of GROUPS) {
   for (const i of tracked) { const c = itemCode.get(i.name); if (!placedCodes.has(c) && test(i)) { codes.push(c); placedCodes.add(c); } }
   if (codes.length) groupBlocks.push({ type: 'group', header: title, content: { type: 'itemgrid', item_margin: '1,1', item_size: '28,28', rows: rowsOf(codes, 8) } });
 }
-const itemGrid = { type: 'array', orientation: 'vertical', margin: '0,2', content: groupBlocks };
+// two side-by-side columns, split where the heights balance, so the panel fits a normal window height
+const heightOf = b => 24 + b.content.rows.length * 30;
+const totalH = groupBlocks.reduce((t, b) => t + heightOf(b), 0);
+let acc = 0, split = groupBlocks.length;
+for (let i = 0; i < groupBlocks.length; i++) { if (acc + heightOf(groupBlocks[i]) / 2 > totalH / 2) { split = i; break; } acc += heightOf(groupBlocks[i]); }
+const column = blocks => ({ type: 'array', orientation: 'vertical', margin: '0,2', content: blocks });
+const itemGrid = { type: 'array', orientation: 'horizontal', margin: '2,0', content: [column(groupBlocks.slice(0, split)), column(groupBlocks.slice(split))] };
 write('layouts/tracker.json', JSON.stringify({
   tracker_default: { type: 'container', background: '#101218', content: { type: 'dock', dropshadow: true, content: [
     { type: 'dock', dock: 'left', v_alignment: 'stretch', content: [itemGrid] },
