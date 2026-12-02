@@ -12,3 +12,16 @@ __pycache__/
 node_modules/
 .DS_Store
 Thumbs.db
+/overlay/
+/_incoming/
+/bin*/
+/GOALS.md
+/tools/release-check.mjs
+/ue4ss/QDProbe/
+*.whl
+# Scratch and test files
+/docs/GOALS.md
+/randomizer/data/ids.*preview*.json
+/tools/_*.mjs
+*.prev-*
+/ue4ss/test_*.lua
