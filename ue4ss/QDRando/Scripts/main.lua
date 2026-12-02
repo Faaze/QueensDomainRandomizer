@@ -464,7 +464,7 @@ local function make_stand_in(pedestal, path, key, item)
     swap_contents(actor, item)
     pedestal:SetActorHiddenInGame(true)
     pedestal:SetActorEnableCollision(false)
-    stand_ins[path] = { sp = sp, key = key }
+    stand_ins[path] = { sp = sp, key = key, item = item }
     log("stand-in for " .. key .. ": " .. tostring(item.name or item.item))
     return true
 end
@@ -476,6 +476,16 @@ local function report_pedestal(pedestal, key)
     local f = io.open(DATA_DIR .. "pickups.jsonl", "a")
     if f then f:write(line) f:close() end
 end
+local function placed_at(ped)
+    local v = ped.PickupGraphics and ped.PickupGraphics:K2_GetComponentLocation()
+    return v and (math.abs(v.X) + math.abs(v.Y) + math.abs(v.Z)) > 1
+end
+local function on_stand_in_pickup(pickup)   -- pre-hook on every ItemPickup_Base Pickup
+    if not next(stand_in_paths) or not pickup or not pickup:IsValid() then return end
+    local sp = obj_path(pickup)
+    if not stand_in_paths[sp] then return end
+    for _, s in pairs(stand_ins) do if s.sp == sp then s.taken = true end end
+end
 local function stand_in_tick()
     if not rando_on() then return end
     -- stand-ins taken or left behind by an unloaded level
@@ -484,13 +494,17 @@ local function stand_in_tick()
         if not ped then
             if act then pcall(function() act:K2_DestroyActor() end) end
             stand_ins[path] = nil; stand_in_paths[s.sp] = nil
-        elseif not act or act.bHidden == true then
+        elseif s.taken or (act and act.bHidden == true) then
             local okS, errS = pcall(function() ped["Save Data Index to World Save"](ped, 0, 1) end)
             if not okS then log("stand-in: pedestal not saved as taken: " .. tostring(errS)) end
             pcall(function() ped.Acquired = true end)
             pcall(report_pedestal, ped, s.key)
             log("stand-in taken: " .. s.key)
             stand_ins[path] = nil; stand_in_paths[s.sp] = nil
+        elseif not act then
+            -- gone without being picked up (a level or save reload): make it again later
+            stand_ins[path] = nil; stand_in_paths[s.sp] = nil
+            pending_stand_ins[path] = { key = s.key, item = s.item }
         end
     end
     -- at most one new stand-in per tick, only near the player
@@ -501,7 +515,7 @@ local function stand_in_tick()
         local ped = find(path)
         if not ped then pending_stand_ins[path] = nil             -- unloaded: NotifyOnNewObject queues it again
         elseif ped.Acquired == true or stand_ins[path] then pending_stand_ins[path] = nil
-        elseif dist(p, pos_of(ped)) < STAND_IN_RANGE then
+        elseif placed_at(ped) and dist(p, pos_of(ped)) < STAND_IN_RANGE then
             pending_stand_ins[path] = nil
             local ok, err = pcall(make_stand_in, ped, path, w.key, w.item)
             if not ok then log("stand-in failed at " .. w.key .. ": " .. tostring(err)) end
@@ -774,7 +788,7 @@ local HOOKS = {
       pre = function(self, noRewards) if not (noRewards and noRewards:get() == true) then on_kill(self:get()) end end },
     { fn = "/Game/Items/Upgrades/SharedContent/Food_Pedestal_Base.Food_Pedestal_Base_C:Pickup",
       pre = function(self) on_pedestal_pickup(self:get()) end },
-    { fn = "/Game/Blueprints/ItemPickup_Base.ItemPickup_Base_C:Pickup", pre = function(self) on_any_pickup(self:get()) end },
+    { fn = "/Game/Blueprints/ItemPickup_Base.ItemPickup_Base_C:Pickup", pre = function(self) local o = self:get(); on_stand_in_pickup(o); on_any_pickup(o) end },
     { fn = "/Game/Items/Upgrades/SharedContent/Food_Pickup_Base.Food_Pickup_Base_C:Pickup", pre = function(self) on_any_pickup(self:get()) end },
     { fn = "/Game/Items/KeyItems/Mealticket/mealticket_BP.mealticket_BP_C:Pickup", pre = function(self) on_any_pickup(self:get()) end },
     { fn = "/Game/NPCs/NPC_MultiReward_Base.NPC_MultiReward_Base_C:SetUpReward",
