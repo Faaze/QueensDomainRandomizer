@@ -1,0 +1,89 @@
+{
+ "about": "Hand-entered traversal links for reach.mjs: lifts, elevators, ladders, lever/one-way doors, teleporters. a = from, b = to (game cm). twoWay=false means only a->b (e.g. a door that only opens from one side until its lever is pulled). Learned lifts from the position trace live in connectors.learned.json (tools/learn-links.mjs).",
+ "links": [
+  {
+   "id": "crypt-lift-top-door",
+   "kind": "lever-door",
+   "a": [
+    150,
+    -1650,
+    801
+   ],
+   "b": [
+    300,
+    -1800,
+    775
+   ],
+   "twoWay": false,
+   "note": "Lever at the top of the crypt elevator opens a door out to an already-visited area. One-way: from outside you can't get in until it's opened from the inside."
+  },
+  {
+   "id": "aw-tp-hut-1-2",
+   "kind": "teleport",
+   "a": [
+    -49165,
+    5428,
+    -32723
+   ],
+   "b": [
+    -36300,
+    -3510,
+    -38703
+   ],
+   "twoWay": true,
+   "note": "Ancient World teleport huts (OW_TP_Building_1 <-> _2): walking through a hut's hall sends you to the next hut in the ring 1-2-3-4 (left/right hall = either neighbour). Hut 1 east of Ossi's Lab, hut 2 south (shutter opened by lever OW_Lever_00_BP4). Positions from the player trace 2026-11-30."
+  },
+  {
+   "id": "aw-tp-hut-2-3",
+   "kind": "teleport",
+   "a": [
+    -36300,
+    -3510,
+    -38703
+   ],
+   "b": [
+    -28080,
+    29075,
+    -39471
+   ],
+   "twoWay": true,
+   "note": "Ancient World teleport huts (OW_TP_Building_2 <-> _3): walking through a hut's hall sends you to the next hut in the ring 1-2-3-4 (left/right hall = either neighbour). Hut 2 south (shutter opened by lever OW_Lever_00_BP4), hut 3 by the Overlook (shutter opened by lever OW_Lever_00_BP2). Positions from the player trace 2026-11-30."
+  },
+  {
+   "id": "aw-tp-hut-3-4",
+   "kind": "teleport",
+   "a": [
+    -28080,
+    29075,
+    -39471
+   ],
+   "b": [
+    -43250,
+    63870,
+    -35775
+   ],
+   "twoWay": true,
+   "note": "Ancient World teleport huts (OW_TP_Building_3 <-> _4): walking through a hut's hall sends you to the next hut in the ring 1-2-3-4 (left/right hall = either neighbour). Hut 3 by the Overlook (shutter opened by lever OW_Lever_00_BP2), hut 4 by the Scrap Yard. Positions from the player trace 2026-11-30."
+  },
+  {
+   "id": "aw-tp-hut-4-1",
+   "kind": "teleport",
+   "a": [
+    -43250,
+    63870,
+    -35775
+   ],
+   "b": [
+    -49165,
+    5428,
+    -32723
+   ],
+   "twoWay": true,
+   "note": "Ancient World teleport huts (OW_TP_Building_4 <-> _1): walking through a hut's hall sends you to the next hut in the ring 1-2-3-4 (left/right hall = either neighbour). Hut 4 by the Scrap Yard, hut 1 east of Ossi's Lab. Positions from the player trace 2026-11-30."
+  }
+ ],
+ "rules": [
+  "Lifts/elevators: one-way from their starting end (where the car waits when the level loads) until ridden once; then two-way. Logic treats them as one-way.",
+  "Lever doors: one-way from the lever side; after opening, two-way (shortcut)."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "generated": "2026-11-26T00:53:13.586Z",
+  "links": [
+    {
+      "id": "learned-lift-1",
+      "kind": "lift",
+      "a": [
+        143,
+        -1495,
+        -1279
+      ],
+      "b": [
+        88,
+        -1560,
+        801
+      ],
+      "twoWay": false,
+      "note": "first ridden up 2026-11-26T00:43:21Z; seen ×1. One-way for logic: usable from the other end only after this ride"
+    }
+  ]
+}

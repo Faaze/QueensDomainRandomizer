@@ -1,0 +1,4411 @@
+{
+ "notes": "Auto-drafted 2026-11-25 from loaded spawners; categories are proposals for review. modes = EnemyBehaviourMode counts across spawners (Trap0-3 = per-enemy ambush styles). Looker family = wall-mounted eye flowers (user). drop_is_location: unique non-respawning enemies whose drop becomes a randomized check.",
+ "enemies": {
+  "AggroLizard_Berserk": {
+   "family": "AggroLizard_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 600.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "AggroLizard_Berserk_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "AggroLizard_Iron": {
+   "family": "AggroLizard_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 980.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "AggroLizard_IronSkin_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Ballooner_Big_Data": {
+   "family": "Ballooner_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 2450.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "Ballooner_Big_Spawner_C"
+   ],
+   "needs_flag": [
+    "BigBalloonerDead"
+   ],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Ballooner_Default_Data": {
+   "family": "Ballooner_Base",
+   "flying_base": false,
+   "count": 12,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 12
+   },
+   "levels": [
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "Ballooner_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Barnacle_Default_Data": {
+   "family": "Barnacle_Base",
+   "flying_base": false,
+   "count": 18,
+   "hp": 40.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 18
+   },
+   "levels": [
+    "200_AQ",
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "Barnacle_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "water",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Barnacle_Disease_Data": {
+   "family": "Barnacle_Base",
+   "flying_base": false,
+   "count": 6,
+   "hp": 250.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 6
+   },
+   "levels": [
+    "750_SZ_MAUS2"
+   ],
+   "spawner_classes": [
+    "Barnacle_Disease_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "water",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Bat_00_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 13,
+   "hp": 120.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 5,
+    "Trap0": 8
+   },
+   "levels": [
+    "400_MAUS_entrance",
+    "420_MAUS_mid",
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Bat_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Bat_SZ_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 10,
+   "hp": 250.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 10
+   },
+   "levels": [
+    "720_SZ_LIB",
+    "740_SZ_Prison"
+   ],
+   "spawner_classes": [
+    "Bat_SZ_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "BigBat_00_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 1,
+   "hp": 1200.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "BigBat_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "BloodPoolDuo_Group": {
+   "family": "BloodPool_FakeEnemy",
+   "flying_base": false,
+   "count": 1,
+   "hp": 3500.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "NoAI": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "BloodPool_EnemySpawner_C"
+   ],
+   "needs_flag": [
+    "BloodDuoDefeated"
+   ],
+   "category": "scripted",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "BombLizard_Data": {
+   "family": "Default_Lizer_01",
+   "flying_base": false,
+   "count": 9,
+   "hp": 300.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 9
+   },
+   "levels": [
+    "740_SZ_Prison"
+   ],
+   "spawner_classes": [
+    "BombLizard_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "BoneMachine_Data": {
+   "family": "BoneMachine",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1800.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "BoneMachine_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Boner_Black_Berserker_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 14,
+   "hp": 440.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 9,
+    "Trap0": 5
+   },
+   "levels": [
+    "100_GR",
+    "740_SZ_Prison",
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Boner_Black_Berserker_Spawner_C"
+   ],
+   "needs_flag": [
+    "WitchSkeletonKilled"
+   ],
+   "category": "ground_melee",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Boner_Black_Dominator_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 8,
+   "hp": 260.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 6,
+    "Trap0": 2
+   },
+   "levels": [
+    "740_SZ_Prison",
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Boner_Black_Dominator_Spawner_C"
+   ],
+   "needs_flag": [
+    "WitchSkeletonKilled"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Boner_Black_Gunner_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 14,
+   "hp": 220.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 12,
+    "Trap0": 2
+   },
+   "levels": [
+    "740_SZ_Prison",
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Boner_Black_Gunner_Spawner_C"
+   ],
+   "needs_flag": [
+    "WitchSkeletonKilled"
+   ],
+   "category": "ground_ranged",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Boner_Black_Mage_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 3200.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "Trap3": 1
+   },
+   "levels": [
+    "740_SZ_Prison"
+   ],
+   "spawner_classes": [
+    "Boner_Black_Mage_Spawner_C"
+   ],
+   "needs_flag": [
+    "WitchSkeletonKilled"
+   ],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Boner_ExecutionerMiniboss_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 900.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "ExecutionerMiniboss_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Boner_Gray_Archer_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 14,
+   "hp": 85.0,
+   "boss_flag": false,
+   "max_kill": 3,
+   "modes": {
+    "Default": 7,
+    "Trap0": 5,
+    "Trap1": 2
+   },
+   "levels": [
+    "100_GR",
+    "200_AQ",
+    "400_MAUS_entrance",
+    "420_MAUS_mid",
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Boner_Gray_Archer_Spawner_C",
+    "Boner_Trap_Standard_Fighter_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_ranged",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Boner_Gray_DualSword_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 11,
+   "hp": 250.0,
+   "boss_flag": false,
+   "max_kill": 2,
+   "modes": {
+    "Default": 4,
+    "Trap0": 4,
+    "Trap1": 3
+   },
+   "levels": [
+    "100_GR",
+    "200_AQ",
+    "400_MAUS_entrance",
+    "420_MAUS_mid",
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Boner_Gray_DualSword_Spawner_C",
+    "Boner_Trap_Standard_Fighter_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Boner_Gray_HalberdSheild_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 7,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 2,
+    "Trap0": 2,
+    "Trap1": 2,
+    "Trap2": 1
+   },
+   "levels": [
+    "100_GR",
+    "200_AQ",
+    "420_MAUS_mid",
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Boner_Gray_Halberd_Spawner_C",
+    "Boner_Trap_Standard_Fighter_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Boner_Shrineboss_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 260.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "100_GR"
+   ],
+   "spawner_classes": [
+    "Boner_ShrineBoss_Spawner_C"
+   ],
+   "needs_flag": [
+    "ShrineBossKilled"
+   ],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Boner_Shrineboss_Grave_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1333.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "100_GR"
+   ],
+   "spawner_classes": [
+    "Boner_Shrineboss_Demo_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Boner_Standard_Arbelist_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 16,
+   "hp": 70.0,
+   "boss_flag": false,
+   "max_kill": 2,
+   "modes": {
+    "Default": 9,
+    "Trap0": 7
+   },
+   "levels": [
+    "200_AQ",
+    "210_AQ_underground",
+    "300_LIB",
+    "710_SZ_AQ"
+   ],
+   "spawner_classes": [
+    "Boner_Standard_Arbelist_Spawner_C",
+    "Boner_Standard_Fighter_Spawner_C",
+    "Boner_Standard_Spear_Spawner_C",
+    "Boner_Trap_Standard_Fighter_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_ranged",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Boner_Standard_Fighter_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 38,
+   "hp": 100.0,
+   "boss_flag": false,
+   "max_kill": 2,
+   "modes": {
+    "Default": 8,
+    "Trap0": 30
+   },
+   "levels": [
+    "125_GR_CubeHall",
+    "200_AQ",
+    "210_AQ_underground",
+    "300_LIB",
+    "710_SZ_AQ"
+   ],
+   "spawner_classes": [
+    "Boner_Standard_Arbelist_Spawner_C",
+    "Boner_Standard_Fighter_Spawner_C",
+    "Boner_Standard_Spear_Spawner_C",
+    "Boner_Trap_Standard_Fighter_Spawner_C"
+   ],
+   "needs_flag": [
+    "AquaRuinsCockerMiniboss"
+   ],
+   "category": "ground_melee",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Boner_Standard_Spear_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 19,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 2,
+   "modes": {
+    "Default": 7,
+    "Trap0": 12
+   },
+   "levels": [
+    "200_AQ",
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "Boner_Standard_Fighter_Spawner_C",
+    "Boner_Standard_Spear_Spawner_C",
+    "Boner_Trap_Standard_Fighter_Spawner_C"
+   ],
+   "needs_flag": [
+    "AquaRuinsCockerMiniboss"
+   ],
+   "category": "ground_melee",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Boner_Stone_Archer_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 14,
+   "hp": 356.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap2": 14
+   },
+   "levels": [
+    "790_SG"
+   ],
+   "spawner_classes": [
+    "Stoner_Boner_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "disguised",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "BookBug_Albino_Data": {
+   "family": "BookBug_base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 900.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap2": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "BookBug_Albino_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "BookBug_Base_Data": {
+   "family": "BookBug_base",
+   "flying_base": false,
+   "count": 5,
+   "hp": 140.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 1,
+    "Trap2": 4
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "BookBug_Big_Spawner_C"
+   ],
+   "needs_flag": [
+    "NecroWall02Destroyed"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "BookBug_Magic_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 9,
+   "hp": 30.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 4,
+    "Trap2": 5
+   },
+   "levels": [
+    "300_LIB",
+    "320_LIB_basement"
+   ],
+   "spawner_classes": [
+    "BookBug_Magic_Spawner_C"
+   ],
+   "needs_flag": [
+    "NecroWall00Destroyed"
+   ],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "BookBug_Magic_SZ_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 14,
+   "hp": 300.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 6,
+    "Trap2": 8
+   },
+   "levels": [
+    "760_SZ_AUT"
+   ],
+   "spawner_classes": [
+    "BookBug_Magic_SZ_Spawner_C"
+   ],
+   "needs_flag": [
+    "DekanimaEventState"
+   ],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "BookBug_Popcorn_Data": {
+   "family": "BookBug_base",
+   "flying_base": false,
+   "count": 67,
+   "hp": 40.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 11,
+    "Trap0": 56
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "BookBug_Small_Spawner_C"
+   ],
+   "needs_flag": [
+    "NecroWall00Destroyed",
+    "NecroWall02Destroyed"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "BookBug_SZ_Data": {
+   "family": "BookBug_base",
+   "flying_base": false,
+   "count": 29,
+   "hp": 200.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 9,
+    "Trap0": 17,
+    "Trap2": 3
+   },
+   "levels": [
+    "760_SZ_AUT"
+   ],
+   "spawner_classes": [
+    "BookBug_SZ_Spawner_C"
+   ],
+   "needs_flag": [
+    "DekanimaEventState"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Chickilus_Base_Data": {
+   "family": "Chickilus_Base",
+   "flying_base": false,
+   "count": 12,
+   "hp": 466.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 12
+   },
+   "levels": [
+    "200_AQ",
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "Chickilus_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Chickilus_Miniboss_Data": {
+   "family": "Chickilus_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1336.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "Chickilus_Miniboss_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Cocker_Base_Data": {
+   "family": "Cocker_Base",
+   "flying_base": false,
+   "count": 15,
+   "hp": 30.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 15
+   },
+   "levels": [
+    "100_GR",
+    "110_GR_dungeon"
+   ],
+   "spawner_classes": [
+    "Cocker_Regular_Spawner_C"
+   ],
+   "needs_flag": [
+    "Knight_00_CampState"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Cocker_Boss_00": {
+   "family": "Cocker_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 200.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "EnemySpawner_C"
+   ],
+   "needs_flag": [],
+   "category": "progression_guard?",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Cocker_Sick_Data": {
+   "family": "Cocker_Base",
+   "flying_base": false,
+   "count": 10,
+   "hp": 100.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 10
+   },
+   "levels": [
+    "710_SZ_AQ",
+    "740_SZ_Prison"
+   ],
+   "spawner_classes": [
+    "Cocker_Sick_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Crawler_Base_Data": {
+   "family": "Crawler_Base",
+   "flying_base": false,
+   "count": 14,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 13,
+    "NoAI": 1
+   },
+   "levels": [
+    "300_LIB",
+    "320_LIB_basement"
+   ],
+   "spawner_classes": [
+    "Crawler_NoCandles_Spawner_C"
+   ],
+   "needs_flag": [
+    "NecroWall01Destroyed"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Crawler_Candles_Data": {
+   "family": "Crawler_Base",
+   "flying_base": false,
+   "count": 21,
+   "hp": 175.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 20,
+    "NoAI": 1
+   },
+   "levels": [
+    "210_AQ_underground",
+    "300_LIB",
+    "320_LIB_basement"
+   ],
+   "spawner_classes": [
+    "Crawler_Candles_Spawner_C"
+   ],
+   "needs_flag": [
+    "AQR_OpenedDarkCave",
+    "Knight_Budaen_State",
+    "NecroWall01Destroyed",
+    "NecroWall04Destroyed"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Crawler_Rotten_Candles_Data": {
+   "family": "Crawler_Base",
+   "flying_base": false,
+   "count": 8,
+   "hp": 220.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 8
+   },
+   "levels": [
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Crawler_Candles_Rotten_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Crawler_Rotten_Data": {
+   "family": "Crawler_Base",
+   "flying_base": false,
+   "count": 29,
+   "hp": 440.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 29
+   },
+   "levels": [
+    "710_SZ_AQ",
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Crawler_Rotten_NoCandles_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Crawler_Stone_Data": {
+   "family": "Crawler_Base",
+   "flying_base": false,
+   "count": 7,
+   "hp": 415.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap1": 7
+   },
+   "levels": [
+    "790_SG"
+   ],
+   "spawner_classes": [
+    "Crawler_Stone_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "disguised",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Cuttledog_Base_Data": {
+   "family": "Cuttledog_Base",
+   "flying_base": false,
+   "count": 12,
+   "hp": 220.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 12
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "Cuttledog_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Cuttledog_Miniboss_Data": {
+   "family": "Cuttledog_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 773.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "Cuttledog_Miniboss_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "DemonSpider_Data": {
+   "family": "DemonSpider",
+   "flying_base": false,
+   "count": 1,
+   "hp": 2300.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Trap1": 1
+   },
+   "levels": [
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "DemonSpider_Spawner_C"
+   ],
+   "needs_flag": [
+    "DemonBossesKilled"
+   ],
+   "category": "boss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Dragonfly_Base": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 21,
+   "hp": 25.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 21
+   },
+   "levels": [
+    "100_GR",
+    "110_GR_dungeon"
+   ],
+   "spawner_classes": [
+    "Dragonfly_Spawner_C"
+   ],
+   "needs_flag": [
+    "Knight_00_CampState"
+   ],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Dragonfly_Strong": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 15,
+   "hp": 105.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 15
+   },
+   "levels": [
+    "200_AQ",
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "Dragonfly_Strong_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Dragonfly_Swamp": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 15,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 15
+   },
+   "levels": [
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "Dragonfly_Swamp_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "DrillRobot_Base_Data": {
+   "family": "DrillRobot_Base",
+   "flying_base": false,
+   "count": 15,
+   "hp": 620.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 10,
+    "Trap0": 5
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "DrillRobot_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "DrillRobot_Brass_Data": {
+   "family": "DrillRobot_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1800.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "310_LIB_exterior"
+   ],
+   "spawner_classes": [
+    "DrillRobot_Brass_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "DrillRobot_Miniboss_Data": {
+   "family": "DrillRobot_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1300.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "DrillRobot_Miniboss_Spawner_C"
+   ],
+   "needs_flag": [
+    "BlackRobotsDefeated"
+   ],
+   "category": "miniboss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "DrillRobot_Rusted_Data": {
+   "family": "DrillRobot_Base",
+   "flying_base": false,
+   "count": 34,
+   "hp": 428.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 25,
+    "Trap0": 2,
+    "Trap1": 7
+   },
+   "levels": [
+    "500_AUT",
+    "510_AUT_droptunnel",
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "DrillRobot_Rusted_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Fated_Wheeler_Data": {
+   "family": "Wheeler_Base",
+   "flying_base": false,
+   "count": 7,
+   "hp": 415.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 7
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "Fated_Wheeler_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Fated_Wheeler_Miniboss_Data": {
+   "family": "Wheeler_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1700.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Trap2": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "Fated_Wheeler_MinibossSpawner_C"
+   ],
+   "needs_flag": [
+    "RoyalDuoDefeated"
+   ],
+   "category": "miniboss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "FishWifeEvil_Data": {
+   "family": "FishWifeEvil",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1300.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "NoAI": 1
+   },
+   "levels": [
+    "775_JigekiTemple"
+   ],
+   "spawner_classes": [
+    "FishWifeEvil_Spawner_C"
+   ],
+   "needs_flag": [
+    "EvilFishWifeDefeated"
+   ],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Fisher_01_Data": {
+   "family": "Fisher_base",
+   "flying_base": false,
+   "count": 23,
+   "hp": 30.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 16,
+    "NoAI": 7
+   },
+   "levels": [
+    "200_AQ",
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "Fisher_Small_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "water",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Fisher_01_Sticky_Data": {
+   "family": "Fisher_base",
+   "flying_base": false,
+   "count": 9,
+   "hp": 240.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 9
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Fisher_Sticky_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "water",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Fisher_02_MP_Data": {
+   "family": "Fisher_base",
+   "flying_base": false,
+   "count": 22,
+   "hp": 280.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 22
+   },
+   "levels": [
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "Fisher_02_MP_Spawner_C"
+   ],
+   "needs_flag": [
+    "Jigeki_CurseFountain_0",
+    "Jigeki_CurseFountain_2",
+    "Jigeki_CurseFountain_3",
+    "Jigeki_CurseFountain_4"
+   ],
+   "category": "water",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Fisher_Autumn_Data": {
+   "family": "Fisher_base",
+   "flying_base": false,
+   "count": 23,
+   "hp": 200.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 18,
+    "NoAI": 5
+   },
+   "levels": [
+    "500_AUT",
+    "510_AUT_droptunnel"
+   ],
+   "spawner_classes": [
+    "Fisher_Autumn_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "water",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Fisher_SZ_Miniboss_Data": {
+   "family": "Fisher_base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 700.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Fisher_SZ_Miniboss_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Fisher_base_Data": {
+   "family": "Fisher_base",
+   "flying_base": false,
+   "count": 35,
+   "hp": 70.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 35
+   },
+   "levels": [
+    "100_GR",
+    "200_AQ",
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "Fisher_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "water",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Fishman_NonPoison_Data": {
+   "family": "FishManer_Base",
+   "flying_base": false,
+   "count": 19,
+   "hp": 112.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 13,
+    "Trap0": 6
+   },
+   "levels": [
+    "200_AQ",
+    "210_AQ_underground",
+    "740_SZ_Prison"
+   ],
+   "spawner_classes": [
+    "FishManerSpawner_Base_C",
+    "FishManer_NoElement_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Fishman_Weaken_Data": {
+   "family": "FishManer_Base",
+   "flying_base": false,
+   "count": 15,
+   "hp": 300.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 15
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "FishManer_Weaken_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Fishmaner_Boss_00_Data": {
+   "family": "FishManer_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 250.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "FishManerSpawner_Base_C"
+   ],
+   "needs_flag": [],
+   "category": "progression_guard?",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "FlyingManta_Blood_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 2,
+   "hp": 200.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 1,
+    "Trap1": 1
+   },
+   "levels": [
+    "740_SZ_Prison",
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Des_FlyingManta_Blood_Spawner_C",
+    "FlyingManta_Blood_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "FlyingManta_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 15,
+   "hp": 415.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 15
+   },
+   "levels": [
+    "760_Dekanima"
+   ],
+   "spawner_classes": [
+    "FlyingManta_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "FlyingManta_castle_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 17,
+   "hp": 300.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 17
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "FlyingManta_Castle_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "FlyingRobot_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 14,
+   "hp": 290.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 10,
+    "Trap3": 4
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "FlyingRobot_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "FlyingRobot_Rusted_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 32,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 23,
+    "Trap1": 6,
+    "Trap2": 3
+   },
+   "levels": [
+    "500_AUT",
+    "510_AUT_droptunnel"
+   ],
+   "spawner_classes": [
+    "FlyingRobot_Rusted_Add_Spawner_C",
+    "FlyingRobot_Rusted_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "flying",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Gargler_Crossbow_Data": {
+   "family": "Gargler_Base",
+   "flying_base": false,
+   "count": 15,
+   "hp": 125.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 1,
+    "Trap0": 11,
+    "Trap1": 3
+   },
+   "levels": [
+    "300_LIB",
+    "320_LIB_basement"
+   ],
+   "spawner_classes": [
+    "Gargler_Crossbow_Spawner_C",
+    "Gargler_Halberd_Spawner_C"
+   ],
+   "needs_flag": [
+    "Knight_Budaen_State",
+    "NecroWall01Destroyed"
+   ],
+   "category": "ground_ranged",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Gargler_GraveWarden_Data": {
+   "family": "Gargler_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1500.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Gargler_GraveWarden_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Gargler_Halberd_Data": {
+   "family": "Gargler_Base",
+   "flying_base": false,
+   "count": 15,
+   "hp": 185.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 2,
+    "Trap0": 11,
+    "Trap1": 2
+   },
+   "levels": [
+    "300_LIB",
+    "320_LIB_basement"
+   ],
+   "spawner_classes": [
+    "Gargler_Crossbow_Spawner_C",
+    "Gargler_Halberd_Spawner_C"
+   ],
+   "needs_flag": [
+    "Knight_Budaen_State",
+    "NecroWall01Destroyed"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "GiantFish_Data": {
+   "family": "GiantFish_Enemy",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1800.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "GiantFish_Spawner_BP_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Golem_Autumn_Data": {
+   "family": "Golem_Base",
+   "flying_base": false,
+   "count": 11,
+   "hp": 200.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap0": 11
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "AutumnGolem_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Golem_Default_Data": {
+   "family": "Golem_Base",
+   "flying_base": false,
+   "count": 12,
+   "hp": 500.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 4,
+    "NoAI": 2,
+    "Trap0": 6
+   },
+   "levels": [
+    "400_MAUS_entrance",
+    "420_MAUS_mid",
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Golem_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Golem_Mossy_Data": {
+   "family": "Golem_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 650.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "100_GR"
+   ],
+   "spawner_classes": [
+    "Golem_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Golem_Obsidian_Data": {
+   "family": "Golem_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1336.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "740_SZ_Prison"
+   ],
+   "spawner_classes": [
+    "Golem_Obsidian_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Golem_Tree_Data": {
+   "family": "Golem_Base",
+   "flying_base": false,
+   "count": 14,
+   "hp": 857.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 6,
+    "Trap0": 2,
+    "Trap1": 1,
+    "Trap2": 5
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Golem_Tree_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Golem_WhiteTree_Data": {
+   "family": "Golem_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1200.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap1": 1
+   },
+   "levels": [
+    "120_GR_goldenroom"
+   ],
+   "spawner_classes": [
+    "Golem_WhiteTree_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "GreenDragon_Data": {
+   "family": "Dragon_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 3500.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "GreenDragon_Spawner_C"
+   ],
+   "needs_flag": [
+    "DragonLordDead"
+   ],
+   "category": "boss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Guardian_Fishman_Data": {
+   "family": "FishManer_Base",
+   "flying_base": false,
+   "count": 12,
+   "hp": 300.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 6,
+    "Trap1": 4,
+    "Trap2": 2
+   },
+   "levels": [
+    "200_AQ",
+    "775_JigekiTemple"
+   ],
+   "spawner_classes": [
+    "Guardian_Fishman_Spawner_C"
+   ],
+   "needs_flag": [
+    "EvilFishWifeDefeated"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "HellSlime_CA_Data": {
+   "family": "HellslimeA",
+   "flying_base": false,
+   "count": 12,
+   "hp": 380.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 12
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "HellSlime_CA_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "HellSlime_Disease_Data": {
+   "family": "Hellslime_Disease",
+   "flying_base": false,
+   "count": 1,
+   "hp": 100.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "HellSlime_Disease_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "HellSlime_Sticky_Data": {
+   "family": "Slimer_base",
+   "flying_base": false,
+   "count": 9,
+   "hp": 415.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 9
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "HellSlime_Sticky_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "HellSlime_base_Data": {
+   "family": "Slimer_base",
+   "flying_base": false,
+   "count": 22,
+   "hp": 260.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 22
+   },
+   "levels": [
+    "720_SZ_LIB",
+    "740_SZ_Prison"
+   ],
+   "spawner_classes": [
+    "HellSlime_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Hellbat_Data": {
+   "family": "FlyingEnemyBase",
+   "flying_base": true,
+   "count": 1,
+   "hp": 940.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Hellbat_Spawner_C"
+   ],
+   "needs_flag": [
+    "DemonBossesKilled"
+   ],
+   "category": "boss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "JosamiBloodLord_Gun_Data": {
+   "family": "JosamiLord",
+   "flying_base": false,
+   "count": 1,
+   "hp": 5000.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Trap1": 1
+   },
+   "levels": [
+    "740_SZ_Prison"
+   ],
+   "spawner_classes": [
+    "JosamiBloodLord_Gun_Spawner_C"
+   ],
+   "needs_flag": [
+    "RedLordsDead"
+   ],
+   "category": "boss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "JosamiBloodLord_Sword_Data": {
+   "family": "JosamiLord",
+   "flying_base": false,
+   "count": 1,
+   "hp": 6000.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "740_SZ_Prison"
+   ],
+   "spawner_classes": [
+    "JosamiBloodLord_Sword_Spawner_C"
+   ],
+   "needs_flag": [
+    "RedLordsDead"
+   ],
+   "category": "boss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "JosamiKnight_Axe_Data": {
+   "family": "JosamiKnight_Base",
+   "flying_base": false,
+   "count": 13,
+   "hp": 620.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 13
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "JosamiKnight_Axe_Spawner_C"
+   ],
+   "needs_flag": [
+    "Josami_Alert_Active"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "JosamiKnight_Axe_Des_Data": {
+   "family": "JosamiKnight_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 420.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap3": 1
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "JosamiKnight_Axe_Des_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "JosamiKnight_Gun_Data": {
+   "family": "JosamiKnight_Base",
+   "flying_base": false,
+   "count": 10,
+   "hp": 300.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 10
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "JosamiKnight_Gun_Spawner_C"
+   ],
+   "needs_flag": [
+    "Josami_Alert_Active"
+   ],
+   "category": "ground_ranged",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "JosamiKnight_Gun_Des_Data": {
+   "family": "JosamiKnight_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 300.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap3": 1
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "JosamiKnight_Gun_Des_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_ranged",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "JosamiKnight_Mace_Data": {
+   "family": "JosamiKnight_Base",
+   "flying_base": false,
+   "count": 14,
+   "hp": 700.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 14
+   },
+   "levels": [
+    "600_Castle",
+    "700_SZ_GR",
+    "710_SZ_AQ",
+    "740_SZ_Prison",
+    "750_SZ_MAUS2",
+    "770_SZ_Swamp",
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "JosamiKnight_mace_Spawner_C"
+   ],
+   "needs_flag": [
+    "Josami_Alert_Active"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "JosamiKnight_Mace_Des_Data": {
+   "family": "JosamiKnight_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 350.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap3": 1
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "JosamiKnight_mace_Des_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "JosamiKnight_Spear_Data": {
+   "family": "JosamiKnight_Base",
+   "flying_base": false,
+   "count": 18,
+   "hp": 909.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 17,
+    "NoAI": 1
+   },
+   "levels": [
+    "600_Castle",
+    "700_SZ_GR",
+    "710_SZ_AQ",
+    "740_SZ_Prison",
+    "750_SZ_MAUS2",
+    "770_SZ_Swamp",
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "JosamiKnight_Spear_Spawner_C"
+   ],
+   "needs_flag": [
+    "Josami_Alert_Active"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "JosamiKnight_Spear_Des_Data": {
+   "family": "JosamiKnight_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 630.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap3": 1
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "JosamiKnight_Spear_Des_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "JosamiLord_Data": {
+   "family": "JosamiLord",
+   "flying_base": false,
+   "count": 1,
+   "hp": 4000.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "NoAI": 1
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "JosamiLord_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "JosamiLord_Green_Data": {
+   "family": "JosamiLord",
+   "flying_base": false,
+   "count": 1,
+   "hp": 2900.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "NoAI": 1
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "JosamiLord_Green_Spawner_C"
+   ],
+   "needs_flag": [
+    "DragonLordDead"
+   ],
+   "category": "boss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Josami_Des_BloodPool": {
+   "family": "JosamiBloodPool_FakeEnemy",
+   "flying_base": false,
+   "count": 1,
+   "hp": 5000.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Josami_Des_BloodPoolSpawner_C"
+   ],
+   "needs_flag": [
+    "BloodAngelJosamiDefeated"
+   ],
+   "category": "scripted",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "King_Fishman_Data": {
+   "family": "FishManer_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 480.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "King_FishmanSpawner_Default_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "LargeRobot_Base_Data": {
+   "family": "LargeRobot_Base",
+   "flying_base": false,
+   "count": 6,
+   "hp": 1200.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 2,
+    "Trap0": 1,
+    "Trap1": 2,
+    "Trap2": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "LargeRobot_Base_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "LargeRobot_Miniboss_Data": {
+   "family": "LargeRobot_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1800.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Trap1": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "LargeRobot_Miniboss_Spawner_C"
+   ],
+   "needs_flag": [
+    "BlackRobotsDefeated"
+   ],
+   "category": "miniboss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "LargeRobot_Rusted_Data": {
+   "family": "LargeRobot_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 2900.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "LargeRobot_Rusted_Spawner_C"
+   ],
+   "needs_flag": [
+    "RustedRobotKilled"
+   ],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "LegallyDistinctGreenSkeleton_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1000.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "LegallyDistinctGreenSkeleton_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Looker_Autumn_Default_Data": {
+   "family": "Looker_Autumn_Base",
+   "flying_base": false,
+   "count": 18,
+   "hp": 85.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 15,
+    "NoAI": 3
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "Looker_Autumn_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "wall_mounted",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Looker_Default_Data": {
+   "family": "Looker_Base",
+   "flying_base": false,
+   "count": 17,
+   "hp": 1.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 17
+   },
+   "levels": [
+    "100_GR",
+    "110_GR_dungeon"
+   ],
+   "spawner_classes": [
+    "Looker_Regular_Spawner_C"
+   ],
+   "needs_flag": [
+    "Visited_ShipWreck"
+   ],
+   "category": "wall_mounted",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Looker_Dekanima_Data": {
+   "family": "Looker_Autumn_Base",
+   "flying_base": false,
+   "count": 12,
+   "hp": 250.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 12
+   },
+   "levels": [
+    "760_Dekanima"
+   ],
+   "spawner_classes": [
+    "Looker_Dekanima_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "wall_mounted",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Looker_Rotted_Data": {
+   "family": "Looker_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 480.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "Looker_Rotted_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "wall_mounted",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Looker_SZ_Data": {
+   "family": "Looker_Autumn_Base",
+   "flying_base": false,
+   "count": 8,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 8
+   },
+   "levels": [
+    "750_SZ_MAUS2",
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Looker_SZ_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "wall_mounted",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Looker_Sticky_Data": {
+   "family": "Looker_Base",
+   "flying_base": false,
+   "count": 8,
+   "hp": 70.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 8
+   },
+   "levels": [
+    "400_MAUS_entrance",
+    "420_MAUS_mid",
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Looker_Sticky_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "wall_mounted",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Looker_Trap_Data": {
+   "family": "Looker_Base",
+   "flying_base": false,
+   "count": 7,
+   "hp": 1.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "NoAI": 7
+   },
+   "levels": [
+    "100_GR"
+   ],
+   "spawner_classes": [
+    "Looker_Disguised_Spawner_C"
+   ],
+   "needs_flag": [
+    "Visited_ShipWreck"
+   ],
+   "category": "disguised",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Lordly_Spiker_Data": {
+   "family": "Spiker_Base",
+   "flying_base": false,
+   "count": 14,
+   "hp": 250.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 14
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "Lordly_Spiker_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Lordly_Spiker_Miniboss_Data": {
+   "family": "Spiker_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1200.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Trap2": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "Lordly_Spiker_Miniboss_Spawner_C"
+   ],
+   "needs_flag": [
+    "RoyalDuoDefeated"
+   ],
+   "category": "miniboss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "LostLibrarian_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 280.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "LostLibrarian_Spawner_BP_C"
+   ],
+   "needs_flag": [
+    "LostLibrarianKilled"
+   ],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Manticore_Albino_Data": {
+   "family": "Manticore",
+   "flying_base": false,
+   "count": 2,
+   "hp": 1200.0,
+   "boss_flag": false,
+   "max_kill": 2,
+   "modes": {
+    "NoAI": 2
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "Manticore_Albino_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Manticore_Data": {
+   "family": "Manticore",
+   "flying_base": false,
+   "count": 5,
+   "hp": 560.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 5
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "Manticore_Spawner_C"
+   ],
+   "needs_flag": [
+    "NecroWall01Destroyed"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Manticore_Forest_Data": {
+   "family": "Manticore",
+   "flying_base": false,
+   "count": 7,
+   "hp": 2590.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 7
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Manticore_Forest_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "MechaKnight_DualAxe_Rusty_Data": {
+   "family": "MechaKnight_DualAxe_Base",
+   "flying_base": false,
+   "count": 6,
+   "hp": 770.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 2,
+    "Trap0": 2,
+    "Trap1": 1,
+    "Trap2": 1
+   },
+   "levels": [
+    "500_AUT",
+    "510_AUT_droptunnel"
+   ],
+   "spawner_classes": [
+    "MechaKnight_DualAxe_Rusty_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "MechaKnight_DualAxe_SZ": {
+   "family": "MechaKnight_DualAxe_Base",
+   "flying_base": false,
+   "count": 13,
+   "hp": 1444.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 7,
+    "Trap0": 3,
+    "Trap1": 1,
+    "Trap2": 1,
+    "Trap3": 1
+   },
+   "levels": [
+    "700_SZ_GR",
+    "770_SZ_Swamp",
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "MechaKnight_DualAxe_SZ_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "MechaKnight_DualAxe_ShopIsland": {
+   "family": "MechaKnight_DualAxe_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1800.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "140_GR_ShopIsleOnly"
+   ],
+   "spawner_classes": [
+    "MechaKnight_DualAxe_ShopSpawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "MechaKnight_MausLance_Data": {
+   "family": "MechaKnight_Lance_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 2000.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "400_MAUS_entrance"
+   ],
+   "spawner_classes": [
+    "MechaKnight_MausLance_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "MechaKnight_RoboLance_Data": {
+   "family": "MechaKnight_Lance_Base",
+   "flying_base": false,
+   "count": 15,
+   "hp": 950.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 7,
+    "Trap0": 5,
+    "Trap1": 2,
+    "Trap2": 1
+   },
+   "levels": [
+    "600_Castle",
+    "610_Castle_Ext"
+   ],
+   "spawner_classes": [
+    "MechaKnight_RoboLance_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Metal_Gargler_Crossbow_Data": {
+   "family": "Gargler_Base",
+   "flying_base": false,
+   "count": 16,
+   "hp": 415.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap2": 7,
+    "Trap3": 9
+   },
+   "levels": [
+    "760_SZ_AUT"
+   ],
+   "spawner_classes": [
+    "Metal_Gargler_Crossbow_Spawner_C"
+   ],
+   "needs_flag": [
+    "DekanimaEventState"
+   ],
+   "category": "ground_ranged",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Metal_Gargler_Halberd_Data": {
+   "family": "Gargler_Base",
+   "flying_base": false,
+   "count": 21,
+   "hp": 850.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 6,
+    "Trap2": 6,
+    "Trap3": 9
+   },
+   "levels": [
+    "760_SZ_AUT"
+   ],
+   "spawner_classes": [
+    "Metal_Gargler_Halberd_Spawner_C"
+   ],
+   "needs_flag": [
+    "DekanimaEventState"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Mimic_Data": {
+   "family": "Mimic",
+   "flying_base": false,
+   "count": 1,
+   "hp": 500.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "100_GR"
+   ],
+   "spawner_classes": [
+    "Mimic_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Mimic_Red_Data": {
+   "family": "Mimic",
+   "flying_base": false,
+   "count": 1,
+   "hp": 900.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "700_SZ_GR"
+   ],
+   "spawner_classes": [
+    "Mimic_Red_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Mimic_SZ_Data": {
+   "family": "Mimic",
+   "flying_base": false,
+   "count": 1,
+   "hp": 2800.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "790_SG"
+   ],
+   "spawner_classes": [
+    "Mimic_SZ_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Monocle_Gargler_Data": {
+   "family": "Monocle_Gargler",
+   "flying_base": false,
+   "count": 1,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "310_LIB_exterior"
+   ],
+   "spawner_classes": [
+    "Monocle_Gargoyle_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Mossy_Archer_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 8,
+   "hp": 40.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 8
+   },
+   "levels": [
+    "100_GR"
+   ],
+   "spawner_classes": [
+    "Boner_Mossy_Archer_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_ranged",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Mossy_Fighter_Data": {
+   "family": "Boner_Base",
+   "flying_base": false,
+   "count": 27,
+   "hp": 60.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 12,
+    "Trap0": 15
+   },
+   "levels": [
+    "100_GR",
+    "110_GR_dungeon"
+   ],
+   "spawner_classes": [
+    "Boner_Mossy_Fighter_Spawner_C",
+    "Boner_Trap_Standard_Fighter_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "NecroZombie_MP_Data": {
+   "family": "NecroZombie",
+   "flying_base": false,
+   "count": 28,
+   "hp": 356.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 28
+   },
+   "levels": [
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "NecroZombie_MP_Spawner_C"
+   ],
+   "needs_flag": [
+    "Jigeki_CurseFountain_0",
+    "Jigeki_CurseFountain_1",
+    "Jigeki_CurseFountain_2",
+    "Jigeki_CurseFountain_3",
+    "Jigeki_CurseFountain_4"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Necronomicon_Data": {
+   "family": "Necronomicon",
+   "flying_base": false,
+   "count": 1,
+   "hp": 3000.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "NoAI": 1
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "Necronomicon_Boss_Spawner_C"
+   ],
+   "needs_flag": [
+    "NecronimiconDefeated"
+   ],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Nude_Gargler_Data": {
+   "family": "Gargler_Nude",
+   "flying_base": false,
+   "count": 1,
+   "hp": 200.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "200_AQ"
+   ],
+   "spawner_classes": [
+    "Gargler_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Orbiter_Data": {
+   "family": "Orbiter",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1800.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "Orbiter_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Poison_Fishman_Data": {
+   "family": "FishManer_Base",
+   "flying_base": false,
+   "count": 10,
+   "hp": 100.0,
+   "boss_flag": false,
+   "max_kill": 2,
+   "modes": {
+    "Default": 2,
+    "Trap0": 8
+   },
+   "levels": [
+    "200_AQ",
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "FishManerSpawner_Base_C",
+    "FishmanSpawner_Default_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Poison_Fishman_SZ_Data": {
+   "family": "FishManer_Base",
+   "flying_base": false,
+   "count": 11,
+   "hp": 1132.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 11
+   },
+   "levels": [
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "Fishman_Poison_SZ_Spawner_C"
+   ],
+   "needs_flag": [
+    "Jigeki_CurseFountain_1",
+    "Jigeki_CurseFountain_2",
+    "Jigeki_CurseFountain_3",
+    "Jigeki_CurseFountain_4"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Poltergeist_Default_Data": {
+   "family": "Poltergeist_Base",
+   "flying_base": false,
+   "count": 6,
+   "hp": 85.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 6
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "Poltergeist_Chair_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "disguised",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Poltergeist_Planter_Data": {
+   "family": "Poltergeist_Base",
+   "flying_base": false,
+   "count": 5,
+   "hp": 85.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 5
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "Poltergeist_Planter_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "disguised",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Poltergeist_SmallTable_Data": {
+   "family": "Poltergeist_Base",
+   "flying_base": false,
+   "count": 4,
+   "hp": 85.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 4
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "Poltergeist_Table_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "disguised",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Potion_Lizer_1": {
+   "family": "Default_Lizer_01",
+   "flying_base": false,
+   "count": 9,
+   "hp": 50.0,
+   "boss_flag": false,
+   "max_kill": 9,
+   "modes": {
+    "Default": 9
+   },
+   "levels": [
+    "100_GR",
+    "130_GR_outerisles",
+    "140_GR_ShopIsleOnly"
+   ],
+   "spawner_classes": [
+    "Potion_Lizer_01_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Potion_Lizer_2": {
+   "family": "Default_Lizer_01",
+   "flying_base": false,
+   "count": 3,
+   "hp": 100.0,
+   "boss_flag": false,
+   "max_kill": 3,
+   "modes": {
+    "Default": 3
+   },
+   "levels": [
+    "200_AQ",
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "Potion_Lizer_02_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Potion_Lizer_3": {
+   "family": "Default_Lizer_01",
+   "flying_base": false,
+   "count": 3,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 3,
+   "modes": {
+    "Default": 3
+   },
+   "levels": [
+    "300_LIB"
+   ],
+   "spawner_classes": [
+    "Potion_Lizer_03_C"
+   ],
+   "needs_flag": [
+    "NecroWall2Destroyed"
+   ],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Potion_Lizer_4": {
+   "family": "Default_Lizer_01",
+   "flying_base": false,
+   "count": 3,
+   "hp": 220.0,
+   "boss_flag": false,
+   "max_kill": 3,
+   "modes": {
+    "Default": 2,
+    "NoAI": 1
+   },
+   "levels": [
+    "420_MAUS_mid",
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Potion_Lizer_04_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Potion_Lizer_5": {
+   "family": "Default_Lizer_01",
+   "flying_base": false,
+   "count": 4,
+   "hp": 270.0,
+   "boss_flag": false,
+   "max_kill": 4,
+   "modes": {
+    "Default": 4
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "Potion_Lizer_05_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Potion_Lizer_6": {
+   "family": "Default_Lizer_01",
+   "flying_base": false,
+   "count": 3,
+   "hp": 360.0,
+   "boss_flag": false,
+   "max_kill": 3,
+   "modes": {
+    "Default": 3
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "Potion_Lizer_06_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Potion_Lizer_7": {
+   "family": "Default_Lizer_01",
+   "flying_base": false,
+   "count": 11,
+   "hp": 490.0,
+   "boss_flag": false,
+   "max_kill": 11,
+   "modes": {
+    "Default": 11
+   },
+   "levels": [
+    "700_SZ_GR",
+    "710_SZ_AQ",
+    "720_SZ_LIB",
+    "740_SZ_Prison",
+    "760_SZ_AUT",
+    "770_SZ_Swamp",
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "Potion_Lizer_07_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Queen_Data": {
+   "family": "Queen",
+   "flying_base": false,
+   "count": 1,
+   "hp": 2600.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "Queen_Spawner_BP_C"
+   ],
+   "needs_flag": [],
+   "category": "final_boss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "ROSDragon_Data": {
+   "family": "Dragon_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 9999.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "760_SZ_AUT"
+   ],
+   "spawner_classes": [
+    "ROSDragon_Spawner_C"
+   ],
+   "needs_flag": [
+    "ROSDragonDead"
+   ],
+   "category": "boss",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "RattyBugger_00_Base": {
+   "family": "RattyBugger_Base",
+   "flying_base": false,
+   "count": 17,
+   "hp": 35.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 17
+   },
+   "levels": [
+    "100_GR",
+    "110_GR_dungeon"
+   ],
+   "spawner_classes": [
+    "Rattybugger_Regular_Spawner_C"
+   ],
+   "needs_flag": [
+    "Knight_00_CampState"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "RattyBugger_Blue": {
+   "family": "RattyBugger_Base",
+   "flying_base": false,
+   "count": 36,
+   "hp": 250.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 36
+   },
+   "levels": [
+    "130_GR_outerisles",
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "Rattybugger_Blue_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "RattyBugger_Gold": {
+   "family": "RattyBugger_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 480.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "Rattybugger_Gold_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Ribber_Boss_00": {
+   "family": "Ribber_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 300.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "EnemySpawner_C"
+   ],
+   "needs_flag": [],
+   "category": "progression_guard?",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Ribber_Default_Data": {
+   "family": "Ribber_Base",
+   "flying_base": false,
+   "count": 20,
+   "hp": 75.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 7,
+    "Trap0": 13
+   },
+   "levels": [
+    "100_GR",
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "Rattybugger_Regular_Spawner_C",
+    "Ribber_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Ribber_Variant_Data": {
+   "family": "Ribber_Base",
+   "flying_base": false,
+   "count": 10,
+   "hp": 105.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 3,
+    "Trap0": 7
+   },
+   "levels": [
+    "210_AQ_underground",
+    "400_MAUS_entrance"
+   ],
+   "spawner_classes": [
+    "Ribber_Regular_Spawner_C",
+    "Ribber_Variant_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Seaslug_Base_Data": {
+   "family": "SeaSlug_Base",
+   "flying_base": false,
+   "count": 16,
+   "hp": 60.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 16
+   },
+   "levels": [
+    "200_AQ",
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "SeaSlug_Base_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "water",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Seaslug_ROS_Data": {
+   "family": "SeaSlug_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 2100.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "760_SZ_AUT"
+   ],
+   "spawner_classes": [
+    "SeaSlug_ROS_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Seaslug_SZ_Data": {
+   "family": "SeaSlug_Base",
+   "flying_base": false,
+   "count": 20,
+   "hp": 301.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 20
+   },
+   "levels": [
+    "500_AUT",
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "SeaSlug_SZ_Spawner_C"
+   ],
+   "needs_flag": [
+    "Jigeki_CurseFountain_0",
+    "Jigeki_CurseFountain_1",
+    "Jigeki_CurseFountain_2"
+   ],
+   "category": "water",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Sipeha_Base": {
+   "family": "Sipeha",
+   "flying_base": false,
+   "count": 1,
+   "hp": 9999.0,
+   "boss_flag": true,
+   "max_kill": 0,
+   "modes": {
+    "NoAI": 1
+   },
+   "levels": [
+    "900_SipehaWorld"
+   ],
+   "spawner_classes": [
+    "Sipeha_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "final_boss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Slimer_Gold_Data": {
+   "family": "Slimer_base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 5555.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "Slimer_Gold_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Slimer_Metal_Data": {
+   "family": "Slimer_base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 3333.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Slimer_Metal_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Slimer_base_Data": {
+   "family": "Slimer_base",
+   "flying_base": false,
+   "count": 25,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 25
+   },
+   "levels": [
+    "300_LIB",
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Slimer_Regular_Spawner_C"
+   ],
+   "needs_flag": [
+    "NecroWall02Destroyed"
+   ],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "SmallRobot_Base_Data": {
+   "family": "SmallRobot_Base",
+   "flying_base": false,
+   "count": 19,
+   "hp": 415.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 11,
+    "Trap0": 8
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "SmallRobot_Default_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "SmallRobot_Rusted_Data": {
+   "family": "SmallRobot_Base",
+   "flying_base": false,
+   "count": 50,
+   "hp": 311.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 31,
+    "Trap0": 1,
+    "Trap1": 18
+   },
+   "levels": [
+    "500_AUT",
+    "510_AUT_droptunnel",
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "SmallRobot_Rusted_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "SnailBull_Base_Data": {
+   "family": "SnailBull_Base",
+   "flying_base": false,
+   "count": 12,
+   "hp": 660.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 12
+   },
+   "levels": [
+    "760_Dekanima"
+   ],
+   "spawner_classes": [
+    "SnailBull_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "SnailBull_Miniboss_Data": {
+   "family": "SnailBull_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 400.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap2": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "SnailBull_Miniboss_Spawner_C"
+   ],
+   "needs_flag": [
+    "BloodDuoDefeated"
+   ],
+   "category": "miniboss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "SparkleBugger_Data": {
+   "family": "RattyBugger_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 775.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "740_SZ_Prison"
+   ],
+   "spawner_classes": [
+    "Sparklebugger_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "treasure_unique",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Spider_DefaultData": {
+   "family": "Spider_Base",
+   "flying_base": false,
+   "count": 24,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 12,
+    "Trap1": 12
+   },
+   "levels": [
+    "400_MAUS_entrance",
+    "420_MAUS_mid",
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Default_Spider_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Spider_Metal_Data": {
+   "family": "Spider_Base",
+   "flying_base": false,
+   "count": 9,
+   "hp": 550.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 9
+   },
+   "levels": [
+    "400_MAUS_entrance",
+    "700_SZ_GR"
+   ],
+   "spawner_classes": [
+    "Spider_Metal_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Spider_Stone_Data": {
+   "family": "Spider_Base",
+   "flying_base": false,
+   "count": 6,
+   "hp": 546.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap2": 6
+   },
+   "levels": [
+    "790_SG"
+   ],
+   "spawner_classes": [
+    "Stone_Spider_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "disguised",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Spiker_00_Data": {
+   "family": "Spiker_Base",
+   "flying_base": false,
+   "count": 8,
+   "hp": 160.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 3,
+    "Trap0": 4,
+    "Trap1": 1
+   },
+   "levels": [
+    "420_MAUS_mid"
+   ],
+   "spawner_classes": [
+    "Spiker_00_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "Spiker_BIG_Data": {
+   "family": "Spiker_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1100.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "400_MAUS_entrance"
+   ],
+   "spawner_classes": [
+    "Spiker_Big_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Stalker_DefaultData": {
+   "family": "Stalker_Base",
+   "flying_base": false,
+   "count": 16,
+   "hp": 450.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap0": 16
+   },
+   "levels": [
+    "760_Dekanima",
+    "760_SZ_AUT"
+   ],
+   "spawner_classes": [
+    "Default_Stalker_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Stalker_Maus_Data": {
+   "family": "Stalker_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 300.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Trap0": 1
+   },
+   "levels": [
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "Maus_Stalker_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "Stalker_Miniboss_Data": {
+   "family": "Stalker_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 350.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap2": 1
+   },
+   "levels": [
+    "600_Castle"
+   ],
+   "spawner_classes": [
+    "Miniboss_Stalker_Spawner_C"
+   ],
+   "needs_flag": [
+    "BloodDuoDefeated"
+   ],
+   "category": "miniboss",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "StoneRibber_Data": {
+   "family": "Ribber_Base",
+   "flying_base": false,
+   "count": 7,
+   "hp": 618.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Trap1": 7
+   },
+   "levels": [
+    "790_SG"
+   ],
+   "spawner_classes": [
+    "Ribber_Stone_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "disguised",
+   "respawns": true,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "Stone_Fishman_Data": {
+   "family": "FishManer_Base",
+   "flying_base": false,
+   "count": 4,
+   "hp": 1792.0,
+   "boss_flag": false,
+   "max_kill": 4,
+   "modes": {
+    "Trap3": 4
+   },
+   "levels": [
+    "790_SG"
+   ],
+   "spawner_classes": [
+    "Stone_Fishman_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "disguised",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": false
+  },
+  "UndeadKnight_Data": {
+   "family": "UndeadKnight",
+   "flying_base": false,
+   "count": 1,
+   "hp": 600.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "450_MAUS_darkmaze"
+   ],
+   "spawner_classes": [
+    "UndeadKnight_Spawner_C"
+   ],
+   "needs_flag": [
+    "GotKnightKey"
+   ],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "WaspDeer_Base_Data": {
+   "family": "WaspDeer_Base",
+   "flying_base": false,
+   "count": 28,
+   "hp": 400.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 28
+   },
+   "levels": [
+    "500_AUT"
+   ],
+   "spawner_classes": [
+    "WaspDeer_Regular_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "WaspDeer_Miniboss_Data": {
+   "family": "WaspDeer_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1625.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "WaspDeer_Miniboss_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true,
+   "vanilla_drop": [
+    "Berserk Fruit",
+    "Iron Fruit"
+   ],
+   "vanilla_drop_note": "EnemyData.Drop: Item and Item2 both at 100% chance, no coins (read-only probe 2026-11-28); names from the pickup log 6 s after the kill (BerserkFruit_Pickup_Bp_C, IronFruit_Pickup_Bp_C). Spawner ItemDropOverride is disabled."
+  },
+  "WaspDeer_SZ_Data": {
+   "family": "WaspDeer_Base",
+   "flying_base": false,
+   "count": 13,
+   "hp": 480.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 13
+   },
+   "levels": [
+    "780_SZ_Depths"
+   ],
+   "spawner_classes": [
+    "WaspDeer_SZ_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  },
+  "WhaleKing_Boss_Data": {
+   "family": "Whaleking_Boss",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1500.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "NoAI": 1
+   },
+   "levels": [
+    "210_AQ_underground"
+   ],
+   "spawner_classes": [
+    "WhaleKing_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "WhaleKing_SZ_Data": {
+   "family": "Whaleking_Boss",
+   "flying_base": false,
+   "count": 1,
+   "hp": 4200.0,
+   "boss_flag": true,
+   "max_kill": 1,
+   "modes": {
+    "NoAI": 1
+   },
+   "levels": [
+    "790_SG"
+   ],
+   "spawner_classes": [
+    "WhaleKing_SZ_Spawner_C"
+   ],
+   "needs_flag": [
+    "SZWhaleKingIsDead"
+   ],
+   "category": "boss",
+   "respawns": false,
+   "ambush_only": true,
+   "drop_is_location": true
+  },
+  "WhalePrince_Data": {
+   "family": "WhalePrince",
+   "flying_base": false,
+   "count": 1,
+   "hp": 2000.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "200_AQ"
+   ],
+   "spawner_classes": [
+    "WhalePrince_Spawner_C"
+   ],
+   "needs_flag": [
+    "FishWifeQuestDone"
+   ],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Wheeler_Black_Data": {
+   "family": "Wheeler_Base",
+   "flying_base": false,
+   "count": 1,
+   "hp": 1030.0,
+   "boss_flag": false,
+   "max_kill": 1,
+   "modes": {
+    "Default": 1
+   },
+   "levels": [
+    "770_SZ_Swamp"
+   ],
+   "spawner_classes": [
+    "Wheeler_Black_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "miniboss",
+   "respawns": false,
+   "ambush_only": false,
+   "drop_is_location": true
+  },
+  "Wheeler_Data": {
+   "family": "Wheeler_Base",
+   "flying_base": false,
+   "count": 3,
+   "hp": 270.0,
+   "boss_flag": false,
+   "max_kill": 0,
+   "modes": {
+    "Default": 3
+   },
+   "levels": [
+    "420_MAUS_mid"
+   ],
+   "spawner_classes": [
+    "Wheeler_Spawner_C"
+   ],
+   "needs_flag": [],
+   "category": "ground_melee",
+   "respawns": true,
+   "ambush_only": false,
+   "drop_is_location": false
+  }
+ },
+ "ambush_families": {
+  "Spider_Base": "drops from ceiling (Trap mode)",
+  "FishManer_Base": "Homopiscium: jump out of water pools (Trap modes)",
+  "Ribber_Base": "centipedes: burst from below (Trap mode)",
+  "Looker_Base": "eye flowers: wall-mounted",
+  "Looker_Autumn_Base": "eye flowers: wall-mounted"
+ }
+}

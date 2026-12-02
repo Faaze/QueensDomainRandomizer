@@ -1,0 +1,18 @@
+{
+ "name": "Queen's Domain Randomizer",
+ "game_name": "Queen's Domain",
+ "package_uid": "queens_domain_randomizer",
+ "package_version": "0.1.0",
+ "platform": "pc",
+ "author": "Faaze",
+ "min_poptracker_version": "0.25.0",
+ "variants": {
+  "standard": {
+   "display_name": "Map Tracker",
+   "flags": [
+    "ap",
+    "uat"
+   ]
+  }
+ }
+}

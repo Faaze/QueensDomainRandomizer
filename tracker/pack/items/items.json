@@ -1,0 +1,864 @@
+[
+ {
+  "name": "Rusted Short Sword",
+  "type": "toggle",
+  "img": "images/items/rusted_short_sword.png",
+  "codes": "rusted_short_sword"
+ },
+ {
+  "name": "Rusted Spear",
+  "type": "toggle",
+  "img": "images/items/rusted_spear.png",
+  "codes": "rusted_spear"
+ },
+ {
+  "name": "Throwing Dagger + Dagger Belt",
+  "type": "toggle",
+  "img": "images/items/throwing_dagger_dagger_belt.png",
+  "codes": "throwing_dagger_dagger_belt"
+ },
+ {
+  "name": "Wooden Club",
+  "type": "toggle",
+  "img": "images/items/wooden_club.png",
+  "codes": "wooden_club"
+ },
+ {
+  "name": "Sword Shrine Key",
+  "type": "toggle",
+  "img": "images/items/sword_shrine_key.png",
+  "codes": "sword_shrine_key"
+ },
+ {
+  "name": "Stone Duck Figurine",
+  "type": "toggle",
+  "img": "images/items/stone_duck_figurine.png",
+  "codes": "stone_duck_figurine"
+ },
+ {
+  "name": "Holy Sword Endu",
+  "type": "toggle",
+  "img": "images/items/holy_sword_endu.png",
+  "codes": "holy_sword_endu"
+ },
+ {
+  "name": "Chakram",
+  "type": "toggle",
+  "img": "images/items/chakram.png",
+  "codes": "chakram"
+ },
+ {
+  "name": "Throwing Dagger",
+  "type": "consumable",
+  "img": "images/items/throwing_dagger.png",
+  "codes": "throwing_dagger",
+  "max_quantity": 3,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
+  "name": "Raider Necklace",
+  "type": "consumable",
+  "img": "images/items/raider_necklace.png",
+  "codes": "raider_necklace",
+  "max_quantity": 4,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
+  "name": "Jar Club",
+  "type": "toggle",
+  "img": "images/items/jar_club.png",
+  "codes": "jar_club"
+ },
+ {
+  "name": "Wind Gem",
+  "type": "consumable",
+  "img": "images/items/wind_gem.png",
+  "codes": "wind_gem",
+  "max_quantity": 5,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
+  "name": "Ratty Bug Compendium",
+  "type": "toggle",
+  "img": "images/items/ratty_bug_compendium.png",
+  "codes": "ratty_bug_compendium"
+ },
+ {
+  "name": "Orbewa Egg",
+  "type": "consumable",
+  "img": "images/items/orbewa_egg.png",
+  "codes": "orbewa_egg",
+  "max_quantity": 50,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
+  "name": "The Great Work IV - Rubedo",
+  "type": "toggle",
+  "img": "images/items/the_great_work_iv_rubedo.png",
+  "codes": "the_great_work_iv_rubedo"
+ },
+ {
+  "name": "Strange Stone Block",
+  "type": "toggle",
+  "img": "images/items/strange_stone_block.png",
+  "codes": "strange_stone_block"
+ },
+ {
+  "name": "Rusted Longhammer",
+  "type": "toggle",
+  "img": "images/items/rusted_longhammer.png",
+  "codes": "rusted_longhammer"
+ },
+ {
+  "name": "Silver Etched Skull",
+  "type": "consumable",
+  "img": "images/items/silver_etched_skull.png",
+  "codes": "silver_etched_skull",
+  "max_quantity": 69,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
+  "name": "Teal Green Seal Breaker",
+  "type": "toggle",
+  "img": "images/items/teal_green_seal_breaker.png",
+  "codes": "teal_green_seal_breaker"
+ },
+ {
+  "name": "Jigeki key (top)",
+  "type": "toggle",
+  "img": "images/items/jigeki_key_top.png",
+  "codes": "jigeki_key_top"
+ },
+ {
+  "name": "Holy Data Module",
+  "type": "toggle",
+  "img": "images/items/holy_data_module.png",
+  "codes": "holy_data_module"
+ },
+ {
+  "name": "Ekonta's Memento",
+  "type": "toggle",
+  "img": "images/items/ekontas_memento.png",
+  "codes": "ekontas_memento"
+ },
+ {
+  "name": "Jar Hammer Treasure",
+  "type": "toggle",
+  "img": "images/items/jar_hammer_treasure.png",
+  "codes": "jar_hammer_treasure"
+ },
+ {
+  "name": "Triangular Slate 1",
+  "type": "toggle",
+  "img": "images/items/triangular_slate_1.png",
+  "codes": "triangular_slate_1"
+ },
+ {
+  "name": "Triangular Slate 3",
+  "type": "toggle",
+  "img": "images/items/triangular_slate_3.png",
+  "codes": "triangular_slate_3"
+ },
+ {
+  "name": "Trident (weapon)",
+  "type": "toggle",
+  "img": "images/items/trident_weapon.png",
+  "codes": "trident_weapon"
+ },
+ {
+  "name": "Triangular Slate 2",
+  "type": "toggle",
+  "img": "images/items/triangular_slate_2.png",
+  "codes": "triangular_slate_2"
+ },
+ {
+  "name": "Triangular Slate 4",
+  "type": "toggle",
+  "img": "images/items/triangular_slate_4.png",
+  "codes": "triangular_slate_4"
+ },
+ {
+  "name": "Sapphire Trident Key",
+  "type": "toggle",
+  "img": "images/items/sapphire_trident_key.png",
+  "codes": "sapphire_trident_key"
+ },
+ {
+  "name": "Emerald Trident Key",
+  "type": "toggle",
+  "img": "images/items/emerald_trident_key.png",
+  "codes": "emerald_trident_key"
+ },
+ {
+  "name": "The Rotting God",
+  "type": "toggle",
+  "img": "images/items/the_rotting_god.png",
+  "codes": "the_rotting_god"
+ },
+ {
+  "name": "Piercing Needle",
+  "type": "toggle",
+  "img": "images/items/piercing_needle.png",
+  "codes": "piercing_needle"
+ },
+ {
+  "name": "Silver Duck Figurine",
+  "type": "toggle",
+  "img": "images/items/silver_duck_figurine.png",
+  "codes": "silver_duck_figurine"
+ },
+ {
+  "name": "Fish Maiden Tiara WRW",
+  "type": "toggle",
+  "img": "images/items/fish_maiden_tiara_wrw.png",
+  "codes": "fish_maiden_tiara_wrw"
+ },
+ {
+  "name": "Raider's Key",
+  "type": "toggle",
+  "img": "images/items/raiders_key.png",
+  "codes": "raiders_key"
+ },
+ {
+  "name": "Fish Maiden Tiara RWW",
+  "type": "toggle",
+  "img": "images/items/fish_maiden_tiara_rww.png",
+  "codes": "fish_maiden_tiara_rww"
+ },
+ {
+  "name": "Fish Maiden Tiara WWW",
+  "type": "toggle",
+  "img": "images/items/fish_maiden_tiara_www.png",
+  "codes": "fish_maiden_tiara_www"
+ },
+ {
+  "name": "Fish Maiden Tiara WRR",
+  "type": "toggle",
+  "img": "images/items/fish_maiden_tiara_wrr.png",
+  "codes": "fish_maiden_tiara_wrr"
+ },
+ {
+  "name": "Aganmi's Memento",
+  "type": "toggle",
+  "img": "images/items/aganmis_memento.png",
+  "codes": "aganmis_memento"
+ },
+ {
+  "name": "Erma's Memento",
+  "type": "toggle",
+  "img": "images/items/ermas_memento.png",
+  "codes": "ermas_memento"
+ },
+ {
+  "name": "Upim's Fairy Tales",
+  "type": "toggle",
+  "img": "images/items/upims_fairy_tales.png",
+  "codes": "upims_fairy_tales"
+ },
+ {
+  "name": "Ruby Trident Key",
+  "type": "toggle",
+  "img": "images/items/ruby_trident_key.png",
+  "codes": "ruby_trident_key"
+ },
+ {
+  "name": "Magic Data Module",
+  "type": "toggle",
+  "img": "images/items/magic_data_module.png",
+  "codes": "magic_data_module"
+ },
+ {
+  "name": "Azure Torch",
+  "type": "toggle",
+  "img": "images/items/azure_torch.png",
+  "codes": "azure_torch"
+ },
+ {
+  "name": "The End of Epha",
+  "type": "toggle",
+  "img": "images/items/the_end_of_epha.png",
+  "codes": "the_end_of_epha"
+ },
+ {
+  "name": "The Old Ones Beyond",
+  "type": "toggle",
+  "img": "images/items/the_old_ones_beyond.png",
+  "codes": "the_old_ones_beyond"
+ },
+ {
+  "name": "Occult Knife",
+  "type": "toggle",
+  "img": "images/items/occult_knife.png",
+  "codes": "occult_knife"
+ },
+ {
+  "name": "Dams and Weirs",
+  "type": "toggle",
+  "img": "images/items/dams_and_weirs.png",
+  "codes": "dams_and_weirs"
+ },
+ {
+  "name": "Koko's Sapphic Adventure",
+  "type": "toggle",
+  "img": "images/items/kokos_sapphic_adventure.png",
+  "codes": "kokos_sapphic_adventure"
+ },
+ {
+  "name": "The History of Dragons",
+  "type": "toggle",
+  "img": "images/items/the_history_of_dragons.png",
+  "codes": "the_history_of_dragons"
+ },
+ {
+  "name": "Wodaso's Embrace",
+  "type": "toggle",
+  "img": "images/items/wodasos_embrace.png",
+  "codes": "wodasos_embrace"
+ },
+ {
+  "name": "Forbidden Archives Key",
+  "type": "toggle",
+  "img": "images/items/forbidden_archives_key.png",
+  "codes": "forbidden_archives_key"
+ },
+ {
+  "name": "Storm Gem",
+  "type": "toggle",
+  "img": "images/items/storm_gem.png",
+  "codes": "storm_gem"
+ },
+ {
+  "name": "Acid Vial + Gold Duck Figurine",
+  "type": "toggle",
+  "img": "images/items/acid_vial_gold_duck_figurine.png",
+  "codes": "acid_vial_gold_duck_figurine"
+ },
+ {
+  "name": "Paralytic Needle",
+  "type": "toggle",
+  "img": "images/items/paralytic_needle.png",
+  "codes": "paralytic_needle"
+ },
+ {
+  "name": "Rusted Greatsword",
+  "type": "toggle",
+  "img": "images/items/rusted_greatsword.png",
+  "codes": "rusted_greatsword"
+ },
+ {
+  "name": "Ancient Data Module",
+  "type": "toggle",
+  "img": "images/items/ancient_data_module.png",
+  "codes": "ancient_data_module"
+ },
+ {
+  "name": "Wourha's Memento",
+  "type": "toggle",
+  "img": "images/items/wourhas_memento.png",
+  "codes": "wourhas_memento"
+ },
+ {
+  "name": "Brass Key",
+  "type": "toggle",
+  "img": "images/items/brass_key.png",
+  "codes": "brass_key"
+ },
+ {
+  "name": "Grave Knife",
+  "type": "toggle",
+  "img": "images/items/grave_knife.png",
+  "codes": "grave_knife"
+ },
+ {
+  "name": "Epha Dagger",
+  "type": "toggle",
+  "img": "images/items/epha_dagger.png",
+  "codes": "epha_dagger"
+ },
+ {
+  "name": "Throwing Axe",
+  "type": "toggle",
+  "img": "images/items/throwing_axe.png",
+  "codes": "throwing_axe"
+ },
+ {
+  "name": "How to Serve Humans",
+  "type": "toggle",
+  "img": "images/items/how_to_serve_humans.png",
+  "codes": "how_to_serve_humans"
+ },
+ {
+  "name": "Bone Machines",
+  "type": "toggle",
+  "img": "images/items/bone_machines.png",
+  "codes": "bone_machines"
+ },
+ {
+  "name": "Mask of Second Sight",
+  "type": "toggle",
+  "img": "images/items/mask_of_second_sight.png",
+  "codes": "mask_of_second_sight"
+ },
+ {
+  "name": "Poisoned Dirk",
+  "type": "toggle",
+  "img": "images/items/poisoned_dirk.png",
+  "codes": "poisoned_dirk"
+ },
+ {
+  "name": "Rusted Leaf Blade",
+  "type": "toggle",
+  "img": "images/items/rusted_leaf_blade.png",
+  "codes": "rusted_leaf_blade"
+ },
+ {
+  "name": "Knight's Key",
+  "type": "toggle",
+  "img": "images/items/knights_key.png",
+  "codes": "knights_key"
+ },
+ {
+  "name": "Vampiric Blade",
+  "type": "toggle",
+  "img": "images/items/vampiric_blade.png",
+  "codes": "vampiric_blade"
+ },
+ {
+  "name": "Puwema's Lens",
+  "type": "toggle",
+  "img": "images/items/puwemas_lens.png",
+  "codes": "puwemas_lens"
+ },
+ {
+  "name": "Wodaso's Power Cube",
+  "type": "toggle",
+  "img": "images/items/wodasos_power_cube.png",
+  "codes": "wodasos_power_cube"
+ },
+ {
+  "name": "Royal Throwing Dagger",
+  "type": "toggle",
+  "img": "images/items/royal_throwing_dagger.png",
+  "codes": "royal_throwing_dagger"
+ },
+ {
+  "name": "Unok's Remains",
+  "type": "toggle",
+  "img": "images/items/unoks_remains.png",
+  "codes": "unoks_remains"
+ },
+ {
+  "name": "Dark Data Module",
+  "type": "toggle",
+  "img": "images/items/dark_data_module.png",
+  "codes": "dark_data_module"
+ },
+ {
+  "name": "Gagi's Memento",
+  "type": "toggle",
+  "img": "images/items/gagis_memento.png",
+  "codes": "gagis_memento"
+ },
+ {
+  "name": "Gius's Memento",
+  "type": "toggle",
+  "img": "images/items/giuss_memento.png",
+  "codes": "giuss_memento"
+ },
+ {
+  "name": "Peha's Memento",
+  "type": "toggle",
+  "img": "images/items/pehas_memento.png",
+  "codes": "pehas_memento"
+ },
+ {
+  "name": "Wodaso's Lens",
+  "type": "toggle",
+  "img": "images/items/wodasos_lens.png",
+  "codes": "wodasos_lens"
+ },
+ {
+  "name": "Energy Cell",
+  "type": "toggle",
+  "img": "images/items/energy_cell.png",
+  "codes": "energy_cell"
+ },
+ {
+  "name": "Grenade",
+  "type": "toggle",
+  "img": "images/items/grenade.png",
+  "codes": "grenade"
+ },
+ {
+  "name": "Orange Ocre Seal Breaker",
+  "type": "toggle",
+  "img": "images/items/orange_ocre_seal_breaker.png",
+  "codes": "orange_ocre_seal_breaker"
+ },
+ {
+  "name": "Small Energy Cell",
+  "type": "consumable",
+  "img": "images/items/small_energy_cell.png",
+  "codes": "small_energy_cell",
+  "max_quantity": 6,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
+  "name": "Jigeki key (bottom)",
+  "type": "toggle",
+  "img": "images/items/jigeki_key_bottom.png",
+  "codes": "jigeki_key_bottom"
+ },
+ {
+  "name": "High Performance Blade",
+  "type": "toggle",
+  "img": "images/items/high_performance_blade.png",
+  "codes": "high_performance_blade"
+ },
+ {
+  "name": "Shock Rifle",
+  "type": "toggle",
+  "img": "images/items/shock_rifle.png",
+  "codes": "shock_rifle"
+ },
+ {
+  "name": "High Tech Data Module",
+  "type": "toggle",
+  "img": "images/items/high_tech_data_module.png",
+  "codes": "high_tech_data_module"
+ },
+ {
+  "name": "Cobalt Seal Breaker",
+  "type": "toggle",
+  "img": "images/items/cobalt_seal_breaker.png",
+  "codes": "cobalt_seal_breaker"
+ },
+ {
+  "name": "Mechanical Duck Figurine",
+  "type": "toggle",
+  "img": "images/items/mechanical_duck_figurine.png",
+  "codes": "mechanical_duck_figurine"
+ },
+ {
+  "name": "Ossi's Memento",
+  "type": "toggle",
+  "img": "images/items/ossis_memento.png",
+  "codes": "ossis_memento"
+ },
+ {
+  "name": "Secret Duck Figurine",
+  "type": "toggle",
+  "img": "images/items/secret_duck_figurine.png",
+  "codes": "secret_duck_figurine"
+ },
+ {
+  "name": "Strange Mushroom",
+  "type": "toggle",
+  "img": "images/items/strange_mushroom.png",
+  "codes": "strange_mushroom"
+ },
+ {
+  "name": "Seal Breaker of Cups",
+  "type": "toggle",
+  "img": "images/items/seal_breaker_of_cups.png",
+  "codes": "seal_breaker_of_cups"
+ },
+ {
+  "name": "Plasma Knife",
+  "type": "toggle",
+  "img": "images/items/plasma_knife.png",
+  "codes": "plasma_knife"
+ },
+ {
+  "name": "Seal Breaker of Wands",
+  "type": "toggle",
+  "img": "images/items/seal_breaker_of_wands.png",
+  "codes": "seal_breaker_of_wands"
+ },
+ {
+  "name": "Seal Breaker of Swords",
+  "type": "toggle",
+  "img": "images/items/seal_breaker_of_swords.png",
+  "codes": "seal_breaker_of_swords"
+ },
+ {
+  "name": "Seal Breaker of Pentacles",
+  "type": "toggle",
+  "img": "images/items/seal_breaker_of_pentacles.png",
+  "codes": "seal_breaker_of_pentacles"
+ },
+ {
+  "name": "Siraatsu's Data Module",
+  "type": "toggle",
+  "img": "images/items/siraatsus_data_module.png",
+  "codes": "siraatsus_data_module"
+ },
+ {
+  "name": "Spiked Ball",
+  "type": "toggle",
+  "img": "images/items/spiked_ball.png",
+  "codes": "spiked_ball"
+ },
+ {
+  "name": "Rusted Greataxe",
+  "type": "toggle",
+  "img": "images/items/rusted_greataxe.png",
+  "codes": "rusted_greataxe"
+ },
+ {
+  "name": "The Green Goddess",
+  "type": "toggle",
+  "img": "images/items/the_green_goddess.png",
+  "codes": "the_green_goddess"
+ },
+ {
+  "name": "Okbujo's Orb",
+  "type": "consumable",
+  "img": "images/items/okbujos_orb.png",
+  "codes": "okbujos_orb",
+  "max_quantity": 3,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
+  "name": "Memento Mirror",
+  "type": "toggle",
+  "img": "images/items/memento_mirror.png",
+  "codes": "memento_mirror"
+ },
+ {
+  "name": "Okbujo's Gaze",
+  "type": "toggle",
+  "img": "images/items/okbujos_gaze.png",
+  "codes": "okbujos_gaze"
+ },
+ {
+  "name": "Otherworldly Data Module",
+  "type": "toggle",
+  "img": "images/items/otherworldly_data_module.png",
+  "codes": "otherworldly_data_module"
+ },
+ {
+  "name": "Bone Blade",
+  "type": "toggle",
+  "img": "images/items/bone_blade.png",
+  "codes": "bone_blade"
+ },
+ {
+  "name": "Onyx Trident Key",
+  "type": "toggle",
+  "img": "images/items/onyx_trident_key.png",
+  "codes": "onyx_trident_key"
+ },
+ {
+  "name": "Sipeha's Lens",
+  "type": "toggle",
+  "img": "images/items/sipehas_lens.png",
+  "codes": "sipehas_lens"
+ },
+ {
+  "name": "Blood Angel Josami Key",
+  "type": "toggle",
+  "img": "images/items/blood_angel_josami_key.png",
+  "codes": "blood_angel_josami_key"
+ },
+ {
+  "name": "Velvet Key Stone",
+  "type": "toggle",
+  "img": "images/items/velvet_key_stone.png",
+  "codes": "velvet_key_stone"
+ },
+ {
+  "name": "House Abraon Data Module",
+  "type": "toggle",
+  "img": "images/items/house_abraon_data_module.png",
+  "codes": "house_abraon_data_module"
+ },
+ {
+  "name": "Jigeki's Lens",
+  "type": "toggle",
+  "img": "images/items/jigekis_lens.png",
+  "codes": "jigekis_lens"
+ },
+ {
+  "name": "True Holy Sword Akunra",
+  "type": "toggle",
+  "img": "images/items/true_holy_sword_akunra.png",
+  "codes": "true_holy_sword_akunra"
+ },
+ {
+  "name": "Dark Triangular Slate 3",
+  "type": "toggle",
+  "img": "images/items/dark_triangular_slate_3.png",
+  "codes": "dark_triangular_slate_3"
+ },
+ {
+  "name": "Dark Triangular Slate 4",
+  "type": "toggle",
+  "img": "images/items/dark_triangular_slate_4.png",
+  "codes": "dark_triangular_slate_4"
+ },
+ {
+  "name": "Dark Triangular Slate 2",
+  "type": "toggle",
+  "img": "images/items/dark_triangular_slate_2.png",
+  "codes": "dark_triangular_slate_2"
+ },
+ {
+  "name": "Jigeki key (middle)",
+  "type": "toggle",
+  "img": "images/items/jigeki_key_middle.png",
+  "codes": "jigeki_key_middle"
+ },
+ {
+  "name": "Dark Triangular Slate 1",
+  "type": "toggle",
+  "img": "images/items/dark_triangular_slate_1.png",
+  "codes": "dark_triangular_slate_1"
+ },
+ {
+  "name": "Jade Key Stone",
+  "type": "toggle",
+  "img": "images/items/jade_key_stone.png",
+  "codes": "jade_key_stone"
+ },
+ {
+  "name": "Mundane Data Module",
+  "type": "toggle",
+  "img": "images/items/mundane_data_module.png",
+  "codes": "mundane_data_module"
+ },
+ {
+  "name": "Tarnished Cell Key (Prison key 2F)",
+  "type": "toggle",
+  "img": "images/items/tarnished_cell_key_prison_key_2f.png",
+  "codes": "tarnished_cell_key_prison_key_2f"
+ },
+ {
+  "name": "Rusted Cell Key (Prison key 1F)",
+  "type": "toggle",
+  "img": "images/items/rusted_cell_key_prison_key_1f.png",
+  "codes": "rusted_cell_key_prison_key_1f"
+ },
+ {
+  "name": "Common Data Module",
+  "type": "toggle",
+  "img": "images/items/common_data_module.png",
+  "codes": "common_data_module"
+ },
+ {
+  "name": "Monarch of the Void",
+  "type": "toggle",
+  "img": "images/items/monarch_of_the_void.png",
+  "codes": "monarch_of_the_void"
+ },
+ {
+  "name": "Rusted Great Morning Star",
+  "type": "toggle",
+  "img": "images/items/rusted_great_morning_star.png",
+  "codes": "rusted_great_morning_star"
+ },
+ {
+  "name": "Spectral Sword",
+  "type": "toggle",
+  "img": "images/items/spectral_sword.png",
+  "codes": "spectral_sword"
+ },
+ {
+  "name": "Umbada's Trading Outpost Key",
+  "type": "toggle",
+  "img": "images/items/umbadas_trading_outpost_key.png",
+  "codes": "umbadas_trading_outpost_key"
+ },
+ {
+  "name": "Merchant's Chest Key",
+  "type": "toggle",
+  "img": "images/items/merchants_chest_key.png",
+  "codes": "merchants_chest_key"
+ },
+ {
+  "name": "Mr Quackers",
+  "type": "toggle",
+  "img": "images/items/mr_quackers.png",
+  "codes": "mr_quackers"
+ },
+ {
+  "name": "Trident Key - Amethyst",
+  "type": "toggle",
+  "img": "images/items/trident_key_amethyst.png",
+  "codes": "trident_key_amethyst"
+ },
+ {
+  "name": "Blood Key Stone",
+  "type": "toggle",
+  "img": "images/items/blood_key_stone.png",
+  "codes": "blood_key_stone"
+ },
+ {
+  "name": "Treasure Value (coins from selling treasures)",
+  "type": "consumable",
+  "img": "images/items/treasure_coins.png",
+  "codes": "treasure_coins",
+  "max_quantity": 1323,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
+  "name": "Meal Tickets",
+  "type": "consumable",
+  "img": "images/items/meal_tickets.png",
+  "codes": "meal_tickets",
+  "max_quantity": 93,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
+  "name": "Standard logic (movement-only shortcuts in logic; off = casual, shortcuts shown yellow)",
+  "type": "toggle",
+  "img": "images/items/logic_standard.png",
+  "codes": "logic_standard"
+ },
+ {
+  "name": "Goal",
+  "type": "progressive",
+  "allow_disabled": false,
+  "codes": "goal",
+  "stages": [
+   {
+    "name": "Ending 1",
+    "codes": "goal_ending1",
+    "img": "images/items/goal_1.png"
+   },
+   {
+    "name": "Ending 2",
+    "codes": "goal_ending2",
+    "img": "images/items/goal_2.png"
+   },
+   {
+    "name": "Ending 3",
+    "codes": "goal_ending3",
+    "img": "images/items/goal_3.png"
+   },
+   {
+    "name": "Ending 4",
+    "codes": "goal_ending4",
+    "img": "images/items/goal_4.png"
+   }
+  ]
+ }
+]

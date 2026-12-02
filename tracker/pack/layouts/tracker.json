@@ -1,0 +1,923 @@
+{
+ "tracker_default": {
+  "type": "container",
+  "background": "#101218",
+  "content": {
+   "type": "dock",
+   "dropshadow": true,
+   "content": [
+    {
+     "type": "dock",
+     "dock": "left",
+     "v_alignment": "stretch",
+     "content": [
+      {
+       "type": "array",
+       "orientation": "vertical",
+       "margin": "0,2",
+       "content": [
+        {
+         "type": "group",
+         "header": "Progress",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "goal",
+            "logic_standard",
+            "holy_sword_endu",
+            "wind_gem",
+            "storm_gem",
+            "mask_of_second_sight",
+            "puwemas_lens",
+            "wodasos_power_cube"
+           ],
+           [
+            "unoks_remains",
+            "wodasos_lens",
+            "energy_cell",
+            "small_energy_cell",
+            "strange_mushroom",
+            "memento_mirror",
+            "sipehas_lens",
+            "jigekis_lens"
+           ],
+           [
+            "true_holy_sword_akunra",
+            "spectral_sword"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Counters",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "treasure_coins",
+            "meal_tickets",
+            "raider_necklace",
+            "orbewa_egg",
+            "silver_etched_skull",
+            "okbujos_orb"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Weapons",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "rusted_short_sword",
+            "rusted_spear",
+            "wooden_club",
+            "jar_club",
+            "rusted_longhammer",
+            "trident_weapon",
+            "azure_torch",
+            "rusted_greatsword"
+           ],
+           [
+            "rusted_leaf_blade",
+            "shock_rifle",
+            "rusted_greataxe",
+            "rusted_great_morning_star"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Throwables",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "throwing_dagger_dagger_belt",
+            "chakram",
+            "throwing_dagger",
+            "strange_stone_block",
+            "piercing_needle",
+            "occult_knife",
+            "paralytic_needle",
+            "grave_knife"
+           ],
+           [
+            "epha_dagger",
+            "throwing_axe",
+            "poisoned_dirk",
+            "vampiric_blade",
+            "royal_throwing_dagger",
+            "grenade",
+            "high_performance_blade",
+            "plasma_knife"
+           ],
+           [
+            "spiked_ball",
+            "okbujos_gaze",
+            "bone_blade",
+            "mr_quackers"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Seal Breakers & Trident Keys",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "teal_green_seal_breaker",
+            "sapphire_trident_key",
+            "emerald_trident_key",
+            "ruby_trident_key",
+            "orange_ocre_seal_breaker",
+            "cobalt_seal_breaker",
+            "seal_breaker_of_cups",
+            "seal_breaker_of_wands"
+           ],
+           [
+            "seal_breaker_of_swords",
+            "seal_breaker_of_pentacles",
+            "onyx_trident_key",
+            "trident_key_amethyst"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Slates, Tiaras & Jigeki Keys",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "jigeki_key_top",
+            "triangular_slate_1",
+            "triangular_slate_3",
+            "triangular_slate_2",
+            "triangular_slate_4",
+            "fish_maiden_tiara_wrw",
+            "fish_maiden_tiara_rww",
+            "fish_maiden_tiara_www"
+           ],
+           [
+            "fish_maiden_tiara_wrr",
+            "jigeki_key_bottom",
+            "dark_triangular_slate_3",
+            "dark_triangular_slate_4",
+            "dark_triangular_slate_2",
+            "jigeki_key_middle",
+            "dark_triangular_slate_1"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Keys & Figurines",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "sword_shrine_key",
+            "stone_duck_figurine",
+            "silver_duck_figurine",
+            "raiders_key",
+            "forbidden_archives_key",
+            "acid_vial_gold_duck_figurine",
+            "brass_key",
+            "knights_key"
+           ],
+           [
+            "mechanical_duck_figurine",
+            "secret_duck_figurine",
+            "blood_angel_josami_key",
+            "velvet_key_stone",
+            "jade_key_stone",
+            "tarnished_cell_key_prison_key_2f",
+            "rusted_cell_key_prison_key_1f",
+            "umbadas_trading_outpost_key"
+           ],
+           [
+            "merchants_chest_key",
+            "blood_key_stone"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Data Modules",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "holy_data_module",
+            "magic_data_module",
+            "ancient_data_module",
+            "dark_data_module",
+            "high_tech_data_module",
+            "siraatsus_data_module",
+            "otherworldly_data_module",
+            "house_abraon_data_module"
+           ],
+           [
+            "mundane_data_module",
+            "common_data_module"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Mementos",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "ekontas_memento",
+            "aganmis_memento",
+            "ermas_memento",
+            "wourhas_memento",
+            "gagis_memento",
+            "giuss_memento",
+            "pehas_memento",
+            "ossis_memento"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Books",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "ratty_bug_compendium",
+            "the_great_work_iv_rubedo",
+            "the_rotting_god",
+            "upims_fairy_tales",
+            "the_end_of_epha",
+            "the_old_ones_beyond",
+            "dams_and_weirs",
+            "kokos_sapphic_adventure"
+           ],
+           [
+            "the_history_of_dragons",
+            "wodasos_embrace",
+            "how_to_serve_humans",
+            "bone_machines",
+            "the_green_goddess",
+            "monarch_of_the_void"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Other",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": "28,28",
+          "rows": [
+           [
+            "jar_hammer_treasure"
+           ]
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tabbed",
+     "tabs": [
+      {
+       "title": "Isle of Neasied",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "Overview",
+          "content": {
+           "type": "map",
+           "maps": [
+            "gr"
+           ]
+          }
+         },
+         {
+          "title": "Dungeon",
+          "content": {
+           "type": "map",
+           "maps": [
+            "gr__1"
+           ]
+          }
+         },
+         {
+          "title": "Knight's Encampment",
+          "content": {
+           "type": "map",
+           "maps": [
+            "gr__2"
+           ]
+          }
+         },
+         {
+          "title": "Cemetery Precipice",
+          "content": {
+           "type": "map",
+           "maps": [
+            "gr__3"
+           ]
+          }
+         },
+         {
+          "title": "Deimpo Entrance Caves",
+          "content": {
+           "type": "map",
+           "maps": [
+            "gr__4"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Obmuer Temple",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "Overview",
+          "content": {
+           "type": "map",
+           "maps": [
+            "aqr"
+           ]
+          }
+         },
+         {
+          "title": "Shadow Temple",
+          "content": {
+           "type": "map",
+           "maps": [
+            "aqr__1"
+           ]
+          }
+         },
+         {
+          "title": "Cave Entrance",
+          "content": {
+           "type": "map",
+           "maps": [
+            "aqr__2"
+           ]
+          }
+         },
+         {
+          "title": "Aganmi's Camp",
+          "content": {
+           "type": "map",
+           "maps": [
+            "aqr__3"
+           ]
+          }
+         },
+         {
+          "title": "Sacred Cistern",
+          "content": {
+           "type": "map",
+           "maps": [
+            "aqr__4"
+           ]
+          }
+         },
+         {
+          "title": "Lift Room",
+          "content": {
+           "type": "map",
+           "maps": [
+            "aqr__5"
+           ]
+          }
+         },
+         {
+          "title": "Prison Corridor",
+          "content": {
+           "type": "map",
+           "maps": [
+            "aqr__6"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Tower of Knowledge",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "Overview",
+          "content": {
+           "type": "map",
+           "maps": [
+            "lib"
+           ]
+          }
+         },
+         {
+          "title": "Forbidden Archives",
+          "content": {
+           "type": "map",
+           "maps": [
+            "lib__1"
+           ]
+          }
+         },
+         {
+          "title": "Exterior",
+          "content": {
+           "type": "map",
+           "maps": [
+            "lib__2"
+           ]
+          }
+         },
+         {
+          "title": "Foyer",
+          "content": {
+           "type": "map",
+           "maps": [
+            "lib__3"
+           ]
+          }
+         },
+         {
+          "title": "Stairwell",
+          "content": {
+           "type": "map",
+           "maps": [
+            "lib__4"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Deimpo Mausoleum",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "Overview",
+          "content": {
+           "type": "map",
+           "maps": [
+            "maus"
+           ]
+          }
+         },
+         {
+          "title": "Mausoleum Halls",
+          "content": {
+           "type": "map",
+           "maps": [
+            "maus__1"
+           ]
+          }
+         },
+         {
+          "title": "Lower Area",
+          "content": {
+           "type": "map",
+           "maps": [
+            "maus__2"
+           ]
+          }
+         },
+         {
+          "title": "Outer Isles",
+          "content": {
+           "type": "map",
+           "maps": [
+            "maus__3"
+           ]
+          }
+         },
+         {
+          "title": "Puwema's Rest Room",
+          "content": {
+           "type": "map",
+           "maps": [
+            "maus__4"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Ventilation Shaft",
+       "content": {
+        "type": "map",
+        "maps": [
+         "au-droptunnel"
+        ]
+       }
+      },
+      {
+       "title": "Ancient World",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "Overview",
+          "content": {
+           "type": "map",
+           "maps": [
+            "au"
+           ]
+          }
+         },
+         {
+          "title": "Overlook",
+          "content": {
+           "type": "map",
+           "maps": [
+            "au__1"
+           ]
+          }
+         },
+         {
+          "title": "Scrap Yard",
+          "content": {
+           "type": "map",
+           "maps": [
+            "au__2"
+           ]
+          }
+         },
+         {
+          "title": "Ossi's Lab",
+          "content": {
+           "type": "map",
+           "maps": [
+            "au__3"
+           ]
+          }
+         },
+         {
+          "title": "Final Zone",
+          "content": {
+           "type": "map",
+           "maps": [
+            "au__4"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Siraatsu Castle",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "Overview",
+          "content": {
+           "type": "map",
+           "maps": [
+            "cs"
+           ]
+          }
+         },
+         {
+          "title": "Exterior",
+          "content": {
+           "type": "map",
+           "maps": [
+            "cs__1"
+           ]
+          }
+         },
+         {
+          "title": "Foyer",
+          "content": {
+           "type": "map",
+           "maps": [
+            "cs__2"
+           ]
+          }
+         },
+         {
+          "title": "Lift Room",
+          "content": {
+           "type": "map",
+           "maps": [
+            "cs__3"
+           ]
+          }
+         },
+         {
+          "title": "Halls of Disrepair",
+          "content": {
+           "type": "map",
+           "maps": [
+            "cs__4"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Record of Sin",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "Overview",
+          "content": {
+           "type": "map",
+           "maps": [
+            "ros"
+           ]
+          }
+         },
+         {
+          "title": "Depths under Deimpo",
+          "content": {
+           "type": "map",
+           "maps": [
+            "ros__1"
+           ]
+          }
+         },
+         {
+          "title": "Record of Sin",
+          "content": {
+           "type": "map",
+           "maps": [
+            "ros__2"
+           ]
+          }
+         },
+         {
+          "title": "Dekanima",
+          "content": {
+           "type": "map",
+           "maps": [
+            "ros__3"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Petrified Garden",
+       "content": {
+        "type": "map",
+        "maps": [
+         "sg"
+        ]
+       }
+      },
+      {
+       "title": "Verdant Hollow",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "Overview",
+          "content": {
+           "type": "map",
+           "maps": [
+            "frs"
+           ]
+          }
+         },
+         {
+          "title": "Cliff Edge",
+          "content": {
+           "type": "map",
+           "maps": [
+            "frs__1"
+           ]
+          }
+         },
+         {
+          "title": "Lakeside",
+          "content": {
+           "type": "map",
+           "maps": [
+            "frs__2"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Rotting Cavern",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "Overview",
+          "content": {
+           "type": "map",
+           "maps": [
+            "swamp"
+           ]
+          }
+         },
+         {
+          "title": "Crumbling Fortress",
+          "content": {
+           "type": "map",
+           "maps": [
+            "swamp__1"
+           ]
+          }
+         },
+         {
+          "title": "Temple Entrance",
+          "content": {
+           "type": "map",
+           "maps": [
+            "swamp__2"
+           ]
+          }
+         },
+         {
+          "title": "Decaying Great Tree",
+          "content": {
+           "type": "map",
+           "maps": [
+            "swamp__3"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Forgotten Dungeon",
+       "content": {
+        "type": "map",
+        "maps": [
+         "prison"
+        ]
+       }
+      },
+      {
+       "title": "Underworld",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "Overview",
+          "content": {
+           "type": "map",
+           "maps": [
+            "sz"
+           ]
+          }
+         },
+         {
+          "title": "Under the Isle",
+          "content": {
+           "type": "map",
+           "maps": [
+            "sz__1"
+           ]
+          }
+         },
+         {
+          "title": "Under the Tower",
+          "content": {
+           "type": "map",
+           "maps": [
+            "sz__2"
+           ]
+          }
+         },
+         {
+          "title": "Halls Shrouded in Darkness",
+          "content": {
+           "type": "map",
+           "maps": [
+            "sz__3"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Umbada's Islet",
+       "content": {
+        "type": "map",
+        "maps": [
+         "umbada"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "tracker_broadcast": {
+  "type": "container",
+  "background": "#00ff00",
+  "content": {
+   "type": "itemgrid",
+   "item_margin": "2,2",
+   "item_size": 40,
+   "rows": [
+    [
+     "goal",
+     "wind_gem",
+     "rusted_short_sword",
+     "rusted_spear",
+     "throwing_dagger_dagger_belt",
+     "wooden_club",
+     "sword_shrine_key",
+     "stone_duck_figurine"
+    ],
+    [
+     "holy_sword_endu",
+     "chakram",
+     "throwing_dagger",
+     "jar_club",
+     "wind_gem",
+     "ratty_bug_compendium",
+     "the_great_work_iv_rubedo",
+     "strange_stone_block"
+    ],
+    [
+     "rusted_longhammer",
+     "teal_green_seal_breaker",
+     "jigeki_key_top",
+     "holy_data_module",
+     "ekontas_memento",
+     "jar_hammer_treasure",
+     "triangular_slate_1",
+     "triangular_slate_3"
+    ],
+    [
+     "trident_weapon",
+     "triangular_slate_2",
+     "triangular_slate_4",
+     "sapphire_trident_key",
+     "emerald_trident_key",
+     "the_rotting_god",
+     "piercing_needle",
+     "silver_duck_figurine"
+    ],
+    [
+     "fish_maiden_tiara_wrw"
+    ]
+   ]
+  }
+ }
+}

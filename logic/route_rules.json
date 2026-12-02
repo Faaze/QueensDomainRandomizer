@@ -1,0 +1,1427 @@
+{
+ "notes": [
+  "Requirements the route builder stamps onto route.json stops, so the overlay orders stops by what you can reach.",
+  "Expressions: item ids (FS_ItemData asset names) and Dash>=N, joined with & (and) or | (or); & binds tighter.",
+  "Rules apply top to bottom; the FIRST matching rule sets a stop's requirement. 'area_defaults' apply when no rule matched.",
+  "A stop matches by actor ('level/actor', any of the stop's actors) or by area + stop numbers.",
+  "Grants: completing a stop that holds a key item gives you that item (that's how the overlay knows what you have)."
+ ],
+ "names": {
+  "KnifeBelt_KeyItem": "Dagger Belt",
+  "SwordShrineKey": "Sword Shrine Key",
+  "FlyingSword": "Holy Sword Endu",
+  "FlyingSwordChargeRelic": "Wind Gem",
+  "Torch_Weapon_Item": "Azure Torch",
+  "AquaDoorKey_1_Data": "Triangular Slate",
+  "AquaDoorKey_2_Data": "Triangular Slate",
+  "AquaDoorKey_3_Data": "Triangular Slate",
+  "AquaDoorKey_4_Data": "Triangular Slate",
+  "UltraMoveUnlockRelic": "Storm Gem",
+  "EnergyCell": "Energy Cell",
+  "EnergyCell_Half": "Small Energy Cell",
+  "TridentKey_00_Data": "Trident Key",
+  "TridentKey_01_Data": "Trident Key",
+  "TridentKey_02_Data": "Trident Key",
+  "TridentKey_03_Data": "Trident Key",
+  "TridentKey_04_Data": "Trident Key",
+  "Cestus": "Cestus",
+  "Pandora": "Pandora Blade",
+  "StoneDuckShopUnlock": "Stone Duck Figurine"
+ },
+ "rules": [
+  {
+   "actor": "770_SZ_Swamp/Zweihander_Pickup_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2",
+   "why": "Kintsugi Zweihander · Weapon pickup (Rotting Cavern): inside the temple behind the 4 Dark Triangular Slates door (one slate needs 3 dashes, the lever cave 2) (player 2026-11-30). Player 2026-11-30: past the slate temple door (DAquaDoor_01, needs the 4 slates + 1 dash) everything needs only 2 dashes; the Zweihander is reached from higher up on the central temple, not down the river."
+  },
+  {
+   "actor": "770_SZ_Swamp/JIgeki_Key_2_BP_2",
+   "requires": "Dash>=1",
+   "why": "KEY: Jigeki key (middle) (Rotting Cavern): inside the temple behind the 4 Dark Triangular Slates door (one slate needs 3 dashes, the lever cave 2) (player 2026-11-30). Pak: the key is held in the left hand of FishMouthBOner, the skeleton in the giant swamp fish's mouth (GiantFish_Spawner_BP ObjectInMouth; home ~(-16060,-30971) under the lake; 37 emerge spots across the rotten lake). Obtained by killing the giant fish; not tied to the fountain. Player 2026-11-30: past the slate temple door (DAquaDoor_01, needs the 4 slates + 1 dash) everything needs only 2 dashes; the Zweihander is reached from higher up on the central temple, not down the river. Player 2026-11-30: the lake needs only 1 dash; the key comes from killing the Gigantic Serf (combat gate). Item position may differ once the fish dies - to verify."
+  },
+  {
+   "actor": "770_SZ_Swamp/SZDoorKey_Green_BP_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=1 & SZDoorKey_Blue",
+   "why": "KEY: Jade Key Stone (Rotting Cavern): inside the temple behind the 4 Dark Triangular Slates door (one slate needs 3 dashes, the lever cave 2); the Velvet vault also needs the Velvet Key Stone (player 2026-11-30). Player 2026-11-30: past the slate temple door (DAquaDoor_01, needs the 4 slates + 1 dash) everything needs only 2 dashes; the Zweihander is reached from higher up on the central temple, not down the river. Player 2026-11-30: reaching the temple door takes 1 dash and the slates can come from anywhere in a randomizer, so the bat/vault side needs only 1 dash + 4 slates."
+  },
+  {
+   "actor": "770_SZ_Swamp/SecretZoneDoor_Blue_BP2_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=1 & SZDoorKey_Blue",
+   "why": "Rotting Cavern Velvet Vault + Jade Key Stone (Rotting Cavern): inside the temple behind the 4 Dark Triangular Slates door (one slate needs 3 dashes, the lever cave 2); the Velvet vault also needs the Velvet Key Stone (player 2026-11-30). Player 2026-11-30: past the slate temple door (DAquaDoor_01, needs the 4 slates + 1 dash) everything needs only 2 dashes; the Zweihander is reached from higher up on the central temple, not down the river. Player 2026-11-30: reaching the temple door takes 1 dash and the slates can come from anywhere in a randomizer, so the bat/vault side needs only 1 dash + 4 slates."
+  },
+  {
+   "actor": "770_SZ_Swamp/BigBat_Spawner_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=1",
+   "why": "MINIBOSS: Huge Rotting Bat (optional, one-time kill) (Rotting Cavern): inside the temple behind the 4 Dark Triangular Slates door (one slate needs 3 dashes, the lever cave 2) (player 2026-11-30). Player 2026-11-30: past the slate temple door (DAquaDoor_01, needs the 4 slates + 1 dash) everything needs only 2 dashes; the Zweihander is reached from higher up on the central temple, not down the river. Player 2026-11-30: reaching the temple door takes 1 dash and the slates can come from anywhere in a randomizer, so the bat/vault side needs only 1 dash + 4 slates."
+  },
+  {
+   "actor": "770_SZ_Swamp/DAquaDoorKey_BP_2",
+   "requires": "Dash>=3",
+   "why": "Dark Triangular Slate 1 (Rotting Cavern): reached with 3 wind dashes, no keys needed (player 2026-11-30)."
+  },
+  {
+   "actor": "500_AUT/SkullKeyRelic_BP6_5",
+   "requires": "MausoleumBosses & Cestus & TowerDoor_Key_Data & Dash>=5 | MausoleumBosses & SkullFlight",
+   "why": "Silver Etched Skull 33 (AW): Cestus + 5 wind dashes + the Cobalt Seal Breaker, or flight (player 2026-11-30)."
+  },
+  {
+   "actor": "500_AUT/SkullKeyRelic_BP3",
+   "requires": "MausoleumBosses & Cestus & TowerDoor_Key_Data & Dash>=5 | MausoleumBosses & SkullFlight",
+   "why": "Silver Etched Skull 31 (AW): Cestus + 5 wind dashes + the Cobalt Seal Breaker, or flight (player 2026-11-30)."
+  },
+  {
+   "actor": "500_AUT/SkullKeyRelic_BP15_5",
+   "requires": "MausoleumBosses & Dash>=5 | MausoleumBosses & SkullFlight",
+   "why": "Silver Etched Skull 29 (AW): 5 wind dashes, or flight (player 2026-11-30)."
+  },
+  {
+   "actor": "500_AUT/Clams_Upgrade_Pedestal6_2",
+   "requires": "MausoleumBosses",
+   "why": "Steamed Clams (meal 45) (AW): no extra wind dashes (player 2026-11-30)."
+  },
+  {
+   "actor": "500_AUT/Lobster_Upgrade_Pedestal4_2",
+   "requires": "MausoleumBosses",
+   "why": "Baked Lobster (meal 52) (AW): no extra wind dashes; the teal + cobalt (or flight) requirement is in progression.json (player 2026-11-30)."
+  },
+  {
+   "actor": "500_AUT/SecretWall5_2",
+   "requires": "MausoleumBosses",
+   "why": "Secret Door 45 (AW): no extra wind dashes; the teal + cobalt (or flight) requirement is in progression.json (player 2026-11-30)."
+  },
+  {
+   "actor": "500_AUT/EnergySpear_Pickup_2",
+   "requires": "MausoleumBosses",
+   "why": "Chest 056 + Plasma Spear (AW): no extra wind dashes; the teal + cobalt (or flight) requirement is in progression.json (player 2026-11-30)."
+  },
+  {
+   "actor": "500_AUT/Sci_Chest_6",
+   "requires": "MausoleumBosses",
+   "why": "Chest 056 + Plasma Spear (AW): no extra wind dashes; the teal + cobalt (or flight) requirement is in progression.json (player 2026-11-30)."
+  },
+  {
+   "actor": "500_AUT/SkullKeyRelic_BP14",
+   "requires": "MausoleumBosses & Dash>=5 | MausoleumBosses & Cestus & Dash>=4 | MausoleumBosses & SkullFlight",
+   "why": "Silver Etched Skull 28 (AW): 5 wind dashes (or 4 + Cestus) to the power tower island and round the cliff, or flight (player 2026-11-30; was flight only)."
+  },
+  {
+   "actor": "510_AUT_droptunnel/SkullKeyRelic_BP3_2",
+   "requires": "MausoleumBosses & SkullFlight",
+   "why": "Ventilation Shaft Skull 38: straight up a shaft with no other entrance, so flight only (player 2026-11-30)."
+  },
+  {
+   "actor": "450_MAUS_darkmaze/SkullKeyRelic_BP2_2",
+   "requires": "Dash>=4",
+   "why": "Poenir arena: 4 dashes, Deimpo access and the Mask + Puwema's Lens for the gate (player 2026-11-30); overrides the floor-model 5-dash estimate."
+  },
+  {
+   "actor": "event:Poenir",
+   "requires": "Dash>=4",
+   "why": "Poenir arena: 4 dashes, Deimpo access and the Mask + Puwema's Lens for the gate (player 2026-11-30); overrides the floor-model 5-dash estimate."
+  },
+  {
+   "why": "Knowledge Keeper Wourha, bestiary reward (talk to her after reaching the threshold; she spawns the item, the overlay ticks it when you pick it up). Bestiary thresholds approximated: 50% ~ Mausoleum bosses beaten, 75% ~ Castle dukes beaten (estimates).",
+   "actor": "spawn/GoldenHourglass_Pickup_C",
+   "requires": "BestiaryFull & Torch_Weapon_Item"
+  },
+  {
+   "why": "Knowledge Keeper Wourha, bestiary reward (talk to her after reaching the threshold; she spawns the item, the overlay ticks it when you pick it up). Bestiary thresholds approximated: 50% ~ Mausoleum bosses beaten, 75% ~ Castle dukes beaten (estimates).",
+   "actor": "spawn/BloodyClaw_PickupBP_C",
+   "requires": "CastleDukes & Torch_Weapon_Item"
+  },
+  {
+   "why": "Knowledge Keeper Wourha, bestiary reward (talk to her after reaching the threshold; she spawns the item, the overlay ticks it when you pick it up). Bestiary thresholds approximated: 50% ~ Mausoleum bosses beaten, 75% ~ Castle dukes beaten (estimates).",
+   "actor": "spawn/Ice_Dagger_Pickup_C",
+   "requires": "MausoleumBosses & Torch_Weapon_Item"
+  },
+  {
+   "why": "Entrance-hall gargoyle switch: needs the Azure Torch even when the Tower was entered without it (player 2026-11-29).",
+   "actor": "300_LIB/SecretWall12",
+   "requires": "Torch_Weapon_Item"
+  },
+  {
+   "why": "Entrance-hall gargoyle switch: needs the Azure Torch even when the Tower was entered without it (player 2026-11-29).",
+   "actor": "300_LIB/Strength_Relic_BP",
+   "requires": "Torch_Weapon_Item"
+  },
+  {
+   "why": "On the way down the Tower basement elevator; same access as Forgotten Dungeon 23-24 (player 2026-11-29).",
+   "actor": "720_SZ_LIB/SkullKeyRelic_BP_2",
+   "requires": "@TowerOpen"
+  },
+  {
+   "why": "Tower basement: behind the basement flesh wall (3 screaming faces, acid-coated thrown daggers) (player 2026-11-29).",
+   "actor": "320_LIB_basement/Chest2_2",
+   "requires": "AcidVial & KnifeBelt_KeyItem & DefaultDagger & Dash>=1"
+  },
+  {
+   "why": "Tower basement: behind the basement flesh wall (3 screaming faces, acid-coated thrown daggers) (player 2026-11-29). Blood vault door.",
+   "actor": "320_LIB_basement/SecretZoneDoor_Red_BP",
+   "requires": "SZDoorKey_Red & AcidVial & KnifeBelt_KeyItem & DefaultDagger & Dash>=1"
+  },
+  {
+   "why": "Tower basement: behind the basement flesh wall (3 screaming faces, acid-coated thrown daggers) (player 2026-11-29). Inside the Blood vault, so it also needs the Blood Key Stone.",
+   "actor": "320_LIB_basement/RustedGreatSword_Pickup_2",
+   "requires": "SZDoorKey_Red & AcidVial & KnifeBelt_KeyItem & DefaultDagger & Dash>=1"
+  },
+  {
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: CrumblingFortressAccess & Dash>=3. Rotting Cavern west/upper side: only reachable from the Crumbling Fortress save side, not from the explored cavern (player 2026-11-29). The floor model had seeded the Crumbling Fortress save as a start, which made these look open.",
+   "actor": "770_SZ_Swamp/Wheeler_Black_Spawner",
+   "requires": "Dash>=3"
+  },
+  {
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: CrumblingFortressAccess & Dash>=2. Rotting Cavern west/upper side: only reachable from the Crumbling Fortress save side, not from the explored cavern (player 2026-11-29). The floor model had seeded the Crumbling Fortress save as a start, which made these look open. Player 2026-12-01: in the upper area by the Crumbling Fortress save, so 4 dark slates + 2 dashes.",
+   "actor": "770_SZ_Swamp/SkullKeyRelic_BP3_5",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2"
+  },
+  {
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: CrumblingFortressAccess & Dash>=2. Rotting Cavern west/upper side: only reachable from the Crumbling Fortress save side, not from the explored cavern (player 2026-11-29). The floor model had seeded the Crumbling Fortress save as a start, which made these look open.",
+   "actor": "770_SZ_Swamp/FishWife_Egg_Item_Bp6_11",
+   "requires": "Dash>=2"
+  },
+  {
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: CrumblingFortressAccess & Dash>=2. Rotting Cavern west/upper side: only reachable from the Crumbling Fortress save side, not from the explored cavern (player 2026-11-29). The floor model had seeded the Crumbling Fortress save as a start, which made these look open. Player 2026-11-30: past the slate temple door (DAquaDoor_01, needs the 4 slates + 1 dash) everything needs only 2 dashes; the Zweihander is reached from higher up on the central temple, not down the river.",
+   "actor": "770_SZ_Swamp/Potion_Lizer_5",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2"
+  },
+  {
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: CrumblingFortressAccess & Dash>=2. Rotting Cavern west/upper side: only reachable from the Crumbling Fortress save side, not from the explored cavern (player 2026-11-29). The floor model had seeded the Crumbling Fortress save as a start, which made these look open. Player 2026-11-30: past the temple door, 2 dashes.",
+   "actor": "770_SZ_Swamp/FishWife_Egg_Item_Bp3_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2"
+  },
+  {
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: CrumblingFortressAccess & Dash>=2. Rotting Cavern west/upper side: only reachable from the Crumbling Fortress save side, not from the explored cavern (player 2026-11-29). The floor model had seeded the Crumbling Fortress save as a start, which made these look open. Player 2026-12-01: in the upper area by the Crumbling Fortress save, so 4 dark slates + 2 dashes.",
+   "actor": "770_SZ_Swamp/FishWife_Egg_Item_Bp4_5",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2"
+  },
+  {
+   "why": "Silver Etched Skull 48 (Halls Shrouded in Darkness): through Deimpo's four-seal door (Secret Door 28), then 3 wind dashes across the large gap (player 2026-12-01).",
+   "actor": "730_HOD/SkullKeyRelic_BP_2",
+   "requires": "Dash>=3",
+   "confidence": "player"
+  },
+  {
+   "why": "Across the pit from the Egg 38 side needs 4 dashes; also reachable from the Tower of Knowledge side once the Tower is open (player 2026-11-29).",
+   "actor": "740_SZ_Prison/Golem_Obsidian_Spawner_2",
+   "requires": "@TowerOpen"
+  },
+  {
+   "why": "Across the pit from the Egg 38 side needs 4 dashes; also reachable from the Tower of Knowledge side once the Tower is open (player 2026-11-29).",
+   "actor": "740_SZ_Prison/Fish_UpgradePedestal_2",
+   "requires": "@TowerOpen"
+  },
+  {
+   "why": "Spectral Sword altar in Halls Shrouded in Darkness: activated by 8 Memento Receptacles around it (one per spirit memento) (pak read 2026-11-29). Endgame / memento quest. Whether the receptacles are the only gate is unconfirmed (player 2026-11-29). Getting to the altar: Deimpo's four-seal door (Secret Door 28) and 3 wind dashes across the large gap (player 2026-12-01; level entry of 730_HOD).",
+   "actor": "730_HOD/SpectralSword_Pickup_2",
+   "requires": "AllMementos"
+  },
+  {
+   "why": "Silver Etched Skull 49 (below the Spectral Sword altar): through Deimpo's four-seal door (Secret Door 28), then 3 wind dashes across the large gap; the mementos are not needed (player 2026-12-01).",
+   "actor": "740_SZ_Prison/SkullKeyRelic_BP11_11",
+   "requires": "DeimpoSealDoorOpen & Dash>=3",
+   "confidence": "player"
+  },
+  {
+   "why": "Meal 63 / Skull 52 platform: 3 dashes, approached from a different direction than the Egg 38 side (player 2026-11-29)",
+   "actor": "740_SZ_Prison/Clams_Upgrade_Pedestal3_2",
+   "requires": "Dash>=3"
+  },
+  {
+   "why": "Meal 63 / Skull 52 platform: 3 dashes, approached from a different direction than the Egg 38 side (player 2026-11-29)",
+   "actor": "740_SZ_Prison/SkullKeyRelic_BP5_8",
+   "requires": "Dash>=3"
+  },
+  {
+   "why": "Past Gargoyle beacon 2: from the beacon platform, single dashes across a row of pillars reach the meal platform and the Mossy Golem beyond (player 2026-11-29)",
+   "actor": "100_GR/Golem_Spawner",
+   "requires": "Dash>=2"
+  },
+  {
+   "why": "Past Gargoyle beacon 2: from the beacon platform, single dashes across a row of pillars reach the meal platform and the Mossy Golem beyond (player 2026-11-29)",
+   "actor": "100_GR/Meat_Strength_Pedestal",
+   "requires": "Dash>=2"
+  },
+  {
+   "why": "Lizard plateau: no walkable path; reached from above after the one-dash climb past the crypt-cliff gap (player-confirmed)",
+   "actor": "100_GR/Lizer_Potion_Spawner2_5",
+   "requires": "Dash>=1 | Cestus"
+  },
+  {
+   "why": "Lizard plateau: no walkable path; reached from above after the one-dash climb past the crypt-cliff gap (player-confirmed)",
+   "actor": "100_GR/Lizer_Potion_Spawner5",
+   "requires": "Dash>=1 | Cestus"
+  },
+  {
+   "why": "Behind the gap from the slope above the crypt entrance to the outcropping (far side higher; no running jump makes it; player-confirmed). One Wind Dash or the Cestus uppercut.",
+   "actor": "100_GR/COL_1Ruins_Meat_01",
+   "requires": "Dash>=1 | Cestus"
+  },
+  {
+   "why": "Behind the gap from the slope above the crypt entrance to the outcropping (far side higher; no running jump makes it; player-confirmed). One Wind Dash or the Cestus uppercut.",
+   "actor": "100_GR/Chicken_Health_Pedestal_BP2_2",
+   "requires": "Dash>=1 | Cestus"
+  },
+  {
+   "why": "Behind the gap from the slope above the crypt entrance to the outcropping (far side higher; no running jump makes it; player-confirmed). One Wind Dash or the Cestus uppercut.",
+   "actor": "100_GR/SecretWall2_5",
+   "requires": "Dash>=1 | Cestus"
+  },
+  {
+   "why": "Behind the gap from the slope above the crypt entrance to the outcropping (far side higher; no running jump makes it; player-confirmed). One Wind Dash or the Cestus uppercut.",
+   "actor": "100_GR/COL_1Ruin_Chicken_02",
+   "requires": "Dash>=1 | Cestus"
+  },
+  {
+   "why": "Behind the gap from the slope above the crypt entrance to the outcropping (far side higher; no running jump makes it; player-confirmed). One Wind Dash or the Cestus uppercut.",
+   "actor": "100_GR/SecretWall_2",
+   "requires": "Dash>=1 | Cestus"
+  },
+  {
+   "why": "Behind the gap from the slope above the crypt entrance to the outcropping (far side higher; no running jump makes it; player-confirmed). One Wind Dash or the Cestus uppercut.",
+   "actor": "100_GR/Mimic_Spawner_2",
+   "requires": "Dash>=1 | Cestus"
+  },
+  {
+   "why": "Behind the gap from the slope above the crypt entrance to the outcropping (far side higher; no running jump makes it; player-confirmed). One Wind Dash or the Cestus uppercut.",
+   "actor": "100_GR/Chest14_2",
+   "requires": "Dash>=1 | Cestus"
+  },
+  {
+   "why": "Behind the gap from the slope above the crypt entrance to the outcropping (far side higher; no running jump makes it; player-confirmed). One Wind Dash or the Cestus uppercut.",
+   "actor": "100_GR/COL_1Ruin_Dagger_04",
+   "requires": "Dash>=1 | Cestus"
+  },
+  {
+   "why": "Cube hall: player found it needs a Wind Dash to reach (blocked note)",
+   "actor": "125_GR_CubeHall/BookKey_00_Alchemy_BP_2",
+   "requires": "Dash>=1"
+  },
+  {
+   "why": "Cube hall: player found it needs a Wind Dash to reach (blocked note)",
+   "actor": "125_GR_CubeHall/StrangeStoneBlock_Pickup_2",
+   "requires": "Dash>=1"
+  },
+  {
+   "why": "Meal Ticket 06 (grilled fish) behind Secret Door 06: on foot before the crypt (player-confirmed)",
+   "actor": "100_GR/Fish_UpgradePedestal5_2",
+   "requires": ""
+  },
+  {
+   "why": "Secret Door 06: reachable on foot before the crypt (player-confirmed)",
+   "actor": "100_GR/SecretWall37_2",
+   "requires": ""
+  },
+  {
+   "why": "Umbada's shop opens with the Stone Duck Figurine",
+   "actor": "140_GR_ShopIsleOnly/Merchant_Idle_Shop_5#Cestus",
+   "requires": "StoneDuckShopUnlock"
+  },
+  {
+   "why": "Crypt chest + Life Charm (player-confirmed, no dash) (needs a throwing weapon in the belt)",
+   "actor": "110_GR_dungeon/Chest10_2",
+   "requires": "KnifeBelt_KeyItem & Throwable>=1"
+  },
+  {
+   "why": "Crypt meal ticket (player-confirmed, no dash) (needs a throwing weapon in the belt)",
+   "actor": "110_GR_dungeon/Meat_Upgrade_Pedestal3_2",
+   "requires": "KnifeBelt_KeyItem & Throwable>=1"
+  },
+  {
+   "why": "Crypt secret door in front of Meal Ticket 10 (needs a throwing weapon in the belt)",
+   "actor": "110_GR_dungeon/SecretWall36_2",
+   "requires": "KnifeBelt_KeyItem & Throwable>=1"
+  },
+  {
+   "why": "Crypt secret door near the Pandora Blade (needs a throwing weapon in the belt)",
+   "actor": "110_GR_dungeon/SecretWall40_2",
+   "requires": "KnifeBelt_KeyItem & Throwable>=1"
+  },
+  {
+   "why": "Spear chest is reachable on foot before the Dagger Belt (player-confirmed)",
+   "actor": "100_GR/Chest3_2",
+   "requires": ""
+  },
+  {
+   "why": "Starting area, reachable on foot",
+   "area": "gr",
+   "stops": [
+    1,
+    2
+   ],
+   "requires": ""
+  },
+  {
+   "why": "Dagger Belt is on the starting side",
+   "actor": "100_GR/Knifebelt_Pickup_2",
+   "requires": ""
+  },
+  {
+   "why": "Crypt beneath: diamond button (thrown weapon) opens SecretWall21 (needs a throwing weapon in the belt)",
+   "area": "gr",
+   "stops": [
+    3,
+    4
+   ],
+   "requires": "KnifeBelt_KeyItem & Throwable>=1"
+  },
+  {
+   "why": "Sword Shrine Key is in the crypt (needs a throwing weapon in the belt)",
+   "actor": "110_GR_dungeon/SwordShrineKey_0",
+   "requires": "KnifeBelt_KeyItem & Throwable>=1"
+  },
+  {
+   "why": "Pandora Blade is in the crypt (no dash needed) (needs a throwing weapon in the belt)",
+   "actor": "110_GR_dungeon/PandoraBlade_Pickup_2",
+   "requires": "KnifeBelt_KeyItem & Throwable>=1"
+  },
+  {
+   "why": "Holy Sword Endu's shrine gate needs the Sword Shrine Key",
+   "actor": "100_GR/COL_1Ruin_FlyingSword",
+   "requires": "SwordShrineKey"
+  },
+  {
+   "actor": "700_SZ_GR/SkullKeyRelic_BP12_6",
+   "requires": "Dash>=2 | Cestus & Dash>=1",
+   "why": "Silver Etched Skull 45 (pipe): the player reached it with the Cestus uppercut plus 1 air dash (2026-11-27); 2 air dashes assumed equivalent. 1 dash alone, even climbing with the Cestus, did not work."
+  },
+  {
+   "actor": "700_SZ_GR/Lobster_UltChargeSpeedRelic2",
+   "requires": "Dash>=1",
+   "why": "Baked Lobster (meal 60): reachable with 1 air dash, no Cestus needed (player re-tested 2026-11-27). Tough enemies on the way can be run past."
+  },
+  {
+   "actor": "100_GR/COL_1Ruin_Fish_02",
+   "requires": "Dash>=1",
+   "why": "Grilled Fish (meal 05): dropped by Chef Gagi in a small event triggered by walking near him, on the high plateau by the Isle Wing Altar. The first time, that plateau is only reachable by teleporting to the altar from another altar (e.g. Verdant Hollow's, 1 dash). A lever gate up there then opens a way back down. Player 2026-11-27."
+  },
+  {
+   "actor": "100_GR/Chest7_2",
+   "requires": "Dash>=1",
+   "why": "Player-confirmed 2026-11-27: just barely reachable with 1 dash. From the Isle Wing Altar, drop to the ledge below, walk west to the edge near (1595,-3350,2245), dash ~18 m west/down onto (185,-1660,1571), hop up, then dash on to the chest/door ledge (or ~20 m north/down for the Raider Necklace)."
+  },
+  {
+   "actor": "100_GR/SecretWall11_2",
+   "requires": "Dash>=1",
+   "why": "Player-confirmed 2026-11-27: just barely reachable with 1 dash. From the Isle Wing Altar, drop to the ledge below, walk west to the edge near (1595,-3350,2245), dash ~18 m west/down onto (185,-1660,1571), hop up, then dash on to the chest/door ledge (or ~20 m north/down for the Raider Necklace)."
+  },
+  {
+   "actor": "100_GR/RaiderNecklace_Pickup3_8",
+   "requires": "Dash>=1",
+   "why": "Player-confirmed 2026-11-27: just barely reachable with 1 dash. From the Isle Wing Altar, drop to the ledge below, walk west to the edge near (1595,-3350,2245), dash ~18 m west/down onto (185,-1660,1571), hop up, then dash on to the chest/door ledge (or ~20 m north/down for the Raider Necklace)."
+  },
+  {
+   "actor": "780_SZ_Depths/Chest12_14",
+   "requires": "MausoleumBosses & RosOrb>=3 & Dash>=5 | MausoleumBosses & Cestus & RosOrb>=3 & Dash>=4",
+   "why": "Verdant Hollow upper ledge: reached by exiting the Record of Sin past the tree door (3 Okbujo's Orbs); at most 1 dash once there (player-confirmed 2026-12-01).",
+   "confidence": "player"
+  },
+  {
+   "actor": "780_SZ_Depths/BellTreasure_2_Pickup1_2",
+   "requires": "MausoleumBosses & RosOrb>=3 & Dash>=5 | MausoleumBosses & Cestus & RosOrb>=3 & Dash>=4",
+   "why": "Verdant Hollow upper ledge: reached by exiting the Record of Sin past the tree door (3 Okbujo's Orbs); at most 1 dash once there (player-confirmed 2026-12-01).",
+   "confidence": "player"
+  },
+  {
+   "actor": "780_SZ_Depths/Chicken_Upgrade_Pedestal4_2",
+   "requires": "MausoleumBosses & RosOrb>=3 & Dash>=5 | MausoleumBosses & Cestus & RosOrb>=3 & Dash>=4",
+   "why": "Verdant Hollow upper ledge: reached by exiting the Record of Sin past the tree door (3 Okbujo's Orbs); at most 1 dash once there (player-confirmed 2026-12-01).",
+   "confidence": "player"
+  },
+  {
+   "actor": "780_SZ_Depths/Fish_UpgradePedestal5_2",
+   "requires": "MausoleumBosses & RosOrb>=3 & Dash>=5 | MausoleumBosses & Cestus & RosOrb>=3 & Dash>=4",
+   "why": "Verdant Hollow upper ledge: reached by exiting the Record of Sin past the tree door (3 Okbujo's Orbs); at most 1 dash once there (player-confirmed 2026-12-01).",
+   "confidence": "player"
+  },
+  {
+   "actor": "780_SZ_Depths/SecretWall14_2",
+   "requires": "MausoleumBosses & RosOrb>=3 & Dash>=5 | MausoleumBosses & Cestus & RosOrb>=3 & Dash>=4",
+   "why": "Verdant Hollow upper ledge: reached by exiting the Record of Sin past the tree door (3 Okbujo's Orbs); at most 1 dash once there (player-confirmed 2026-12-01).",
+   "confidence": "player"
+  },
+  {
+   "actor": "780_SZ_Depths/Chest6_2",
+   "requires": "Dash>=1",
+   "why": "Verdant Hollow cave under the Record of Sin: walk up the slope through the cave; 1 air dash, tough enemies can be run past (player 2026-11-28)."
+  },
+  {
+   "actor": "780_SZ_Depths/FishWife_Egg_Item_Bp9_8",
+   "requires": "Dash>=1",
+   "why": "Verdant Hollow cave under the Record of Sin: walk up the slope through the cave; 1 air dash, tough enemies can be run past (player 2026-11-28)."
+  },
+  {
+   "actor": "780_SZ_Depths/SkullKeyRelic_BP8_11",
+   "requires": "Dash>=1",
+   "why": "Silver Etched Skull 66: reachable with 1 dash from the Verdant Hollow floor, no flight (player 2026-12-01; the earlier flight-only note was a misjudged path).",
+   "confidence": "player"
+  },
+  {
+   "actor": "780_SZ_Depths/Chest7_5",
+   "requires": "MausoleumBosses & RosOrb>=3 & Dash>=5 | MausoleumBosses & Cestus & RosOrb>=3 & Dash>=4",
+   "why": "Chest 099: Verdant Hollow upper ledge, reached by exiting the Record of Sin past the tree door (3 Okbujo's Orbs); at most 1 dash once there (player-confirmed 2026-12-01). The flight alternative was a guess and is dropped.",
+   "confidence": "player"
+  },
+  {
+   "actor": "780_SZ_Depths/SkullKeyRelic_BP10_2",
+   "requires": "Dash>=1",
+   "later": false,
+   "why": "Silver Etched Skull 62: collected with a single air dash (player 2026-11-28). The atlas's 'wind dash' note had parked it on the later list."
+  },
+  {
+   "actor": "780_SZ_Depths/FishWife_Egg_Item_Bp10_15",
+   "requires": "Dash>=3",
+   "why": "Orbewa Egg 45 (sealed room): the doors are exit-only; you get in with 3 wind dashes from a nearby cliff, nothing else needed (player 2026-12-01).",
+   "confidence": "player"
+  },
+  {
+   "actor": "140_GR_ShopIsleOnly/Lizer_Potion_Spawner7",
+   "requires": "StoneDuckShopUnlock & SkullFlight",
+   "why": "Umbada's islet outside the shop: the shop teleport only lands you inside, with no exit (player 2026-11-28). Umbada's line 'you've managed to arrive on this remote islet without the usual means of transportation… I'd lost the key to the front door' means the outside is reached by other means and the front door opens from outside. Flight assumed (estimate)."
+  },
+  {
+   "actor": "140_GR_ShopIsleOnly/Lizer_Potion_Spawner4",
+   "requires": "StoneDuckShopUnlock & SkullFlight",
+   "why": "Umbada's islet outside the shop (see Star Lizard rule): flight assumed (estimate)."
+  },
+  {
+   "actor": "140_GR_ShopIsleOnly/MechaKnight_DualAxe_ShopSpawner",
+   "requires": "StoneDuckShopUnlock & SkullFlight",
+   "why": "Umbada's islet outside the shop: flight assumed (estimate)."
+  },
+  {
+   "actor": "140_GR_ShopIsleOnly/Chest31_2",
+   "requires": "StoneDuckShopUnlock & SkullFlight",
+   "why": "Umbada's islet outside the shop: flight assumed (estimate)."
+  },
+  {
+   "actor": "VideoConfigMap/Chest_Merchant2",
+   "requires": "Merchant_Chest_Key_Item & SkullFlight",
+   "why": "Mr Quackers yellow chest sits on Umbada's islet outside the shop: flight assumed (estimate)."
+  },
+  {
+   "actor": "140_GR_ShopIsleOnly/SkullKeyRelic_BP22_2",
+   "requires": "StoneDuckShopUnlock & SkullFlight",
+   "why": "Silver Etched Skull 08: outside Umbada's hut, not reachable from inside the shop (player 2026-11-28). Flight assumed (estimate)."
+  },
+  {
+   "actor": "110_GR_dungeon/Strength_Relic_BP2_2",
+   "requires": "TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data | TridentKey_00_Data & TridentKey_01_Data & TridentKey_03_Data | TridentKey_00_Data & TridentKey_01_Data & TridentKey_04_Data | TridentKey_00_Data & TridentKey_02_Data & TridentKey_03_Data | TridentKey_00_Data & TridentKey_02_Data & TridentKey_04_Data | TridentKey_00_Data & TridentKey_03_Data & TridentKey_04_Data | TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data | TridentKey_01_Data & TridentKey_02_Data & TridentKey_04_Data | TridentKey_01_Data & TridentKey_03_Data & TridentKey_04_Data | TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data",
+   "why": "Meal 11: behind a 3-slot Trident Key door in a small crypt room off the secret-door passage next to the Dagger Belt door (the one leading back to the starting camp), beside another meal. Not the main crypt, so no Dagger Belt needed (player 2026-11-28). The slots take any Trident Key (game data), so any 3 of the 5."
+  },
+  {
+   "actor": "790_SG/Mimic_SZ_Spawner",
+   "requires": "TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Dash>=1",
+   "why": "Epha Mimic: inside the ring of 8 stone doors that open when the Petrified Garden is woken: all 5 Trident Keys placed on the 5 pedestals in the central hut (game data: StoneGardenPuzzleScript → SG_Door_Beepee ×8; each pedestal takes one specific key)."
+  },
+  {
+   "actor": "790_SG/SG_Chest_BP2_5",
+   "requires": "TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Dash>=1",
+   "why": "Chest 104 + Epha Sword: inside the other ring of stone doors opened by the 5-Trident-Key pedestal puzzle (game data)."
+  },
+  {
+   "actor": "790_SG/MagicIceSword_Pickup_2",
+   "requires": "TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Dash>=1",
+   "why": "Epha Sword, in Chest 104 (5-Trident-Key puzzle)."
+  },
+  {
+   "actor": "780_SZ_Depths/Potion_Lizer_3",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2",
+   "why": "Upper Verdant Hollow temple: the 31 m lift's car starts at the top and its bottom lever does nothing until it has been ridden from the top (player 2026-11-28). Way to the top not found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/Chest35_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2",
+   "why": "Upper Verdant Hollow temple: the 31 m lift's car starts at the top and its bottom lever does nothing until it has been ridden from the top (player 2026-11-28). Way to the top not found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/RuneVisionUnlock3_Pickup_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2",
+   "why": "Upper Verdant Hollow temple: the 31 m lift's car starts at the top and its bottom lever does nothing until it has been ridden from the top (player 2026-11-28). Way to the top not found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/Chest9_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2",
+   "why": "Upper Verdant Hollow temple: the 31 m lift's car starts at the top and its bottom lever does nothing until it has been ridden from the top (player 2026-11-28). Way to the top not found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/RegenerationAmulet_Pickup_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2",
+   "why": "Upper Verdant Hollow temple: the 31 m lift's car starts at the top and its bottom lever does nothing until it has been ridden from the top (player 2026-11-28). Way to the top not found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/SkullKeyRelic_BP7_5",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2",
+   "why": "Upper Verdant Hollow temple: the 31 m lift's car starts at the top and its bottom lever does nothing until it has been ridden from the top (player 2026-11-28). Way to the top not found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/SkullKeyRelic_BP6_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2",
+   "why": "Upper Verdant Hollow temple: the 31 m lift's car starts at the top and its bottom lever does nothing until it has been ridden from the top (player 2026-11-28). Way to the top not found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/SecretWall13_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2",
+   "why": "Upper Verdant Hollow temple: the 31 m lift's car starts at the top and its bottom lever does nothing until it has been ridden from the top (player 2026-11-28). Way to the top not found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/PuwemaJadeStatue_Treasure_Pickup_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2",
+   "why": "Upper Verdant Hollow temple: the 31 m lift's car starts at the top and its bottom lever does nothing until it has been ridden from the top (player 2026-11-28). Way to the top not found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "790_SG/SecretWall3",
+   "requires": "UnknownAccess",
+   "why": "Secret Door 88: ~8 m below the east hut floor next to a one-way mini teleporter; player found no way to it with 1 dash (2026-11-28). Way in not found yet."
+  },
+  {
+   "actor": "770_SZ_Swamp/Meat_Upgrade_Pedestal2_2",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log), entering from the Petrified Garden side."
+  },
+  {
+   "actor": "770_SZ_Swamp/SecretWall7_5",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log), entering from the Petrified Garden side."
+  },
+  {
+   "actor": "770_SZ_Swamp/RottenChalice_Pickup_2",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log), entering from the Petrified Garden side."
+  },
+  {
+   "actor": "770_SZ_Swamp/Chest5_8",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log), entering from the Petrified Garden side."
+  },
+  {
+   "actor": "770_SZ_Swamp/Fish_UpgradePedestal3_5",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log), entering from the Petrified Garden side."
+  },
+  {
+   "actor": "770_SZ_Swamp/SecretWall6_2",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log), entering from the Petrified Garden side."
+  },
+  {
+   "actor": "770_SZ_Swamp/FishWife_Egg_Item_Bp5_8",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log), entering from the Petrified Garden side."
+  },
+  {
+   "actor": "790_SG/SecretWall2",
+   "requires": "Dash>=1",
+   "why": "Petrified Garden west cliff (Secret Door 87 and the three meals behind it): collected with 1 air dash (player 2026-11-28, from the overlay log). The floor model had guessed 5 dashes."
+  },
+  {
+   "actor": "790_SG/Chicken_Upgrade_Pedestal",
+   "requires": "Dash>=1",
+   "why": "Petrified Garden west cliff (Secret Door 87 and the three meals behind it): collected with 1 air dash (player 2026-11-28, from the overlay log). The floor model had guessed 5 dashes."
+  },
+  {
+   "actor": "790_SG/Fish_UpgradePedestal",
+   "requires": "Dash>=1",
+   "why": "Petrified Garden west cliff (Secret Door 87 and the three meals behind it): collected with 1 air dash (player 2026-11-28, from the overlay log). The floor model had guessed 5 dashes."
+  },
+  {
+   "actor": "790_SG/Meat_Upgrade_Pedestal",
+   "requires": "Dash>=1",
+   "why": "Petrified Garden west cliff (Secret Door 87 and the three meals behind it): collected with 1 air dash (player 2026-11-28, from the overlay log). The floor model had guessed 5 dashes."
+  },
+  {
+   "actor": "770_SZ_Swamp/Clams_Upgrade_Pedestal2_2",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log)."
+  },
+  {
+   "actor": "770_SZ_Swamp/DAquaDoorKey_BP3_8",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log)."
+  },
+  {
+   "actor": "770_SZ_Swamp/Chest3_2",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log)."
+  },
+  {
+   "actor": "770_SZ_Swamp/GenieLamp_2_Pickup1_2",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log)."
+  },
+  {
+   "actor": "770_SZ_Swamp/DAquaDoorKey_BP4_11",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log)."
+  },
+  {
+   "actor": "770_SZ_Swamp/Lobster_Upgrade_Pedestal2_2",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log)."
+  },
+  {
+   "actor": "770_SZ_Swamp/SecretWall9_11",
+   "requires": "Dash>=1",
+   "why": "Rotting Cavern: collected with 1 air dash (player 2026-11-28, from the overlay log)."
+  },
+  {
+   "actor": "780_SZ_Depths/SkullKeyRelic_BP9_14",
+   "requires": "SkullFlight",
+   "why": "Silver Etched Skull 67: flight only (player-confirmed 2026-12-01).",
+   "confidence": "player"
+  },
+  {
+   "actor": "775_JigekiTemple/FishWife_Egg_Item_Bp2_2",
+   "requires": "TiaraPlacedRWW & TiaraPlacedWRW & TiaraPlacedWWW & TiaraPlacedWRR & Dash>=4",
+   "why": "Orbewa Egg 44: upper Jigeki Temple hall, east of the lift top, in front of the sanctum door (game data). In the upper Jigeki Temple (north room under the Obmuer altar column / temple corridor): reached via the tiara altar, 4 tiaras + 4 dashes (player-confirmed 2026-12-01)."
+  },
+  {
+   "actor": "775_JigekiTemple/FishWifeEvil_Spawner",
+   "requires": "OrangeCypher & JIgeki_Key_1_Item & JIgeki_Key_2_Item & JIgeki_Key_3_Item & Dash>=1",
+   "why": "Irdunuub, Priestess of Jigeki: behind the Jigeki sanctum door (3 Jigeki key pieces), reached via the Orange-seal lift (game data)."
+  },
+  {
+   "actor": "770_SZ_Swamp/DAquaDoorKey_BP2_5",
+   "requires": "Dash>=2",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Dark Triangular Slate 2: inside the ring of shrine gates; the 4 levers that open them are also inside, and the way in is a separate path you have to come round to and jump in from (player 2026-11-28). Not found yet."
+  },
+  {
+   "actor": "780_SZ_Depths/Chest31_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2 & Josami_Key_Red_Item",
+   "why": "Blood Angel pit area (Verdant Hollow 33-34): fenced and gated from outside (player 2026-11-28); assumed reached from the upper temple (the 31 m lift's bottom is in the same area), whose way in isn't found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/JosamiSword_Pickup_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2 & Josami_Key_Red_Item",
+   "why": "Blood Angel pit area (Verdant Hollow 33-34): fenced and gated from outside (player 2026-11-28); assumed reached from the upper temple (the 31 m lift's bottom is in the same area), whose way in isn't found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/Chest32",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2 & Josami_Key_Red_Item",
+   "why": "Blood Angel pit area (Verdant Hollow 33-34): fenced and gated from outside (player 2026-11-28); assumed reached from the upper temple (the 31 m lift's bottom is in the same area), whose way in isn't found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "780_SZ_Depths/josamiegg",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2 & Josami_Key_Red_Item",
+   "why": "Blood Angel pit area (Verdant Hollow 33-34): fenced and gated from outside (player 2026-11-28); assumed reached from the upper temple (the 31 m lift's bottom is in the same area), whose way in isn't found yet. Player 2026-12-01: reached the Crumbling Fortress save; upper Verdant Hollow (both boss arenas, the loop-backs to middle Verdant Hollow, the Ending 2 pieces) needs the 4 dark slates + 2 dashes."
+  },
+  {
+   "actor": "740_SZ_Prison/Fish_UpgradePedestal_2",
+   "requires": "Dash>=3",
+   "why": "Grilled Fish (meal 65): across a very large pit from the Crimson Grotto save; probably 3-4 air dashes (player estimate 2026-11-28)."
+  },
+  {
+   "actor": "740_SZ_Prison/Golem_Obsidian_Spawner_2",
+   "requires": "Dash>=3",
+   "why": "Obsidian Golem: across the same large pit from the Crimson Grotto save as meal 65; probably 3-4 air dashes (player estimate 2026-11-28)."
+  },
+  {
+   "actor": "770_SZ_Swamp/Ballooner_Big_Spawner2",
+   "requires": "Dash>=2",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28)."
+  },
+  {
+   "actor": "770_SZ_Swamp/Chest4_5",
+   "requires": "Dash>=3",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28). Player 2026-12-01: needs 3 dashes to get around the wall to the chest."
+  },
+  {
+   "actor": "770_SZ_Swamp/Chest6_11",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2 & RuneVisionCharm & RuneVisionUnlock4",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28). Player 2026-11-30: behind a poisonous waterfall; the other entrance's gate lever is inside the same cave. Pak: that waterfall (MPSwampwaterfall_11/_12, SwampPoison_2_Falls) is cleansed by CurseFountain_02 (centre, -20098,-24924), which needs its 3 Jigeki runes hit: Jigeki_Rune_BP8_11 (-17422,-24222), BP9_14 (-21307,-24894), BP10_17 (-18325,-27527; on the raised centre next to the Star Lizard, so past the temple). TENTATIVE: rune reachability assumed = temple side (4 slates + 2 dashes). Jigeki runes are interact switches that need the Mask of Second Sight + Jigeki's Lens (RuneButton.GetInteractInfo)."
+  },
+  {
+   "actor": "770_SZ_Swamp/Chest7_14",
+   "requires": "Dash>=2",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28)."
+  },
+  {
+   "actor": "770_SZ_Swamp/Chicken_Upgrade_Pedestal3_2",
+   "requires": "Dash>=2",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28)."
+  },
+  {
+   "actor": "770_SZ_Swamp/CitrineJigekiStatue_Pickup_2",
+   "requires": "TiaraPlacedRWW & TiaraPlacedWRW & TiaraPlacedWWW & TiaraPlacedWRR & Dash>=4",
+   "why": "Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28). In the upper Jigeki Temple (north room under the Obmuer altar column / temple corridor): reached via the tiara altar, 4 tiaras + 4 dashes (player-confirmed 2026-12-01)."
+  },
+  {
+   "actor": "770_SZ_Swamp/Fish_UpgradePedestal2_2",
+   "requires": "TiaraPlacedRWW & TiaraPlacedWRW & TiaraPlacedWWW & TiaraPlacedWRR & Dash>=4",
+   "why": "Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28). In the upper Jigeki Temple (north room under the Obmuer altar column / temple corridor): reached via the tiara altar, 4 tiaras + 4 dashes (player-confirmed 2026-12-01)."
+  },
+  {
+   "actor": "770_SZ_Swamp/GiantFish_Spawner_BP",
+   "requires": "Dash>=1",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28). Player 2026-11-30: the lake needs only 1 dash."
+  },
+  {
+   "actor": "770_SZ_Swamp/Potion_Lizer_2",
+   "requires": "Dash>=1",
+   "why": "Gleaming Star Lizard next to Dark Slate 4 / meal 79 in the west end of the cavern: killed by the player 2026-11-29 (same area as those 1-dash checks; dash count assumed, not separately confirmed)."
+  },
+  {
+   "actor": "770_SZ_Swamp/SecretWall10_14",
+   "requires": "Dash>=2",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28)."
+  },
+  {
+   "actor": "770_SZ_Swamp/SecretWall11_17",
+   "requires": "TiaraPlacedRWW & TiaraPlacedWRW & TiaraPlacedWWW & TiaraPlacedWRR & Dash>=4",
+   "why": "Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28). In the upper Jigeki Temple (north room under the Obmuer altar column / temple corridor): reached via the tiara altar, 4 tiaras + 4 dashes (player-confirmed 2026-12-01)."
+  },
+  {
+   "actor": "770_SZ_Swamp/SecretWall12_20",
+   "requires": "Dash>=2",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28)."
+  },
+  {
+   "actor": "770_SZ_Swamp/SecretWall8_8",
+   "requires": "Dash>=2",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28)."
+  },
+  {
+   "actor": "770_SZ_Swamp/WingCrystal_Pickup_BP1_2",
+   "requires": "Dash>=3",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28). Player 2026-12-01: needs 3 dashes to get around the wall to the chest."
+  },
+  {
+   "actor": "770_SZ_Swamp/XPIncreaseCharm_Pickup_2",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2 & RuneVisionCharm & RuneVisionUnlock4",
+   "why": "Lever cave / Crumbling Fortress side of the Rotting Cavern: 2 wind dashes from the broken bridge piece in the water by the Rotting Cavern Wing Altar lead straight into the lever cave; everything here is presumed reachable from there (player 2026-11-30, tentative per check). Was: UnknownAccess. Rotting Cavern leftover: not reachable with 1 air dash; presumed gated by other requirements (shrine-ring levers, one-lever water gates, high north ledges, miniboss arenas). Revisit later to find the minimum requirement (player 2026-11-28). Player 2026-11-30: behind a poisonous waterfall; the other entrance's gate lever is inside the same cave. Pak: that waterfall (MPSwampwaterfall_11/_12, SwampPoison_2_Falls) is cleansed by CurseFountain_02 (centre, -20098,-24924), which needs its 3 Jigeki runes hit: Jigeki_Rune_BP8_11 (-17422,-24222), BP9_14 (-21307,-24894), BP10_17 (-18325,-27527; on the raised centre next to the Star Lizard, so past the temple). TENTATIVE: rune reachability assumed = temple side (4 slates + 2 dashes). Jigeki runes are interact switches that need the Mask of Second Sight + Jigeki's Lens (RuneButton.GetInteractInfo)."
+  },
+  {
+   "actor": "200_AQ/SecretWall41_2",
+   "requires": "Dagoom",
+   "why": "Upper temple platform: Reached only by beating Dagoom and riding his exit lift up (player 2026-11-28)"
+  },
+  {
+   "actor": "200_AQ/SecretWall42_5",
+   "requires": "Dagoom",
+   "why": "Upper temple platform: Reached only by beating Dagoom and riding his exit lift up (player 2026-11-28)"
+  },
+  {
+   "actor": "200_AQ/Chicken_Upgrade_Pedestal5_2",
+   "requires": "Dagoom",
+   "why": "Upper temple platform: Reached only by beating Dagoom and riding his exit lift up (player 2026-11-28)"
+  },
+  {
+   "actor": "200_AQ/SkullKeyRelic_BP6_14",
+   "requires": "Dagoom",
+   "why": "Upper temple platform: Reached only by beating Dagoom and riding his exit lift up (player 2026-11-28)"
+  },
+  {
+   "actor": "200_AQ/FishMaidenTiara_WRW_BP_2",
+   "requires": "Dagoom",
+   "why": "Upper temple platform: Reached only by beating Dagoom and riding his exit lift up (player 2026-11-28)"
+  },
+  {
+   "actor": "200_AQ/FishWife_Egg_Item_Bp",
+   "requires": "Dagoom & Dash>=4",
+   "why": "Reached from the gargoyle torch platform, which needs Dagoom beaten; 4 dashes (player 2026-12-01)."
+  },
+  {
+   "actor": "200_AQ/RaiderNecklace_Pickup_2",
+   "requires": "Dash>=3",
+   "why": "Raider Necklace (Obmuer island): needs 3 air dashes; it sits right by a secondary temple entrance (player 2026-11-28)."
+  },
+  {
+   "actor": "210_AQ_underground/RaiderNecklace_Pickup4",
+   "requires": "Dagoom",
+   "why": "Reached only by beating Dagoom and riding his exit lift up (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chest29",
+   "requires": "Dagoom",
+   "why": "Reached only by beating Dagoom and riding his exit lift up (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/DefaultDagger_Pickup",
+   "requires": "Dagoom",
+   "why": "Reached only by beating Dagoom and riding his exit lift up (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/SecretWall9",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/SecretWall7",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chest2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Needle_Pickup1_2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Needle_Pickup2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Needle_Pickup3",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Needle_Pickup4",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/SkullKeyRelic_BP8_2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/BookKey_00_Jigeki_BP",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/COL_2Aqua_Meat_03",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chest17",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/JigekiStatueSilver_Pickup",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chicken_Health_Pedestal_BP5",
+   "requires": "TridentKey_00_Data & TridentKey_01_Data & Dash>=3 | TridentKey_00_Data & TridentKey_02_Data & Dash>=3 | TridentKey_00_Data & TridentKey_03_Data & Dash>=3 | TridentKey_00_Data & TridentKey_04_Data & Dash>=3 | TridentKey_01_Data & TridentKey_02_Data & Dash>=3 | TridentKey_01_Data & TridentKey_03_Data & Dash>=3 | TridentKey_01_Data & TridentKey_04_Data & Dash>=3 | TridentKey_02_Data & TridentKey_03_Data & Dash>=3 | TridentKey_02_Data & TridentKey_04_Data & Dash>=3 | TridentKey_03_Data & TridentKey_04_Data & Dash>=3",
+   "why": "Roasted Poultry (meal 14) and Chest 019 (Silver Fish Treasure): two separate checks past the pit, both behind a 2-trident door (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chest22",
+   "requires": "TridentKey_00_Data & TridentKey_01_Data & Dash>=3 | TridentKey_00_Data & TridentKey_02_Data & Dash>=3 | TridentKey_00_Data & TridentKey_03_Data & Dash>=3 | TridentKey_00_Data & TridentKey_04_Data & Dash>=3 | TridentKey_01_Data & TridentKey_02_Data & Dash>=3 | TridentKey_01_Data & TridentKey_03_Data & Dash>=3 | TridentKey_01_Data & TridentKey_04_Data & Dash>=3 | TridentKey_02_Data & TridentKey_03_Data & Dash>=3 | TridentKey_02_Data & TridentKey_04_Data & Dash>=3 | TridentKey_03_Data & TridentKey_04_Data & Dash>=3",
+   "why": "Roasted Poultry (meal 14) and Chest 019 (Silver Fish Treasure): two separate checks past the pit, both behind a 2-trident door (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/JewelledSilverFish_Pickup",
+   "requires": "TridentKey_00_Data & TridentKey_01_Data & Dash>=3 | TridentKey_00_Data & TridentKey_02_Data & Dash>=3 | TridentKey_00_Data & TridentKey_03_Data & Dash>=3 | TridentKey_00_Data & TridentKey_04_Data & Dash>=3 | TridentKey_01_Data & TridentKey_02_Data & Dash>=3 | TridentKey_01_Data & TridentKey_03_Data & Dash>=3 | TridentKey_01_Data & TridentKey_04_Data & Dash>=3 | TridentKey_02_Data & TridentKey_03_Data & Dash>=3 | TridentKey_02_Data & TridentKey_04_Data & Dash>=3 | TridentKey_03_Data & TridentKey_04_Data & Dash>=3",
+   "why": "Roasted Poultry (meal 14) and Chest 019 (Silver Fish Treasure): two separate checks past the pit, both behind a 2-trident door (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/SecretWall8_2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/COL_2Aqua_Meat_02_0",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/SkullKeyRelic_BP21_2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chest32_2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/ChickenBossNecklace_Pickup_2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Potion_Lizer_6",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/EnemySpawner2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chest5",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Hammer_Pickup",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/FishManerSpawner17",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/FishWife_Egg_Item_Bp6",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/EnemySpawner",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/SkullKeyRelic_BP5",
+   "requires": "@Trident1 & SkullFlight",
+   "why": "Silver Etched Skull 11: very high in the air past the pit; only flight gets you up there (player 2026-12-01; 5 dashes are not enough).",
+   "confidence": "player"
+  },
+  {
+   "actor": "210_AQ_underground/SecretWall17_2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/HellSlime_Disease_Spawner",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chest4",
+   "requires": "TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data | TridentKey_00_Data & TridentKey_01_Data & TridentKey_03_Data | TridentKey_00_Data & TridentKey_01_Data & TridentKey_04_Data | TridentKey_00_Data & TridentKey_02_Data & TridentKey_03_Data | TridentKey_00_Data & TridentKey_02_Data & TridentKey_04_Data | TridentKey_00_Data & TridentKey_03_Data & TridentKey_04_Data | TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data | TridentKey_01_Data & TridentKey_02_Data & TridentKey_04_Data | TridentKey_01_Data & TridentKey_03_Data & TridentKey_04_Data | TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data",
+   "why": "Chest 022 (Engraved Halberd): 3 trident keys on top of the deep-wing entry (3 dashes, or 4 slates + 2 dashes) (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Halberd_Pickup",
+   "requires": "TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data | TridentKey_00_Data & TridentKey_01_Data & TridentKey_03_Data | TridentKey_00_Data & TridentKey_01_Data & TridentKey_04_Data | TridentKey_00_Data & TridentKey_02_Data & TridentKey_03_Data | TridentKey_00_Data & TridentKey_02_Data & TridentKey_04_Data | TridentKey_00_Data & TridentKey_03_Data & TridentKey_04_Data | TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data | TridentKey_01_Data & TridentKey_02_Data & TridentKey_04_Data | TridentKey_01_Data & TridentKey_03_Data & TridentKey_04_Data | TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data",
+   "why": "Chest 022 (Engraved Halberd): 3 trident keys on top of the deep-wing entry (3 dashes, or 4 slates + 2 dashes) (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chest15",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Chest 015 (Poison Resist Tiara): past the pit, 1 trident key + 3 dashes (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/PoisonResistTiara_Pickup",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Chest 015 (Poison Resist Tiara): past the pit, 1 trident key + 3 dashes (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/FishWife_Egg_Item_Bp2",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chest16",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/WeakenResistCrown_Pickup",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/COL_2Aqua_Fish_04",
+   "requires": "TridentKey_00_Data & Dash>=3 | TridentKey_01_Data & Dash>=3 | TridentKey_02_Data & Dash>=3 | TridentKey_03_Data & Dash>=3 | TridentKey_04_Data & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/Chicken_Health_Pedestal_BP6",
+   "requires": "Dash>=3",
+   "why": "Roasted Poultry (meal 15): only reached by dropping in from the 3-dash side entrance; no trident key needed (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/COL_2Aqua_Gem_03",
+   "requires": "TridentKey_00_Data | TridentKey_01_Data | TridentKey_02_Data | TridentKey_03_Data | TridentKey_04_Data",
+   "why": "Obmuer deep wing past the side-entrance drop room: a trident door needs at least 1 trident key (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/SkullKeyRelic_BP9",
+   "requires": "@Trident1 & SkullFlight",
+   "why": "Far-out low area past the Wind Gem ledge (~35 m glide, 13 m drop): flight only, dashes are not enough (player 2026-12-01).",
+   "confidence": "player"
+  },
+  {
+   "actor": "210_AQ_underground/Lobster_UltChargeSpeedRelic3",
+   "requires": "@Trident1 & SkullFlight",
+   "why": "Far-out low area past the Wind Gem ledge (~35 m glide, 13 m drop): flight only, dashes are not enough (player 2026-12-01).",
+   "confidence": "player"
+  },
+  {
+   "actor": "210_AQ_underground/Fishman_Boss_Crown_Pickup",
+   "requires": "@Trident1 & SkullFlight",
+   "why": "Far-out low area past the Wind Gem ledge (~35 m glide, 13 m drop): flight only, dashes are not enough (player 2026-12-01).",
+   "confidence": "player"
+  },
+  {
+   "actor": "210_AQ_underground/Potion_Lizer_02",
+   "requires": "Dash>=3",
+   "why": "Aquatic Star Lizard (deep wing): only reachable with 3 dashes; slates don't help (player 2026-11-28)"
+  },
+  {
+   "actor": "210_AQ_underground/WeaponUpgradeUnlock_2_PickupBP_2",
+   "requires": "TridentKey_00_Data & OrangeCypher & Dash>=3 | TridentKey_01_Data & OrangeCypher & Dash>=3 | TridentKey_02_Data & OrangeCypher & Dash>=3 | TridentKey_03_Data & OrangeCypher & Dash>=3 | TridentKey_04_Data & OrangeCypher & Dash>=3",
+   "why": "Obmuer deep wing past the Emerald Key room: 1 trident key gets you in (lever doors let you reuse it), then 3 dashes to cross the big pit (player 2026-11-28)"
+  },
+  {
+   "actor": "200_AQ/Gargler_Regular_Spawner_2",
+   "requires": "Dagoom & Dash>=3",
+   "why": "Flesh Gargoyle: Only reachable from very high up on the island, after Dagoom, with 3 dashes (player 2026-11-28)"
+  },
+  {
+   "actor": "200_AQ/FishWife_Egg_Item_Bp9_2",
+   "requires": "Dagoom & Dash>=3",
+   "why": "Orbewa Egg 09: Only reachable from very high up on the island, after Dagoom, with 3 dashes (player 2026-11-28)"
+  },
+  {
+   "actor": "710_SZ_AQ/Potion_Lizer_2",
+   "requires": "Dash>=3",
+   "why": "Obmuer underground (Shadow Zone): needs exactly 3 dashes, nothing else (player 2026-11-29)"
+  },
+  {
+   "actor": "710_SZ_AQ/SecretWall_2",
+   "requires": "Dash>=3",
+   "why": "Obmuer underground (Shadow Zone): only gated by the 3 dashes to the side entrance (player-confirmed 2026-11-29)"
+  },
+  {
+   "actor": "710_SZ_AQ/FishWife_Egg_Item_Bp_2",
+   "requires": "Dash>=3",
+   "why": "Obmuer underground (Shadow Zone): only gated by the 3 dashes to the side entrance (player-confirmed 2026-11-29)"
+  },
+  {
+   "actor": "710_SZ_AQ/Oldnotes_00_Inspect_BP2_2",
+   "requires": "Dash>=3",
+   "why": "Obmuer underground (Shadow Zone): needs exactly 3 dashes, nothing else (player 2026-11-29)"
+  },
+  {
+   "actor": "200_AQ/Chest_Raiders_2",
+   "requires": "RaidersKey_Item & Dash>=3",
+   "why": "Raiders' chest on Obmuer island: the Raider's Key (Aganmi) + 3 dashes (player 2026-11-29)"
+  },
+  {
+   "actor": "200_AQ/Chest_Raiders2_5",
+   "requires": "RaidersKey_Item & Dash>=3",
+   "why": "Raiders' chest on Obmuer island: the Raider's Key (Aganmi) + 3 dashes (player 2026-11-29)"
+  },
+  {
+   "actor": "200_AQ/Katar_WeaponVisuals_2",
+   "requires": "RaidersKey_Item & Dash>=3",
+   "why": "Raiders' chest on Obmuer island: the Raider's Key (Aganmi) + 3 dashes (player 2026-11-29)"
+  },
+  {
+   "actor": "200_AQ/FancyCompass_Pickup_2",
+   "requires": "RaidersKey_Item & Dash>=3",
+   "why": "Raiders' chest on Obmuer island: the Raider's Key (Aganmi) + 3 dashes (player 2026-11-29)"
+  },
+  {
+   "actor": "200_AQ/FishMaidenTiara_WRR_BP_2",
+   "requires": "Dagoom & Dash>=4",
+   "why": "Fish Maiden Tiara: 2 more dashes across the pillars from Orbewa Egg 07, which is reached from the gargoyle torch platform (needs Dagoom); kept at Dagoom + 4 dashes (player 2026-12-01)."
+  },
+  {
+   "actor": "200_AQ/FishMaidenTiara_WWW_BP_2",
+   "requires": "Dagoom & Dash>=4",
+   "why": "Fish Maiden Tiara: 2 more dashes across the pillars from Orbewa Egg 07, which is reached from the gargoyle torch platform (needs Dagoom); kept at Dagoom + 4 dashes (player 2026-12-01)."
+  },
+  {
+   "actor": "200_AQ/Chest21_2",
+   "requires": "Dash>=4 | SkullFlight",
+   "why": "Obmuer temple rooftop: the only way up is 4 dashes (over the pillar by Orbewa Egg 07) or flight (player 2026-11-29)"
+  },
+  {
+   "actor": "200_AQ/FishMaidenTiara_RWW_BP_2",
+   "requires": "Dagoom & Dash>=4",
+   "why": "Fish Maiden Tiara: 2 more dashes across the pillars from Orbewa Egg 07, which is reached from the gargoyle torch platform (needs Dagoom); kept at Dagoom + 4 dashes (player 2026-12-01)."
+  },
+  {
+   "actor": "200_AQ/FishWife_Egg_Item_Bp5_5",
+   "requires": "Dash>=4 | SkullFlight",
+   "why": "Obmuer temple rooftop: the only way up is 4 dashes (over the pillar by Orbewa Egg 07) or flight (player 2026-11-29)"
+  },
+  {
+   "actor": "790_SG/WhaleKing_SZ_Spawner_2",
+   "requires": "Dash>=4",
+   "why": "Lost King Ojjama arena needs 4 dashes to reach (player 2026-12-01)."
+  },
+  {
+   "actor": "130_GR_outerisles/FishWife_Egg_Item_Bp13_6",
+   "why": "Player 2026-12-01: 4 dashes from the top of Deimpo Mausoleum.",
+   "requires": "Dash>=4"
+  },
+  {
+   "actor": "130_GR_outerisles/AncientVintageBottle_Pickup_2",
+   "why": "Player 2026-12-01: Outer Isles from the top of Deimpo Mausoleum; 4 dashes.",
+   "requires": "Dash>=4"
+  },
+  {
+   "actor": "130_GR_outerisles/SkullKeyRelic_BP16_2",
+   "why": "Player 2026-12-01: Outer Isles from the top of Deimpo Mausoleum; 4 dashes + Cestus, or flight.",
+   "requires": "Dash>=4 & Cestus | SkullFlight"
+  },
+  {
+   "actor": "130_GR_outerisles/Sci_Chest_00_2",
+   "why": "Player 2026-12-01: Outer Isles from the top of Deimpo Mausoleum; along the path, 4 dashes.",
+   "requires": "Dash>=4"
+  },
+  {
+   "actor": "130_GR_outerisles/WeaponXPPotion_Pickup_Bp_2",
+   "why": "Player 2026-12-01: Outer Isles from the top of Deimpo Mausoleum; along the path, 4 dashes.",
+   "requires": "Dash>=4"
+  },
+  {
+   "actor": "130_GR_outerisles/Lizer_Potion_Spawner9",
+   "why": "Player 2026-12-01: Outer Isles from the top of Deimpo Mausoleum; along the path, 4 dashes.",
+   "requires": "Dash>=4"
+  },
+  {
+   "actor": "130_GR_outerisles/SkullKeyRelic_BP2_2",
+   "why": "Player 2026-12-01: Outer Isles from the top of Deimpo Mausoleum; on top of the building, flight only.",
+   "requires": "SkullFlight"
+  },
+  {
+   "actor": "130_GR_outerisles/FishWife_Egg_Item_Bp18_0",
+   "why": "Player 2026-12-01: dropping down the channel/shaft on the approach to the Wodaso lens lands on it: Deimpo access + 4 dashes (Cestus/flight no longer needed).",
+   "requires": "AcidVial & KnifeBelt_KeyItem & DefaultDagger & Torch_Weapon_Item & Dash>=4"
+  },
+  {
+   "actor": "510_AUT_droptunnel/RuneVisionUnlock2_Pickup_2",
+   "why": "Player 2026-12-01: Wodaso round house on the Outer Isles, island-hopped from the top of Deimpo Mausoleum: Deimpo access + 4 dashes (not from inside the shaft).",
+   "requires": "AcidVial & KnifeBelt_KeyItem & DefaultDagger & Torch_Weapon_Item & Dash>=4"
+  }
+ ],
+ "area_defaults": {
+  "gr": "",
+  "*": "Dash>=1"
+ },
+ "dash_stops_add": "Stops whose route note needs N wind dashes get Dash>=N added to their requirement.",
+ "extra_stops": [
+  {
+   "area": "gr",
+   "actor": "110_GR_dungeon/PandoraBlade_Pickup_2",
+   "label": "Pandora Blade · Weapon pickup (crypt)",
+   "x": 2695,
+   "y": -2682,
+   "z": -1293,
+   "requires": "KnifeBelt_KeyItem & Throwable>=1",
+   "why": "In the crypt with the Sword Shrine Key; reachable once the diamond button opens SecretWall21 (no dash needed per player).",
+   "grants": [
+    "Pandora"
+   ]
+  },
+  {
+   "area": "umbada",
+   "actor": "140_GR_ShopIsleOnly/Merchant_Idle_Shop_5#Cestus",
+   "label": "SHOP: Buy the Cestus (20 Ancient Coins) — Umbada's shop",
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
+   "requires": "StoneDuckShopUnlock",
+   "grants": [
+    "Cestus"
+   ],
+   "why": "Umbada's Trading Outpost opens with the Stone Duck Figurine (vanilla: Shrine Guardian); reach it from any Crystal Monument, e.g. the Knight's Encampment. Mark this stop done after buying. Purchases sit in the 'later' list so saving up Ancient Coins never holds up the route.",
+   "later": true
+  },
+  {
+   "area": "lib",
+   "actor": "spawn/Ice_Dagger_Pickup_C",
+   "label": "NPC: Wourha bestiary reward 2 (50%) · Epha Dagger (ice throwing dagger)",
+   "x": 30373,
+   "y": -502,
+   "z": 8400,
+   "requires": "MausoleumBosses & Torch_Weapon_Item",
+   "why": "Knowledge Keeper Wourha, bestiary reward (talk to her after reaching the threshold; she spawns the item, the overlay ticks it when you pick it up).",
+   "later": true,
+   "grants": [
+    "FreezeDagger"
+   ]
+  },
+  {
+   "area": "lib",
+   "actor": "spawn/BloodyClaw_PickupBP_C",
+   "label": "NPC: Wourha bestiary reward 3 (75%) · Ripping Talon",
+   "x": 30373,
+   "y": -502,
+   "z": 8400,
+   "requires": "CastleDukes & Torch_Weapon_Item",
+   "why": "Knowledge Keeper Wourha, bestiary reward (talk to her after reaching the threshold; she spawns the item, the overlay ticks it when you pick it up).",
+   "later": true
+  },
+  {
+   "area": "lib",
+   "actor": "spawn/GoldenHourglass_Pickup_C",
+   "label": "NPC: Wourha bestiary reward 4 (100%) · Extravagant Hourglass",
+   "x": 30373,
+   "y": -502,
+   "z": 8400,
+   "requires": "BestiaryFull & Torch_Weapon_Item",
+   "why": "Knowledge Keeper Wourha, bestiary reward (talk to her after reaching the threshold; she spawns the item, the overlay ticks it when you pick it up).",
+   "later": true
+  },
+  {
+   "area": "maus",
+   "actor": "450_MAUS_darkmaze/Meat_Strength_Pickup",
+   "label": "Food: Broiled Meat (loose, no ticket)",
+   "x": -11296,
+   "y": 14395,
+   "z": -8262,
+   "ids": [
+    "collect:food:A09CDD5D-44A6325F-513CCEA1-EAF849F6"
+   ],
+   "why": "Loose food upgrade, loose food in the Deimpo dark maze (game data). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "au",
+   "actor": "500_AUT/Chicken_Upgrade_Pickup2_2",
+   "label": "Food: Roasted Poultry (loose, no ticket)",
+   "x": -50467,
+   "y": 59863,
+   "z": -36381,
+   "ids": [
+    "collect:food:13108D59-4B0E2F43-995F79A4-7AA97014"
+   ],
+   "why": "Loose food upgrade, loose on a table behind Secret Door 36 (by the north power tower), no ticket or cloche (player 2026-11-30). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "au",
+   "actor": "500_AUT/Clam_Upgrade_Pickup2_2",
+   "label": "Food: Steamed Clams (loose, no ticket)",
+   "x": -50450,
+   "y": 59669,
+   "z": -36381,
+   "ids": [
+    "collect:food:4B3CCEED-4FEB0CDA-A06CA08B-C47097E7"
+   ],
+   "why": "Loose food upgrade, loose on a table behind Secret Door 36 (by the north power tower), no ticket or cloche (player 2026-11-30). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "au",
+   "actor": "500_AUT/Fish_UpgradePickup2_2",
+   "label": "Food: Grilled Fish (loose, no ticket)",
+   "x": -50504,
+   "y": 59832,
+   "z": -36381,
+   "ids": [
+    "collect:food:90B334F5-4DD76A18-F67362AA-A0097C7E"
+   ],
+   "why": "Loose food upgrade, loose on a table behind Secret Door 36 (by the north power tower), no ticket or cloche (player 2026-11-30). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "au",
+   "actor": "500_AUT/Lobster_Upgrade_Pickup2_2",
+   "label": "Food: Baked Lobster (loose, no ticket)",
+   "x": -50411,
+   "y": 59646,
+   "z": -36381,
+   "ids": [
+    "collect:food:8A5AF2C2-489255AF-A0D3A992-DBDB5879"
+   ],
+   "why": "Loose food upgrade, loose on a table behind Secret Door 36 (by the north power tower), no ticket or cloche (player 2026-11-30). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "au",
+   "actor": "500_AUT/Meat_Upgrade_Pickup2_2",
+   "label": "Food: Broiled Meat (loose, no ticket)",
+   "x": -50472,
+   "y": 59779,
+   "z": -36381,
+   "ids": [
+    "collect:food:7E62BDD5-47AB94CE-32EE3580-88094740"
+   ],
+   "why": "Loose food upgrade, loose on a table behind Secret Door 36 (by the north power tower), no ticket or cloche (player 2026-11-30). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "cs",
+   "actor": "600_Castle/Chicken_Upgrade_Pickup_2",
+   "label": "Food: Roasted Poultry (loose, no ticket)",
+   "x": -63738,
+   "y": -21635,
+   "z": -36769,
+   "ids": [
+    "collect:food:4ACAD5D6-4F1178A6-2E00B4A6-1D8768A5"
+   ],
+   "why": "Loose food upgrade, loose food in Siraatsu Castle (game data; placed like the Ancient World set). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "cs",
+   "actor": "600_Castle/Clam_Upgrade_Pickup_2",
+   "label": "Food: Steamed Clams (loose, no ticket)",
+   "x": -65816,
+   "y": -22288,
+   "z": -36774,
+   "ids": [
+    "collect:food:500E5D83-461303B5-8C43DA8E-89D8B1B1"
+   ],
+   "why": "Loose food upgrade, loose food in Siraatsu Castle (game data; placed like the Ancient World set). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "cs",
+   "actor": "600_Castle/Fish_UpgradePickup_2",
+   "label": "Food: Grilled Fish (loose, no ticket)",
+   "x": -64224,
+   "y": -21988,
+   "z": -36769,
+   "ids": [
+    "collect:food:5C013950-46C9864F-FDB8329B-21F7E077"
+   ],
+   "why": "Loose food upgrade, loose food in Siraatsu Castle (game data; placed like the Ancient World set). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "cs",
+   "actor": "600_Castle/Lobster_Upgrade_Pickup_2",
+   "label": "Food: Baked Lobster (loose, no ticket)",
+   "x": -66242,
+   "y": -22716,
+   "z": -36769,
+   "ids": [
+    "collect:food:3414FB19-497F62BA-B2FA538A-19BF4141"
+   ],
+   "why": "Loose food upgrade, loose food in Siraatsu Castle (game data; placed like the Ancient World set). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "cs",
+   "actor": "600_Castle/Meat_Upgrade_Pickup_2",
+   "label": "Food: Broiled Meat (loose, no ticket)",
+   "x": -64927,
+   "y": -21955,
+   "z": -36769,
+   "ids": [
+    "collect:food:68A38E11-4F64A52D-B25BB590-09D8DA1F"
+   ],
+   "why": "Loose food upgrade, loose food in Siraatsu Castle (game data; placed like the Ancient World set). The game logs no pickup event for food, so this ticks from the save (its GUID) when the game saves.",
+   "food": true
+  },
+  {
+   "area": "cs",
+   "actor": "600_Castle/BloodPool_EnemySpawner_2",
+   "label": "BOSS: Blood ritual pair (Castle arena)",
+   "x": -51781,
+   "y": -20994,
+   "z": -35354,
+   "ids": [
+    "collect:boss:55116840-42132054-7FD375BC-53A2891D"
+   ],
+   "requires": "",
+   "grants": [
+    "CastleBloodDuo"
+   ],
+   "priority": true,
+   "why": "A pair of blood bosses that rise from the ritual blood pool in a Castle arena (BloodPool_EnemySpawner, group BloodPoolDuo; not on the atlas). Behind the Seal Breaker of Pentacles. Player 2026-11-30: probably also needed to open the foyer door to the Queen."
+  }
+ ]
+}

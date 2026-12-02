@@ -1,0 +1,308 @@
+[
+ {
+  "name": "gr",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/gr.png"
+ },
+ {
+  "name": "gr__1",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/gr__1.png"
+ },
+ {
+  "name": "gr__2",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/gr__2.png"
+ },
+ {
+  "name": "gr__3",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/gr__3.png"
+ },
+ {
+  "name": "gr__4",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/gr__4.png"
+ },
+ {
+  "name": "aqr",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/aqr.png"
+ },
+ {
+  "name": "aqr__1",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/aqr__1.png"
+ },
+ {
+  "name": "aqr__2",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/aqr__2.png"
+ },
+ {
+  "name": "aqr__3",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/aqr__3.png"
+ },
+ {
+  "name": "aqr__4",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/aqr__4.png"
+ },
+ {
+  "name": "aqr__5",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/aqr__5.png"
+ },
+ {
+  "name": "aqr__6",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/aqr__6.png"
+ },
+ {
+  "name": "lib",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/lib.png"
+ },
+ {
+  "name": "lib__1",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/lib__1.png"
+ },
+ {
+  "name": "lib__2",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/lib__2.png"
+ },
+ {
+  "name": "lib__3",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/lib__3.png"
+ },
+ {
+  "name": "lib__4",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/lib__4.png"
+ },
+ {
+  "name": "maus",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/maus.png"
+ },
+ {
+  "name": "maus__1",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/maus__1.png"
+ },
+ {
+  "name": "maus__2",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/maus__2.png"
+ },
+ {
+  "name": "maus__3",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/maus__3.png"
+ },
+ {
+  "name": "maus__4",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/maus__4.png"
+ },
+ {
+  "name": "au-droptunnel",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/au-droptunnel.png"
+ },
+ {
+  "name": "au",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/au.png"
+ },
+ {
+  "name": "au__1",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/au__1.png"
+ },
+ {
+  "name": "au__2",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/au__2.png"
+ },
+ {
+  "name": "au__3",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/au__3.png"
+ },
+ {
+  "name": "au__4",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/au__4.png"
+ },
+ {
+  "name": "cs",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/cs.png"
+ },
+ {
+  "name": "cs__1",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/cs__1.png"
+ },
+ {
+  "name": "cs__2",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/cs__2.png"
+ },
+ {
+  "name": "cs__3",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/cs__3.png"
+ },
+ {
+  "name": "cs__4",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/cs__4.png"
+ },
+ {
+  "name": "ros",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/ros.png"
+ },
+ {
+  "name": "ros__1",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/ros__1.png"
+ },
+ {
+  "name": "ros__2",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/ros__2.png"
+ },
+ {
+  "name": "ros__3",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/ros__3.png"
+ },
+ {
+  "name": "sg",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/sg.png"
+ },
+ {
+  "name": "frs",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/frs.png"
+ },
+ {
+  "name": "frs__1",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/frs__1.png"
+ },
+ {
+  "name": "frs__2",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/frs__2.png"
+ },
+ {
+  "name": "swamp",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/swamp.png"
+ },
+ {
+  "name": "swamp__1",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/swamp__1.png"
+ },
+ {
+  "name": "swamp__2",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/swamp__2.png"
+ },
+ {
+  "name": "swamp__3",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/swamp__3.png"
+ },
+ {
+  "name": "prison",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/prison.png"
+ },
+ {
+  "name": "sz",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/sz.png"
+ },
+ {
+  "name": "sz__1",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/sz__1.png"
+ },
+ {
+  "name": "sz__2",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/sz__2.png"
+ },
+ {
+  "name": "sz__3",
+  "location_size": 20,
+  "location_border_thickness": 2,
+  "img": "images/maps/sz__3.png"
+ },
+ {
+  "name": "umbada",
+  "location_size": 14,
+  "location_border_thickness": 2,
+  "img": "images/maps/umbada.png"
+ }
+]

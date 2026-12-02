@@ -1,0 +1,2568 @@
+{
+  "version": 1,
+  "notes": "Source of truth for randomizer + apworld logic. Item ids are FS_ItemData asset names (also GiveItem ids). Requirement syntax: see docs/LOGIC.md.",
+  "groups": {
+    "MeleeWeapon": {
+      "items": [
+        "SimpleAxe_Item",
+        "B33Blade_Item",
+        "BasicSpear_Item",
+        "BirdFlail_Item",
+        "BloodyClaw_Item",
+        "B0Blade_Item",
+        "ByrdSword_Item",
+        "Cestus_Item",
+        "CookingPot_Item",
+        "CrushingLance_Item",
+        "CyberHammer_Item",
+        "CyberSword_Item",
+        "DetestableClub_Item",
+        "DiamondBlade_Item",
+        "DuckHammer_Item",
+        "DustyClub_Item",
+        "EnergyBallHammer_Item",
+        "EnergySpear_Item",
+        "EnergySword_Item",
+        "EyePea_Syringe_Item",
+        "FinalSword_Item",
+        "FinalClaw_Item",
+        "SecretSword",
+        "ForestFlameAxe_Item",
+        "GeometrizerBat_Item",
+        "GhostSpear_Item",
+        "GolemCrusher_Item",
+        "GreatSpear_Item",
+        "HagDagger_Item",
+        "Halberd_Item",
+        "Hammer_ItemData",
+        "HarkLamp_Item",
+        "HarpoClub_Item",
+        "HempBlade_Item",
+        "JarHammer_Item",
+        "JigekiGMS_Item",
+        "JosamiMace_Item",
+        "JosamiSword_Item",
+        "Katar_Item",
+        "King_Hammer_ItemData",
+        "King_Spear_ItemData",
+        "LunaSpear_Item",
+        "MagicIceSword_Item",
+        "ManroomCross_Item",
+        "MorningStar_Item",
+        "OtherWorldSpear_Item",
+        "PandoraBlade_Item",
+        "ParryShield_Item",
+        "PebbleHammer_Item",
+        "PoisonPiercer_Item",
+        "PuwemaRapier_Item",
+        "Rapier_Item",
+        "Rapier2_Item",
+        "RayneScythe_Item",
+        "RebornClub_Item",
+        "Rusted_GreatAxe_Item",
+        "Rusted_Great_MorningStar_Item",
+        "RustedGreatSword_Item",
+        "Rusted_LeafBlade_Item",
+        "Rusted_LongHammer_Item",
+        "RustySword_Item",
+        "SaoSword_Item",
+        "SaurianWing_Item",
+        "Scythe_ItemData",
+        "Sipeha_LongHammer_Item",
+        "SkullRod_Item",
+        "Spear_ItemData",
+        "SpectralSword_Item",
+        "SpikedClub_Item",
+        "TiniScythe_Item",
+        "Torch_Weapon_Item",
+        "TridentKeyTrident_Item",
+        "VampireHammer_Item",
+        "VampireKnife_Item",
+        "Voxord_Item",
+        "WarHammer_Item",
+        "WodasoGreatSword_Item",
+        "WoodClub_Item",
+        "YusukeKabob_Item",
+        "Zerkhander_Item",
+        "Zweihander_Item",
+        "Progressive Wind Gem"
+      ],
+      "status": "candidate - confirm each breaks wooden barriers | 'Progressive Wind Gem' counts (first copy includes Holy Sword Endu)."
+    },
+    "Gun": {
+      "items": [
+        "ElecGun_item",
+        "HeavyRifle_Item",
+        "HempieSVT38_Item",
+        "LuudeCrossbow_Item",
+        "PlasmaRifle_Item",
+        "RocketLauncher_Item",
+        "Shotgun_Item",
+        "SlashGun_ItemData",
+        "SniperRifle_Gun_item"
+      ],
+      "status": "break wooden barriers (tested). Need energy to fire. May be placed anywhere; only count for logic via CanShoot."
+    },
+    "ThrowingWeapon": {
+      "items": [
+        "BigNut",
+        "Chakram",
+        "DefaultDagger",
+        "DiseaseDagger",
+        "EnergyDagger",
+        "ExplodeDagger",
+        "Fireball",
+        "FreezeDagger",
+        "HomingDagger",
+        "KingsDagger",
+        "MagicFireDagger",
+        "Needle",
+        "ParalyzeDagger",
+        "PoisonDagger",
+        "SpikeBall",
+        "TechDagger",
+        "ThrowingAxe",
+        "ThrowingDuckDagger",
+        "VampireDagger",
+        "Vineshroom",
+        "WeakenDagger",
+        "WindCutter"
+      ],
+      "status": "usable only with KnifeBelt_KeyItem (Dagger Belt). Throwing Daggers break wooden barriers (tested 2026-11-25)."
+    },
+    "WeaponEvolved": {
+      "items": [
+        "BasicSpearEvolved_Item",
+        "FlyingSwordEvolved",
+        "RustedSwordEvolved_Item",
+        "WoodClubEvolved_Item"
+      ],
+      "status": "come from levelling certain weapons to max; keep vanilla upgrade paths (not in pool)"
+    },
+    "WeaponShopVariant": {
+      "items": [
+        "BasicSpear_Shop_Item",
+        "FlyingSword_Shop",
+        "JarHammer_Shop_Item",
+        "Shop_Rusted_GreatAxe_Item",
+        "Rusted_Great_MorningStar_Shop_Item",
+        "RustedGreatSword_Shop_Item",
+        "Rusted_LeafBlade_Shop_Item",
+        "Shop_Rusted_LongHammer_Item",
+        "RustySword_Shop_Item",
+        "TridentKeyTrident_Shop_Item",
+        "WoodClub_Shop_Item"
+      ],
+      "status": "distinct items that become buyable after acquiring/upgrading the original (per player); keep as separate items, shop slots = locations"
+    },
+    "TriangularSlate": {
+      "items": [
+        "AquaDoorKey_1_Data",
+        "AquaDoorKey_2_Data",
+        "AquaDoorKey_3_Data",
+        "AquaDoorKey_4_Data"
+      ],
+      "status": "'Triangular Slate' x4 - all four open the door into Obmuer Temple (deeper section)."
+    }
+  },
+  "macros": {
+    "CanBreakWood": "@MeleeWeapon | CanThrow | CanShoot",
+    "CanThrow": "KnifeBelt_KeyItem",
+    "HasEnergy": "EnergyCell | EnergyCell_Half",
+    "CanShoot": "@Gun & HasEnergy",
+    "HasEnergy_note": "Half a cell appears to be enough to fire (tentative, verify).",
+    "Dash>=N": "count('Progressive Wind Gem') >= N  (in-game: WindGemsAcquired)",
+    "CanLightTorches": "Torch_Weapon_Item",
+    "CanHitDaggerButton": "KnifeBelt_KeyItem",
+    "CanHitDaggerButton_note": "Dagger Belt (comes with 3 Throwing Daggers). Excluded throwables per the buttons' UnAllowedItems: ExplodeDagger, Chakram, ThrowingAxe, Vineshroom, WindCutter, Fireball."
+  },
+  "regions": {
+    "Knight Camp": {
+      "desc": "Starting area: player spawn, Knight Ekonta's encampment, grimoire alcove.",
+      "locations": {
+        "Knight Ekonta - Gift": {
+          "actors": [
+            "100_GR:PersistentLevel.Knight_RustySwordPickup_2",
+            "Ruins_Level_00:runtime Knight_RustySwordPickup_C"
+          ],
+          "vanilla": "RustySword_Item",
+          "requires": "",
+          "item_rule": "@MeleeWeapon",
+          "item_rule_note": "Only reachable check before the wooden barricade: must hold a weapon (solo) / a local weapon (AP) unless the starting-weapon option gives one.",
+          "dialogue_patch": {
+            "asset": "/Game/NPCs/Knight/Knight_Ekonta/Knight_Ekonta_Dialogue_00.Knight_Ekonta_Dialogue_00",
+            "line": "Greetings[1].DialogueSequence.DialogueSequence[3].Entry",
+            "template": "...Take this {item_name_lower}, it's all I've been able to find to defend myself."
+          }
+        },
+        "Hidden Alcove - Grimoire": {
+          "actors": [
+            "100_GR:PersistentLevel.Grimoire_Pickup_BP_2"
+          ],
+          "vanilla": "Grimoire_Item",
+          "requires": "",
+          "randomized": false,
+          "note": "Kept vanilla: grimoire hosts randomizer commands (teleport/recovery)."
+        }
+      },
+      "exits": {
+        "Beyond the Barricade": "CanBreakWood"
+      }
+    },
+    "Beyond the Barricade": {
+      "desc": "TBD",
+      "locations": {},
+      "exits": {}
+    },
+    "Obmuer Temple (outer)": {
+      "desc": "TBD - entrance area",
+      "locations": {},
+      "exits": {
+        "Obmuer Temple (inner)": "@TriangularSlate:4"
+      }
+    },
+    "Obmuer Temple (inner)": {
+      "desc": "Deeper temple; contains one of the three Tower of Knowledge torches.",
+      "locations": {},
+      "exits": {}
+    },
+    "Tower of Knowledge": {
+      "desc": "Entry needs the three ceremonial torches lit with the Azure Torch.",
+      "locations": {},
+      "exits": {}
+    },
+    "Isle of Neasied (start)": {
+      "desc": "Beach, knight camp, area outside the barricade (100_GR). TBD bounds.",
+      "locations": {},
+      "exits": {
+        "Crypt beneath (110_GR_dungeon)": "CanHitDaggerButton",
+        "Sword Shrine (boss arena)": "SwordShrineKey"
+      },
+      "exit_notes": {
+        "Crypt beneath (110_GR_dungeon)": "Entry is SecretWall21 (switch-operated), opened by the diamond button 110_GR_dungeon/Dagger_Button_00_SM_2. Thrown weapons only; ExplodeDagger, Chakram, ThrowingAxe, Vineshroom, WindCutter and Fireball are NOT allowed (button's UnAllowedItems)."
+      }
+    },
+    "Crypt beneath (110_GR_dungeon)": {
+      "desc": "Crypt under the isle: Chest 009, Hard Wooden Club, Puwema's Blessed Orb, Wooden Club (route gr stop 3).",
+      "locations": {
+        "Sword Shrine Key": {
+          "actors": [
+            "110_GR_dungeon/SwordShrineKey_0"
+          ],
+          "vanilla": "SwordShrineKey",
+          "requires": ""
+        }
+      },
+      "exits": {}
+    },
+    "Sword Shrine (boss arena)": {
+      "desc": "Arena behind SwordShrineGate_BP (100_GR): shrine boss + Holy Sword Endu pedestal.",
+      "locations": {
+        "Holy Sword Endu": {
+          "actors": [
+            "100_GR/COL_1Ruin_FlyingSword"
+          ],
+          "vanilla": "FlyingSword (+ first Wind Gem)",
+          "requires": ""
+        }
+      },
+      "exits": {}
+    }
+  },
+  "options": {
+    "starting_weapon": {
+      "values": [
+        "knight_gives_weapon",
+        "start_with_weapon",
+        "vanilla"
+      ],
+      "default": "knight_gives_weapon",
+      "desc": "knight_gives_weapon: Knight Gift is forced to a random @MeleeWeapon (local in AP). start_with_weapon: a random weapon is in starting inventory and the Knight Gift is a normal check. vanilla: Knight gives the Rusted Sword."
+    }
+  },
+  "future_ideas": [
+    "Option: shuffle weapon evolution targets (weapon X evolves into random evolved weapon)."
+  ],
+  "item_notes": {
+    "KnifeBelt_KeyItem": "Dagger Belt key item; in vanilla it comes with 3 Throwing Daggers, so treat the belt alone as granting a throwing attack (randomizer should keep the bundled daggers).",
+    "EnergyCell": "Upgrade granting gun energy. Generator must place at least one EnergyCell (or two halves) before any gun is logically usable; guns are not 'CanAttack' without it.",
+    "FlyingSwordChargeRelic_Secret": "Vibrant Wind Gem: 'Wind Gems of the True Holy Sword Akunra' (SecretSword). Belongs with Akunra, not the Endu chain. Likely bundled with SecretSword; verify in play.",
+    "FlyingSwordUltraRelic_Secret": "Holy Storm Gem of True Holy Sword Akunra. The normal Storm Gem (Tower of Knowledge) is its own standalone item.",
+    "Torch_Weapon_Item": "Azure Torch (weapon). Lights ceremonial fires; needed to light the three torches that open the Tower of Knowledge."
+  },
+  "placement_rules": [
+    "Guns may be placed freely without energy; logic only treats them as usable when HasEnergy is also reachable (CanShoot).",
+    "Energy cells must exist in the pool whenever guns do, so every gun becomes usable eventually."
+  ],
+  "progressive_items": {
+    "Progressive Wind Gem": {
+      "replaces": [
+        "FlyingSword",
+        "FlyingSwordChargeRelic"
+      ],
+      "first": [
+        "FlyingSword|1",
+        "FlyingSwordChargeRelic|1"
+      ],
+      "subsequent": [
+        "FlyingSwordChargeRelic|1"
+      ],
+      "note": "Holy Sword Endu (FlyingSword) always arrives with the first Wind Gem, so every gem received is usable. Vanilla Endu pickup and every Wind Gem pickup become ordinary locations. 5 Wind Gems total (1 inside Endu + 4 found)."
+    }
+  },
+  "enemy_drops": {
+    "rule": "Drops of bosses, minibosses, the guard trio, mimics and all other one-time (non-respawning) enemies such as star/potion lizards and gold critters become randomized locations via the spawner's OverrideItemDrop/ItemDropOverride.",
+    "status": "agreed 2026-11-25; 58 candidates flagged drop_is_location in logic/enemies.json"
+  },
+  "events": {
+    "ToK Torch (Obmuer Temple)": {
+      "region": "Obmuer Temple (inner)",
+      "requires": "CanLightTorches"
+    },
+    "ToK Torch 2": {
+      "region": "TBD",
+      "requires": "CanLightTorches"
+    },
+    "ToK Torch 3": {
+      "region": "TBD",
+      "requires": "CanLightTorches"
+    }
+  },
+  "entrance_rules_pending": {
+    "-> Tower of Knowledge": "event:ToK Torch (Obmuer Temple) & event:ToK Torch 2 & event:ToK Torch 3"
+  },
+  "secret_doors": {
+    "Secret Door 01": {
+      "actor": "SecretWall11_2",
+      "scene": "RuinsLevel/Maps/100_GR",
+      "region": "gr",
+      "door": [
+        2025.9773,
+        1554.8457,
+        1696.8284
+      ],
+      "opening_side_normal": [
+        0.11511555280428516,
+        0.9933521075140294
+      ],
+      "stand_at": [
+        2077.779298761928,
+        2001.8541483813133,
+        1776.8284
+      ],
+      "atlas_id": "collect:secret:3D928BB9-4E4E01AF-CF2A218D-0DB89608",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 02": {
+      "actor": "SecretWall16",
+      "scene": "RuinsLevel/Maps/100_GR",
+      "region": "gr",
+      "door": [
+        7053.402,
+        133.55513,
+        248.58878
+      ],
+      "opening_side_normal": [
+        0.7169075656870396,
+        0.6971682309605645
+      ],
+      "stand_at": [
+        7376.010404559168,
+        447.28083393225404,
+        328.58878000000004
+      ],
+      "atlas_id": "collect:secret:F0B51947-43D2A736-4FAC08A3-5D46B069",
+      "check": false,
+      "one_way": true,
+      "gates": [],
+      "note": "OneSided: opens only from the side its normal points to (east/north-east, around stand_at). No item/flag requirement (ActivatableMode=false, ActivationCountRequirement=1). Blocks the route to a Roasted Poultry plinth."
+    },
+    "Secret Door 03": {
+      "actor": "SecretWall19_2",
+      "scene": "RuinsLevel/Maps/100_GR",
+      "region": "gr",
+      "door": [
+        10488.216,
+        3202.22,
+        1466.687
+      ],
+      "opening_side_normal": [
+        -0.43511520850639196,
+        0.9003747860343708
+      ],
+      "stand_at": [
+        10292.414156172124,
+        3607.3886537154667,
+        1546.687
+      ],
+      "atlas_id": "collect:secret:DE8E464B-41B71201-3631FAAE-68B4875B",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 04": {
+      "actor": "SecretWall2_5",
+      "scene": "RuinsLevel/Maps/100_GR",
+      "region": "gr",
+      "door": [
+        13022.795,
+        -722.94543,
+        2464.5261
+      ],
+      "opening_side_normal": [
+        0.4442777081508301,
+        -0.8958891215101598
+      ],
+      "stand_at": [
+        13222.719968667874,
+        -1126.0955346795718,
+        2544.5261
+      ],
+      "atlas_id": "collect:secret:D49B31A8-4DD82786-6B38539B-2727DC42",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 05": {
+      "actor": "SecretWall3",
+      "scene": "RuinsLevel/Maps/100_GR",
+      "region": "gr",
+      "door": [
+        12255.625,
+        12924.854,
+        2918.2913
+      ],
+      "opening_side_normal": [
+        0.6808998426328554,
+        0.7323765454344867
+      ],
+      "stand_at": [
+        12562.029929184784,
+        13254.423445445518,
+        2998.2913
+      ],
+      "atlas_id": "collect:secret:D6CADD59-4108DA3F-1C4131B8-4511720E",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 06": {
+      "actor": "SecretWall37_2",
+      "scene": "RuinsLevel/Maps/100_GR",
+      "region": "gr",
+      "door": [
+        13579.47,
+        -4778.9966,
+        174.88681
+      ],
+      "opening_side_normal": [
+        0.7577589704190871,
+        -0.6525345529160927
+      ],
+      "stand_at": [
+        13920.461536688588,
+        -5072.637148812242,
+        254.88681
+      ],
+      "atlas_id": "collect:secret:64E109AC-46549447-2121A983-442A40F9",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 07": {
+      "actor": "SecretWall6",
+      "scene": "RuinsLevel/Maps/100_GR",
+      "region": "gr",
+      "door": [
+        8280.152,
+        10019.228,
+        3163.8525
+      ],
+      "opening_side_normal": [
+        0.99254134741815,
+        -0.12190846428924929
+      ],
+      "stand_at": [
+        8726.795606338168,
+        9964.369191069836,
+        3243.8525
+      ],
+      "atlas_id": "collect:secret:05DCDBB3-406DCF87-51AA7187-9562FA63",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Linked door 1 \u00b7 Secret Door 07": {
+      "actor": "SecretWall5",
+      "scene": "RuinsLevel/Maps/100_GR",
+      "region": "gr",
+      "door": [
+        8706.091,
+        7874.199,
+        2708.755
+      ],
+      "opening_side_normal": [
+        -0.4227876657245846,
+        -0.9062287733851518
+      ],
+      "stand_at": [
+        8515.836550423937,
+        7466.3960519766815,
+        2788.755
+      ],
+      "atlas_id": "collect:secret-control:05DCDBB3-406DCF87-51AA7187-9562FA63:2E165314-43954C59-90073BB2-6D23EDE9",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 08": {
+      "actor": "SecretWall7_2",
+      "scene": "RuinsLevel/Maps/100_GR",
+      "region": "gr",
+      "door": [
+        407.0581,
+        403.252,
+        225.93477
+      ],
+      "opening_side_normal": [
+        0.9988889363472989,
+        -0.047126349773366744
+      ],
+      "stand_at": [
+        856.5581213562846,
+        382.045142601985,
+        305.93476999999996
+      ],
+      "atlas_id": "collect:secret:E4C9BC3E-4C0FF9D0-B93813B3-1DD7834C",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 09": {
+      "actor": "SecretWall_2",
+      "scene": "RuinsLevel/Maps/100_GR",
+      "region": "gr",
+      "door": [
+        12444.685,
+        -2220.0032,
+        2383.3752
+      ],
+      "opening_side_normal": [
+        0.15248121358395222,
+        0.9883063692519467
+      ],
+      "stand_at": [
+        12513.301546112778,
+        -1775.265333836624,
+        2463.3752
+      ],
+      "atlas_id": "collect:secret:AB7E2EE7-4BDEA7FF-F329E7A4-4D1B2454",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 10": {
+      "actor": "SecretWall36_2",
+      "scene": "RuinsLevel/Maps/110_GR_dungeon",
+      "region": "gr",
+      "door": [
+        3247.0906,
+        576.6278,
+        -1324.0902
+      ],
+      "opening_side_normal": [
+        -0.9638153436719527,
+        -0.2665707847880478
+      ],
+      "stand_at": [
+        2813.3736953476214,
+        456.67094684537847,
+        -1244.0902
+      ],
+      "atlas_id": "collect:secret:1F2580B2-491D5F62-2644A997-6F740CDA",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 11": {
+      "actor": "SecretWall40_2",
+      "scene": "RuinsLevel/Maps/110_GR_dungeon",
+      "region": "gr",
+      "door": [
+        2563.9695,
+        -2170.2007,
+        -1323.3605
+      ],
+      "opening_side_normal": [
+        -0.26346451541448207,
+        0.9646690878832037
+      ],
+      "stand_at": [
+        2445.410468063483,
+        -1736.0996104525582,
+        -1243.3605
+      ],
+      "atlas_id": "collect:secret:4AB43740-41113CAD-EA76AA83-7584A928",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 12": {
+      "actor": "SecretWall41_2",
+      "scene": "RuinsLevel/Maps/200_AQ",
+      "region": "aqr",
+      "door": [
+        -8217.362,
+        -11312.929,
+        173.68341
+      ],
+      "opening_side_normal": [
+        0.975216146716407,
+        -0.2212543043278554
+      ],
+      "stand_at": [
+        -7778.514733977616,
+        -11412.493436947536,
+        253.68341
+      ],
+      "atlas_id": "collect:secret:7EB683D9-4DCCB298-F1273CBB-48963CE5",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 13": {
+      "actor": "SecretWall42_5",
+      "scene": "RuinsLevel/Maps/200_AQ",
+      "region": "aqr",
+      "door": [
+        -5411.933,
+        -11373.619,
+        1025.8324
+      ],
+      "opening_side_normal": [
+        -0.9455757811145158,
+        0.3254019701379715
+      ],
+      "stand_at": [
+        -5837.442101501532,
+        -11227.188113437913,
+        1105.8324
+      ],
+      "atlas_id": "collect:secret:52E54157-4CD86F61-B3B41A8B-9023E2A5",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 14": {
+      "actor": "SecretWall4_2",
+      "scene": "RuinsLevel/Maps/200_AQ",
+      "region": "aqr",
+      "door": [
+        -11194.1,
+        -22546.197,
+        3.164143
+      ],
+      "opening_side_normal": [
+        -0.1588403085393711,
+        -0.9873042876353355
+      ],
+      "stand_at": [
+        -11265.578138842717,
+        -22990.4839294359,
+        83.164143
+      ],
+      "atlas_id": "collect:secret:62D1E0D6-42A94033-7B260F98-FA6EF330",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 15": {
+      "actor": "SecretWall17_2",
+      "scene": "RuinsLevel/Maps/210_AQ_underground",
+      "region": "aqr",
+      "door": [
+        -13252.033,
+        -8305.254,
+        -4935.1
+      ],
+      "opening_side_normal": [
+        0.9662578086506011,
+        -0.25757687633352955
+      ],
+      "stand_at": [
+        -12817.216986107229,
+        -8421.16359435009,
+        -4855.1
+      ],
+      "atlas_id": "collect:secret:DF380DF4-442EB0C3-C6CD69BC-1D968886",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 16": {
+      "actor": "SecretWall7",
+      "scene": "RuinsLevel/Maps/210_AQ_underground",
+      "region": "aqr",
+      "door": [
+        -4405.8315,
+        -19101.771,
+        -2985.3647
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -3955.8315000000002,
+        -19101.771,
+        -2905.3647
+      ],
+      "atlas_id": "collect:secret:152EA496-43861B66-CEB7A2A6-5F24730E",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 17": {
+      "actor": "SecretWall8_2",
+      "scene": "RuinsLevel/Maps/210_AQ_underground",
+      "region": "aqr",
+      "door": [
+        1414.013,
+        -15396.971,
+        -4666.6387
+      ],
+      "opening_side_normal": [
+        0.24296985244357217,
+        0.9700338400301037
+      ],
+      "stand_at": [
+        1523.3494335996074,
+        -14960.455771986453,
+        -4586.6387
+      ],
+      "atlas_id": "collect:secret:0DE983AA-41E96D27-0D4491A2-71709458",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 18": {
+      "actor": "SecretWall9",
+      "scene": "RuinsLevel/Maps/210_AQ_underground",
+      "region": "aqr",
+      "door": [
+        -1866.2041,
+        -16257.489,
+        -2998.1873
+      ],
+      "opening_side_normal": [
+        0.38415577918865035,
+        0.9232682910811792
+      ],
+      "stand_at": [
+        -1693.3339993651073,
+        -15842.01826901347,
+        -2918.1873
+      ],
+      "atlas_id": "collect:secret:559E5D27-4B6A6702-0FF4E3B1-026378EE",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 19": {
+      "actor": "SecretWall10",
+      "scene": "RuinsLevel/Maps/300_LIB",
+      "region": "lib",
+      "door": [
+        23068.535,
+        -1291.8513,
+        2601.8848
+      ],
+      "opening_side_normal": [
+        -0.8907256990111871,
+        -0.45454122928622415
+      ],
+      "stand_at": [
+        22667.708435444965,
+        -1496.394853178801,
+        2681.8848
+      ],
+      "atlas_id": "collect:secret:427EE718-425BF69B-DE699081-6855E2D1",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Lever 1 \u00b7 Secret Door 19": {
+      "actor": "AquaLever_6",
+      "scene": "RuinsLevel/Maps/300_LIB",
+      "region": "lib",
+      "door": null,
+      "opening_side_normal": null,
+      "stand_at": null,
+      "atlas_id": "collect:secret-control:427EE718-425BF69B-DE699081-6855E2D1:12F97F65-4316F2E9-FE6888B2-68DDA86C",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 20": {
+      "actor": "SecretWall12",
+      "scene": "RuinsLevel/Maps/300_LIB",
+      "region": "lib",
+      "door": [
+        24280.314,
+        3082.535,
+        1334.7341
+      ],
+      "opening_side_normal": [
+        -0.902386597638547,
+        -0.43092740502586635
+      ],
+      "stand_at": [
+        23874.24003106265,
+        2888.61766773836,
+        1414.7341
+      ],
+      "atlas_id": "collect:secret:2092DBA9-489F17B0-E8D35681-F9739FD0",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Gargoyle switch 1 \u00b7 Secret Door 20": {
+      "actor": "Gargler_TabletPose2",
+      "scene": "RuinsLevel/Maps/300_LIB",
+      "region": "lib",
+      "door": null,
+      "opening_side_normal": null,
+      "stand_at": null,
+      "atlas_id": "collect:secret-control:2092DBA9-489F17B0-E8D35681-F9739FD0:BA730EE0-49CD676A-9D61A2A9-5000D064",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Gargoyle switch 2 \u00b7 Secret Door 20": {
+      "actor": "Gargler_TabletPose5",
+      "scene": "RuinsLevel/Maps/300_LIB",
+      "region": "lib",
+      "door": null,
+      "opening_side_normal": null,
+      "stand_at": null,
+      "atlas_id": "collect:secret-control:2092DBA9-489F17B0-E8D35681-F9739FD0:8FECF3B7-43EF242C-D890489E-1683EC04",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 21": {
+      "actor": "SecretWall20",
+      "scene": "RuinsLevel/Maps/300_LIB",
+      "region": "lib",
+      "door": [
+        24146.785,
+        -3022.1147,
+        3717.3813
+      ],
+      "opening_side_normal": [
+        -0.8680391545012408,
+        0.4964957464598977
+      ],
+      "stand_at": [
+        23756.167380474442,
+        -2798.691614093046,
+        3797.3813
+      ],
+      "atlas_id": "collect:secret:B49DD625-431DC069-12C18EAD-AA44712C",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 22": {
+      "actor": "SecretWall32_2",
+      "scene": "RuinsLevel/Maps/300_LIB",
+      "region": "lib",
+      "door": [
+        28275.393,
+        -2451.5244,
+        7387.454
+      ],
+      "opening_side_normal": [
+        0.4290076564261792,
+        -0.9033008528323868
+      ],
+      "stand_at": [
+        28468.44644539178,
+        -2858.009783774574,
+        7467.454
+      ],
+      "atlas_id": "collect:secret:30D28493-4D5DB661-20DACF96-F18A49D8",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 23": {
+      "actor": "SecretWall33",
+      "scene": "RuinsLevel/Maps/300_LIB",
+      "region": "lib",
+      "door": [
+        28578.36,
+        5002.823,
+        6116.0137
+      ],
+      "opening_side_normal": [
+        -0.8801833604768732,
+        0.4746338082560478
+      ],
+      "stand_at": [
+        28182.277487785406,
+        5216.408213715222,
+        6196.0137
+      ],
+      "atlas_id": "collect:secret:084A201F-47110E44-3E27919B-F1D5A759",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 24": {
+      "actor": "SecretWall14",
+      "scene": "RuinsLevel/Maps/400_MAUS_entrance",
+      "region": "gr",
+      "door": [
+        5540.8774,
+        14423.418,
+        -2405.331
+      ],
+      "opening_side_normal": [
+        -0.000539132179823411,
+        0.9999998546682358
+      ],
+      "stand_at": [
+        5540.63479051908,
+        14873.417934600706,
+        -2325.331
+      ],
+      "atlas_id": "collect:secret:131F0160-40CACE03-836F1EAB-74C8C42F",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 25": {
+      "actor": "SecretWall15",
+      "scene": "RuinsLevel/Maps/400_MAUS_entrance",
+      "region": "maus",
+      "door": [
+        5257.837,
+        15361.975,
+        -2362.9917
+      ],
+      "opening_side_normal": [
+        -0.000539132179823411,
+        0.9999998546682358
+      ],
+      "stand_at": [
+        5257.59439051908,
+        15811.974934600707,
+        -2282.9917
+      ],
+      "atlas_id": "collect:secret:DA515397-44BA9B47-BFDD198F-ADF9ACC8",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 26": {
+      "actor": "SecretWall28",
+      "scene": "RuinsLevel/Maps/400_MAUS_entrance",
+      "region": "gr",
+      "door": [
+        4522.196,
+        13559.864,
+        803.1008
+      ],
+      "opening_side_normal": [
+        -0.9999999999996192,
+        -8.726646260173239e-07
+      ],
+      "stand_at": [
+        4072.1960000001714,
+        13559.863607300918,
+        883.1008
+      ],
+      "atlas_id": "collect:secret:3CDA8D0E-416B336A-9BE43EB3-E05693E4",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 27": {
+      "actor": "SecretWall21",
+      "scene": "RuinsLevel/Maps/420_MAUS_mid",
+      "region": "maus",
+      "door": [
+        6029.8247,
+        17070.506,
+        -6929.7363
+      ],
+      "opening_side_normal": [
+        -0.4296061179810405,
+        -0.9030163804678519
+      ],
+      "stand_at": [
+        5836.501946908532,
+        16664.14862878947,
+        -6849.7363
+      ],
+      "atlas_id": "collect:secret:3EE6806B-43C6CD23-18D428A6-482B6385",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 28": {
+      "actor": "SecretWall22",
+      "scene": "RuinsLevel/Maps/420_MAUS_mid",
+      "region": "maus",
+      "door": [
+        7148.296,
+        17806.13,
+        -6929.7363
+      ],
+      "opening_side_normal": [
+        -0.9212686481942572,
+        0.38892682840648307
+      ],
+      "stand_at": [
+        6733.725108312585,
+        17981.14707278292,
+        -6849.7363
+      ],
+      "atlas_id": "collect:secret:1A00FF3F-42FEDC98-7A63D7A8-D056759A",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Jigeki rune \u00b7 Secret Door 28": {
+      "actor": "Jigeki_Rune_BP5",
+      "scene": "RuinsLevel/Maps/420_MAUS_mid",
+      "region": "maus",
+      "door": null,
+      "opening_side_normal": null,
+      "stand_at": null,
+      "atlas_id": "collect:secret-control:1A00FF3F-42FEDC98-7A63D7A8-D056759A:C1658E79-49AAF48E-2B603A96-5188831D",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Puwema rune \u00b7 Secret Door 28": {
+      "actor": "Puwema_Rune_BP4",
+      "scene": "RuinsLevel/Maps/420_MAUS_mid",
+      "region": "maus",
+      "door": null,
+      "opening_side_normal": null,
+      "stand_at": null,
+      "atlas_id": "collect:secret-control:1A00FF3F-42FEDC98-7A63D7A8-D056759A:56A126C1-4C1C02A1-70622687-1C62DBAE",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Sipeha rune \u00b7 Secret Door 28": {
+      "actor": "SipehaRune_BP5",
+      "scene": "RuinsLevel/Maps/420_MAUS_mid",
+      "region": "maus",
+      "door": null,
+      "opening_side_normal": null,
+      "stand_at": null,
+      "atlas_id": "collect:secret-control:1A00FF3F-42FEDC98-7A63D7A8-D056759A:DC3B7132-4AB7F8CB-FF20EEB8-753BA3D2",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Wodaso rune \u00b7 Secret Door 28": {
+      "actor": "Wodaso_Rune_BP",
+      "scene": "RuinsLevel/Maps/420_MAUS_mid",
+      "region": "maus",
+      "door": null,
+      "opening_side_normal": null,
+      "stand_at": null,
+      "atlas_id": "collect:secret-control:1A00FF3F-42FEDC98-7A63D7A8-D056759A:EEB09F0F-4EADC7A8-8BC490B0-EA004A77",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 29": {
+      "actor": "SecretWall29",
+      "scene": "RuinsLevel/Maps/420_MAUS_mid",
+      "region": "maus",
+      "door": [
+        1636.7819,
+        15873.23,
+        -5668.6562
+      ],
+      "opening_side_normal": [
+        6.123233995736766e-17,
+        -1.0
+      ],
+      "stand_at": [
+        1636.7819,
+        15423.23,
+        -5588.6562
+      ],
+      "atlas_id": "collect:secret:8632FD18-4D78BF7A-6D5111BE-909F195F",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 30": {
+      "actor": "SecretWall34",
+      "scene": "RuinsLevel/Maps/420_MAUS_mid",
+      "region": "maus",
+      "door": [
+        -1618.2297,
+        23549.553,
+        -4340.216
+      ],
+      "opening_side_normal": [
+        0.7008028834855531,
+        -0.7133549736970608
+      ],
+      "stand_at": [
+        -1302.8684024315012,
+        23228.543261836323,
+        -4260.216
+      ],
+      "atlas_id": "collect:secret:CF5810FA-4480F39B-92FCADA7-A118BEA6",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 31": {
+      "actor": "SecretWall35",
+      "scene": "RuinsLevel/Maps/420_MAUS_mid",
+      "region": "maus",
+      "door": [
+        -6144.564,
+        16341.265,
+        -6939.1826
+      ],
+      "opening_side_normal": [
+        -0.9999749028029558,
+        0.007084755762855474
+      ],
+      "stand_at": [
+        -6594.55270626133,
+        16344.453140093285,
+        -6859.1826
+      ],
+      "atlas_id": "collect:secret:38B1E25F-49692FB7-F83F87B6-CDF64633",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 32": {
+      "actor": "SecretWall31",
+      "scene": "RuinsLevel/Maps/450_MAUS_darkmaze",
+      "region": "maus",
+      "door": [
+        -11248.384,
+        21318.777,
+        -8323.189
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -10798.384,
+        21318.777,
+        -8243.189
+      ],
+      "atlas_id": "collect:secret:33B9EF61-4D72FF21-6F4CFCA6-1B9A6DEA",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 33": {
+      "actor": "SecretWall9_2",
+      "scene": "RuinsLevel/Maps/450_MAUS_darkmaze",
+      "region": "maus",
+      "door": [
+        -7385.67,
+        39912.88,
+        -7948.849
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -6935.67,
+        39912.88,
+        -7868.849
+      ],
+      "atlas_id": "collect:secret:8BEA27E2-49AB6C91-D22961BC-0532BBD1",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 34": {
+      "actor": "SecretWall10_8",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -44109.4,
+        58321.72,
+        -42670.29
+      ],
+      "opening_side_normal": [
+        -1.7453292516216968e-07,
+        0.9999999999999848
+      ],
+      "stand_at": [
+        -44109.40007853982,
+        58771.719999999994,
+        -42590.29
+      ],
+      "atlas_id": "collect:secret:C308A2CC-44E4DAC4-A6F75AB4-EE089C9E",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 35": {
+      "actor": "SecretWall11_11",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -41680.41,
+        20946.418,
+        -36580.453
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -41230.41,
+        20946.418,
+        -36500.453
+      ],
+      "atlas_id": "collect:secret:927294FA-4DD11A09-7E1EE2BD-2482CA2C",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 36": {
+      "actor": "SecretWall12_2",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -50014.44,
+        59753.19,
+        -36160.465
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -49564.44,
+        59753.19,
+        -36080.465
+      ],
+      "atlas_id": "collect:secret:7BFAAF95-4CCC2BB9-8EC3A5AA-4E94386B",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 37": {
+      "actor": "SecretWall13_2",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -21344.484,
+        24642.928,
+        -39017.86
+      ],
+      "opening_side_normal": [
+        -0.9161623557928887,
+        0.4008073575023597
+      ],
+      "stand_at": [
+        -21756.7570601068,
+        24823.291310876062,
+        -38937.86
+      ],
+      "atlas_id": "collect:secret:9648FF42-4BC468BF-9841DD91-B643F587",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 38": {
+      "actor": "SecretWall14_5",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -35400.203,
+        33550.844,
+        -38483.566
+      ],
+      "opening_side_normal": [
+        0.8589561881220629,
+        -0.5120490864036527
+      ],
+      "stand_at": [
+        -35013.67271534507,
+        33320.421911118356,
+        -38403.566
+      ],
+      "atlas_id": "collect:secret:D27D2D33-4DF5AA9C-E7E844A1-0874091F",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 39": {
+      "actor": "SecretWall15_2",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -52705.035,
+        -755.0434,
+        -41680.035
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -52255.035,
+        -755.0434,
+        -41600.035
+      ],
+      "atlas_id": "collect:secret:EBE0CCAE-4B527363-FBDCC08C-24CAC4FE",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 40": {
+      "actor": "SecretWall16_2",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -65188.4,
+        15955.732,
+        -35491.996
+      ],
+      "opening_side_normal": [
+        -0.3773186782952475,
+        -0.9260834816632503
+      ],
+      "stand_at": [
+        -65358.193405232865,
+        15538.994433251537,
+        -35411.996
+      ],
+      "atlas_id": "collect:secret:3F32D78B-4761C0FB-2A7363A2-AC187552",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 41": {
+      "actor": "SecretWall17_5",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -33163.035,
+        327.86877,
+        -33072.98
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -32713.035000000003,
+        327.86877,
+        -32992.98
+      ],
+      "atlas_id": "collect:secret:EBB81C0A-4AD0CF59-06C69FBF-E5EDBEE2",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 42": {
+      "actor": "SecretWall18_8",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -56369.22,
+        11374.484,
+        -32804.336
+      ],
+      "opening_side_normal": [
+        -0.764582121391467,
+        -0.6445263219206211
+      ],
+      "stand_at": [
+        -56713.28195462616,
+        11084.44715513572,
+        -32724.336000000003
+      ],
+      "atlas_id": "collect:secret:2456F1D1-4DD00E07-77A78980-F78E3E11",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 43": {
+      "actor": "SecretWall19_11",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -53727.523,
+        14399.795,
+        -33233.504
+      ],
+      "opening_side_normal": [
+        0.6307436632905564,
+        -0.7759912571793636
+      ],
+      "stand_at": [
+        -53443.68835151925,
+        14050.598934269286,
+        -33153.504
+      ],
+      "atlas_id": "collect:secret:F2D212B1-48A85080-A44741BD-7AE92008",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 44": {
+      "actor": "SecretWall20_14",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -40758.64,
+        -4071.7268,
+        -39168.684
+      ],
+      "opening_side_normal": [
+        0.18983439772335275,
+        0.9818161240481906
+      ],
+      "stand_at": [
+        -40673.21452102449,
+        -3629.9095441783143,
+        -39088.684
+      ],
+      "atlas_id": "collect:secret:9C2C66C9-445C35F8-FAA695A8-E3A67A5F",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 45": {
+      "actor": "SecretWall5_2",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -70331.625,
+        21813.42,
+        -32564.777
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -69881.625,
+        21813.42,
+        -32484.777
+      ],
+      "atlas_id": "collect:secret:C1E9E228-4BDAD6DF-714EC499-2D4DC9E6",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 46": {
+      "actor": "SecretWall6_5",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -68834.01,
+        13983.754,
+        -34555.29
+      ],
+      "opening_side_normal": [
+        0.7140779903459502,
+        -0.7000661566619893
+      ],
+      "stand_at": [
+        -68512.67490434431,
+        13668.724229502106,
+        -34475.29
+      ],
+      "atlas_id": "collect:secret:6C169919-45B7BF6A-EA4091BB-1D935C93",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 47": {
+      "actor": "SecretWall7_2",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -54376.35,
+        57641.305,
+        -42566.68
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -53926.35,
+        57641.305,
+        -42486.68
+      ],
+      "atlas_id": "collect:secret:85CFAE92-4994C197-64B9AABC-81C2A514",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 48": {
+      "actor": "SecretWall8_2",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -44308.465,
+        71087.05,
+        -33571.016
+      ],
+      "opening_side_normal": [
+        -0.9950244229723089,
+        -0.09963130877702966
+      ],
+      "stand_at": [
+        -44756.22599033754,
+        71042.21591105034,
+        -33491.016
+      ],
+      "atlas_id": "collect:secret:91BE93B8-4DED87DB-1517D089-3BF4DC32",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 49": {
+      "actor": "SecretWall9_5",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -54030.566,
+        60086.23,
+        -42573.293
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -53580.566,
+        60086.23,
+        -42493.293
+      ],
+      "atlas_id": "collect:secret:CAF7B212-4730F13D-CFA623A3-B533FD3A",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 50": {
+      "actor": "SecretWall_2",
+      "scene": "RuinsLevel/Maps/500_AUT",
+      "region": "au",
+      "door": [
+        -51350.004,
+        1011.78485,
+        -39411.895
+      ],
+      "opening_side_normal": [
+        -0.9999830863333503,
+        0.005816102408584926
+      ],
+      "stand_at": [
+        -51799.996388850006,
+        1014.4020960838632,
+        -39331.895
+      ],
+      "atlas_id": "collect:secret:D5F0A64D-44F92551-A08E098E-D86A5B51",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 51": {
+      "actor": "SecretWall12_2",
+      "scene": "RuinsLevel/Maps/510_AUT_droptunnel",
+      "region": "au",
+      "door": [
+        -25724.008,
+        20828.447,
+        -36943.57
+      ],
+      "opening_side_normal": [
+        0.6713588717624119,
+        0.7411324208978456
+      ],
+      "stand_at": [
+        -25421.896507706915,
+        21161.95658940403,
+        -36863.57
+      ],
+      "atlas_id": "collect:secret:66FAF8B9-4B46494C-5F91D292-E5509652",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 52": {
+      "actor": "SecretWall32",
+      "scene": "RuinsLevel/Maps/510_AUT_droptunnel",
+      "region": "au-droptunnel",
+      "door": [
+        -22383.918,
+        22334.238,
+        -23788.396
+      ],
+      "opening_side_normal": [
+        -0.24355881220990552,
+        -0.9698861299115995
+      ],
+      "stand_at": [
+        -22402.184910915745,
+        22261.49654025663,
+        -23708.396
+      ],
+      "atlas_id": "collect:secret:F9BC7E1B-40CC7C14-C5521EB2-0772D7BA",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 53": {
+      "actor": "SecretWall2_5",
+      "scene": "RuinsLevel/Maps/600_Castle",
+      "region": "cs",
+      "door": [
+        -53380.29,
+        -19232.15,
+        -36573.105
+      ],
+      "opening_side_normal": [
+        0.6048343115147194,
+        -0.7963513393060347
+      ],
+      "stand_at": [
+        -53108.11455981838,
+        -19590.508102687716,
+        -36493.105
+      ],
+      "atlas_id": "collect:secret:92A64E60-4EE212A9-DA1DE8B4-A064D888",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 54": {
+      "actor": "SecretWall3_8",
+      "scene": "RuinsLevel/Maps/600_Castle",
+      "region": "cs",
+      "door": [
+        -58147.156,
+        -22418.777,
+        -34597.406
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -57697.156,
+        -22418.777,
+        -34517.406
+      ],
+      "atlas_id": "collect:secret:F3E62CBC-4F4192A4-0F0CE6A2-46C9D86F",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 55": {
+      "actor": "SecretWall4_11",
+      "scene": "RuinsLevel/Maps/600_Castle",
+      "region": "cs",
+      "door": [
+        -62291.527,
+        -19719.016,
+        -34889.1
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -61841.527,
+        -19719.016,
+        -34809.1
+      ],
+      "atlas_id": "collect:secret:40498931-4F732024-33D83397-871BC377",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 56": {
+      "actor": "SecretWall5_2",
+      "scene": "RuinsLevel/Maps/600_Castle",
+      "region": "cs",
+      "door": [
+        -61334.363,
+        -20043.93,
+        -36602.266
+      ],
+      "opening_side_normal": [
+        -0.09204671358953842,
+        0.995754689929887
+      ],
+      "stand_at": [
+        -61375.78402111529,
+        -19595.84038953155,
+        -36522.266
+      ],
+      "atlas_id": "collect:secret:BE87EA0F-43575170-32B00598-A987AE9D",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 57": {
+      "actor": "SecretWall7_2",
+      "scene": "RuinsLevel/Maps/600_Castle",
+      "region": "cs",
+      "door": [
+        -50324.02,
+        -20203.566,
+        -42583.64
+      ],
+      "opening_side_normal": [
+        6.123233995736766e-17,
+        -1.0
+      ],
+      "stand_at": [
+        -50324.02,
+        -20653.566,
+        -42503.64
+      ],
+      "atlas_id": "collect:secret:871FADDD-421F4A80-5BCD1897-E593B8A0",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 58": {
+      "actor": "SecretWall25",
+      "scene": "RuinsLevel/Maps/700_SZ_GR",
+      "region": "gr",
+      "door": [
+        13352.865,
+        1691.686,
+        -408.96207
+      ],
+      "opening_side_normal": [
+        0.00967595438295263,
+        0.9999531868576543
+      ],
+      "stand_at": [
+        13357.219179472328,
+        2141.6649340859444,
+        -328.96207
+      ],
+      "atlas_id": "collect:secret:F1D1ACA1-45372B09-30807D81-66288D4B",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 59": {
+      "actor": "SecretWall26",
+      "scene": "RuinsLevel/Maps/700_SZ_GR",
+      "region": "gr",
+      "door": [
+        16702.596,
+        2792.5586,
+        388.1766
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        17152.596,
+        2792.5586,
+        468.1766
+      ],
+      "atlas_id": "collect:secret:E7E9826A-40940F2D-E2010B99-E354A6AC",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 60": {
+      "actor": "SecretWall27",
+      "scene": "RuinsLevel/Maps/700_SZ_GR",
+      "region": "sz",
+      "door": [
+        15758.668,
+        3718.6414,
+        -406.70642
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        16208.668,
+        3718.6414,
+        -326.70642
+      ],
+      "atlas_id": "collect:secret:EC960306-4EEE2B88-298442BF-7F812361",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 61": {
+      "actor": "SecretWall_2",
+      "scene": "RuinsLevel/Maps/710_SZ_AQ",
+      "region": "aqr",
+      "door": [
+        -9690.699,
+        -30015.893,
+        -3273.4841
+      ],
+      "opening_side_normal": [
+        -0.015022181947071759,
+        0.999887160658416
+      ],
+      "stand_at": [
+        -9697.458981876183,
+        -29565.943777703713,
+        -3193.4841
+      ],
+      "atlas_id": "collect:secret:FAE1A7A4-4F9B6C18-55DBF294-2AF4297E",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 62": {
+      "actor": "SecretWall23",
+      "scene": "RuinsLevel/Maps/720_SZ_LIB",
+      "region": "sz",
+      "door": [
+        23900.566,
+        -2003.2434,
+        -1133.7377
+      ],
+      "opening_side_normal": [
+        -0.9991295048008605,
+        -0.04171609565128754
+      ],
+      "stand_at": [
+        23450.957722839612,
+        -2022.0156430430795,
+        -1053.7377
+      ],
+      "atlas_id": "collect:secret:091085BF-4F7E647A-97F340AA-554FE5BF",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 63": {
+      "actor": "SecretWall24",
+      "scene": "RuinsLevel/Maps/720_SZ_LIB",
+      "region": "sz",
+      "door": [
+        23021.72,
+        1608.3892,
+        -1276.5883
+      ],
+      "opening_side_normal": [
+        0.4003496722986684,
+        -0.9163624500656653
+      ],
+      "stand_at": [
+        23201.8773525344,
+        1196.0260974704506,
+        -1196.5883
+      ],
+      "atlas_id": "collect:secret:F56DE0B4-443902C2-7FB50891-943A1B3C",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 64": {
+      "actor": "SecretWall2_5",
+      "scene": "RuinsLevel/Maps/740_SZ_Prison",
+      "region": "sz",
+      "door": [
+        21108.475,
+        5532.4614,
+        -7426.9956
+      ],
+      "opening_side_normal": [
+        -0.999999999999939,
+        -3.490658505692634e-07
+      ],
+      "stand_at": [
+        20658.475000000028,
+        5532.461242920367,
+        -7346.9956
+      ],
+      "atlas_id": "collect:secret:B9728EE3-4AEA07EC-87367497-02CABAE9",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 65": {
+      "actor": "SecretWall3_8",
+      "scene": "RuinsLevel/Maps/740_SZ_Prison",
+      "region": "sz",
+      "door": [
+        17600.078,
+        -4074.8354,
+        -6868.8374
+      ],
+      "opening_side_normal": [
+        0.01183218356109776,
+        0.9999299972658969
+      ],
+      "stand_at": [
+        17605.402482602494,
+        -3624.8669012303462,
+        -6788.8374
+      ],
+      "atlas_id": "collect:secret:E0E4D7BA-45173508-C288EE8B-AAC9E543",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 66": {
+      "actor": "SecretWall4_11",
+      "scene": "RuinsLevel/Maps/740_SZ_Prison",
+      "region": "sz",
+      "door": [
+        18250.48,
+        8874.651,
+        -6023.305
+      ],
+      "opening_side_normal": [
+        0.29611267121038254,
+        -0.9551530170337378
+      ],
+      "stand_at": [
+        18383.73070204467,
+        8444.832142334817,
+        -5943.305
+      ],
+      "atlas_id": "collect:secret:6275EB8C-4737C66E-1D5C6483-F3FB4288",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 67": {
+      "actor": "SecretWall_2",
+      "scene": "RuinsLevel/Maps/740_SZ_Prison",
+      "region": "sz",
+      "door": [
+        21519.736,
+        4767.1045,
+        -6834.8193
+      ],
+      "opening_side_normal": [
+        6.123233995736766e-17,
+        -1.0
+      ],
+      "stand_at": [
+        21519.736,
+        4317.1045,
+        -6754.8193
+      ],
+      "atlas_id": "collect:secret:3A9E73A2-4784C026-157195B6-FC33FE6E",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 68": {
+      "actor": "SecretWall2_5",
+      "scene": "RuinsLevel/Maps/760_SZ_AUT",
+      "region": "ros",
+      "door": [
+        8046.7095,
+        17604.566,
+        -39611.25
+      ],
+      "opening_side_normal": [
+        -0.9185277550039412,
+        0.39535650151150875
+      ],
+      "stand_at": [
+        7633.372010248227,
+        17782.47642568018,
+        -39531.25
+      ],
+      "atlas_id": "collect:secret:06A6D1B6-4DFE1D9C-7041DE8F-1C691DE3",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 69": {
+      "actor": "SecretWall3_8",
+      "scene": "RuinsLevel/Maps/760_SZ_AUT",
+      "region": "ros",
+      "door": [
+        1290.2899,
+        11492.196,
+        -15360.444
+      ],
+      "opening_side_normal": [
+        -0.5515179044603145,
+        0.8341630542404186
+      ],
+      "stand_at": [
+        1042.1068429928584,
+        11867.56937440819,
+        -15280.444
+      ],
+      "atlas_id": "collect:secret:0FD616C5-46E957FA-7677A5A6-3FFFCA60",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 70": {
+      "actor": "SecretWall43_5",
+      "scene": "RuinsLevel/Maps/760_SZ_AUT",
+      "region": "ros",
+      "door": [
+        3465.755,
+        17240.764,
+        -39667.59
+      ],
+      "opening_side_normal": [
+        6.123233995736766e-17,
+        -1.0
+      ],
+      "stand_at": [
+        3465.755,
+        16790.764,
+        -39587.59
+      ],
+      "atlas_id": "collect:secret:CB1A09D9-4F98731D-3BAC20AB-AE82DBE8",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 71": {
+      "actor": "SecretWall44_2",
+      "scene": "RuinsLevel/Maps/760_SZ_AUT",
+      "region": "au",
+      "door": [
+        -4298.275,
+        21571.729,
+        -39685.34
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -3848.2749999999996,
+        21571.729,
+        -39605.34
+      ],
+      "atlas_id": "collect:secret:252E7B41-429BF697-A67D2DB7-B1960876",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 72": {
+      "actor": "SecretWall4_2",
+      "scene": "RuinsLevel/Maps/760_SZ_AUT",
+      "region": "ros",
+      "door": [
+        -1160.9719,
+        10004.745,
+        -19067.027
+      ],
+      "opening_side_normal": [
+        1.0,
+        0.0
+      ],
+      "stand_at": [
+        -710.9719,
+        10004.745,
+        -18987.027
+      ],
+      "atlas_id": "collect:secret:41C08C0E-4AAD00B0-6676A2A9-D2AF89AE",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 73": {
+      "actor": "SecretWall_2",
+      "scene": "RuinsLevel/Maps/760_SZ_AUT",
+      "region": "ros",
+      "door": [
+        5740.7046,
+        9905.665,
+        -11811.496
+      ],
+      "opening_side_normal": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "stand_at": [
+        5290.7046,
+        9905.665,
+        -11731.496
+      ],
+      "atlas_id": "collect:secret:F61FB0B7-49B8E1F1-CC0D5DB1-43A18AA2",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 74": {
+      "actor": "SecretWall10_14",
+      "scene": "RuinsLevel/Maps/770_SZ_Swamp",
+      "region": "swamp",
+      "door": [
+        -22034.24,
+        -25155.047,
+        -16891.143
+      ],
+      "opening_side_normal": [
+        -0.9067042205458847,
+        -0.42176706420046556
+      ],
+      "stand_at": [
+        -22442.25689924565,
+        -25344.84217889021,
+        -16811.143
+      ],
+      "atlas_id": "collect:secret:F1AF3094-422B1D6D-FC18CEA8-F00FB154",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 75": {
+      "actor": "SecretWall11_17",
+      "scene": "RuinsLevel/Maps/770_SZ_Swamp",
+      "region": "swamp",
+      "door": [
+        -13447.34,
+        -21012.982,
+        -13101.467
+      ],
+      "opening_side_normal": [
+        -0.004227000327626569,
+        -0.9999910661942086
+      ],
+      "stand_at": [
+        -13449.242150147433,
+        -21462.977979787393,
+        -13021.467
+      ],
+      "atlas_id": "collect:secret:D70DC4BD-489673BC-CA7086AA-9D56B6AF",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 76": {
+      "actor": "SecretWall12_20",
+      "scene": "RuinsLevel/Maps/770_SZ_Swamp",
+      "region": "swamp",
+      "door": [
+        -26241.014,
+        -15612.127,
+        -15020.621
+      ],
+      "opening_side_normal": [
+        0.18275084633488275,
+        -0.983159258799857
+      ],
+      "stand_at": [
+        -26158.7761191493,
+        -16054.548666459936,
+        -14940.621
+      ],
+      "atlas_id": "collect:secret:B616A785-404442C0-BCDCCDA2-29EEB796",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 77": {
+      "actor": "SecretWall6_2",
+      "scene": "RuinsLevel/Maps/770_SZ_Swamp",
+      "region": "swamp",
+      "door": [
+        -8966.52,
+        -36365.44,
+        -12523.781
+      ],
+      "opening_side_normal": [
+        0.3541756444990354,
+        0.9351789202306118
+      ],
+      "stand_at": [
+        -8807.140959975435,
+        -35944.609485896224,
+        -12443.781
+      ],
+      "atlas_id": "collect:secret:B6002F89-4A6A8299-781D69B4-1150A042",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 78": {
+      "actor": "SecretWall7_5",
+      "scene": "RuinsLevel/Maps/770_SZ_Swamp",
+      "region": "frs",
+      "door": [
+        -9646.513,
+        -17994.855,
+        -15416.11
+      ],
+      "opening_side_normal": [
+        0.34450349156234295,
+        -0.9387850362576913
+      ],
+      "stand_at": [
+        -9491.486428796947,
+        -18417.308266315962,
+        -15336.11
+      ],
+      "atlas_id": "collect:secret:570FB29D-41DD5277-7296B996-60C70C3F",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 79": {
+      "actor": "SecretWall8_8",
+      "scene": "RuinsLevel/Maps/770_SZ_Swamp",
+      "region": "swamp",
+      "door": [
+        -18848.24,
+        -25309.984,
+        -16881.14
+      ],
+      "opening_side_normal": [
+        0.43055047911094624,
+        -0.902566498900405
+      ],
+      "stand_at": [
+        -18654.492284400076,
+        -25716.138924505183,
+        -16801.14
+      ],
+      "atlas_id": "collect:secret:038817B3-4B9AEA78-B7FA2897-BED5F37C",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 80": {
+      "actor": "SecretWall9_11",
+      "scene": "RuinsLevel/Maps/770_SZ_Swamp",
+      "region": "swamp",
+      "door": [
+        -32217.996,
+        -17965.688,
+        -16933.105
+      ],
+      "opening_side_normal": [
+        -0.9154590320079525,
+        0.40241118363567197
+      ],
+      "stand_at": [
+        -32629.95256440358,
+        -17784.602967363946,
+        -16853.105
+      ],
+      "atlas_id": "collect:secret:C420BF6F-41ACE714-EA7BC799-19D7B7F7",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 81": {
+      "actor": "SecretWall13_2",
+      "scene": "RuinsLevel/Maps/780_SZ_Depths",
+      "region": "frs",
+      "door": [
+        -33763.465,
+        5256.461,
+        -16884.68
+      ],
+      "opening_side_normal": [
+        -0.7555482759839278,
+        0.655092972529636
+      ],
+      "stand_at": [
+        -34103.46172419276,
+        5551.252837638336,
+        -16804.68
+      ],
+      "atlas_id": "collect:secret:886ADCA8-4321B089-85CE78AD-E8A575A7",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 82": {
+      "actor": "SecretWall14_2",
+      "scene": "RuinsLevel/Maps/780_SZ_Depths",
+      "region": "frs",
+      "door": [
+        1725.8396,
+        -1134.7736,
+        -16771.197
+      ],
+      "opening_side_normal": [
+        -0.9999916929525728,
+        0.00407603064847667
+      ],
+      "stand_at": [
+        1275.843338171342,
+        -1132.9393862081854,
+        -16691.197
+      ],
+      "atlas_id": "collect:secret:5132C21B-42468E11-D3259B95-E603929D",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 83": {
+      "actor": "SecretWall15_5",
+      "scene": "RuinsLevel/Maps/780_SZ_Depths",
+      "region": "frs",
+      "door": [
+        -18140.066,
+        -1131.3756,
+        -19500.492
+      ],
+      "opening_side_normal": [
+        0.8174608808183913,
+        -0.5759841215967849
+      ],
+      "stand_at": [
+        -17772.208603631723,
+        -1390.5684547185533,
+        -19420.492
+      ],
+      "atlas_id": "collect:secret:8B7C9C30-4B28901C-EB768CBC-CF381839",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 84": {
+      "actor": "SecretWall17_2",
+      "scene": "RuinsLevel/Maps/780_SZ_Depths",
+      "region": "frs",
+      "door": [
+        -3469.5999,
+        6603.904,
+        -19436.732
+      ],
+      "opening_side_normal": [
+        0.5828776954978734,
+        -0.8125599006172335
+      ],
+      "stand_at": [
+        -3207.3049370259573,
+        6238.252044722245,
+        -19356.732
+      ],
+      "atlas_id": "collect:secret:7A7E4EA8-4EDD4675-26A22D86-B9873A5F",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 85": {
+      "actor": "SecretWall38_2",
+      "scene": "RuinsLevel/Maps/780_SZ_Depths",
+      "region": "sg",
+      "door": [
+        3859.5286,
+        -14424.2295,
+        -15093.36
+      ],
+      "opening_side_normal": [
+        -0.9708002778429954,
+        -0.2398891838744776
+      ],
+      "stand_at": [
+        3422.6684749706524,
+        -14532.179632743515,
+        -15013.36
+      ],
+      "atlas_id": "collect:secret:2523B7EC-44525FB9-C17B7897-84804A81",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 86": {
+      "actor": "SecretWall39_5",
+      "scene": "RuinsLevel/Maps/780_SZ_Depths",
+      "region": "swamp",
+      "door": [
+        -2130.6682,
+        -17186.377,
+        -15134.114
+      ],
+      "opening_side_normal": [
+        -0.7887064389126502,
+        -0.6147700002584103
+      ],
+      "stand_at": [
+        -2485.5860975106925,
+        -17463.023500116284,
+        -15054.114
+      ],
+      "atlas_id": "collect:secret:8D0249D4-46899B1C-7E767D81-0B9DB6E6",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 87": {
+      "actor": "SecretWall2",
+      "scene": "RuinsLevel/Maps/790_SG",
+      "region": "sg",
+      "door": [
+        687.1613,
+        -17425.764,
+        -13253.645
+      ],
+      "opening_side_normal": [
+        6.123233995736766e-17,
+        -1.0
+      ],
+      "stand_at": [
+        687.1613,
+        -17875.764,
+        -13173.645
+      ],
+      "atlas_id": "collect:secret:267777BD-43E4F6D2-1A783A99-D4522AF1",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 88": {
+      "actor": "SecretWall3",
+      "scene": "RuinsLevel/Maps/790_SG",
+      "region": "sg",
+      "door": [
+        15887.92,
+        -16593.191,
+        -14818.643
+      ],
+      "opening_side_normal": [
+        -0.5628066588993563,
+        -0.8265885703894916
+      ],
+      "stand_at": [
+        15634.65700349529,
+        -16965.155856675272,
+        -14738.643
+      ],
+      "atlas_id": "collect:secret:332F5C8D-43D8F828-C7470C87-A8411EC7",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    },
+    "Secret Door 89": {
+      "actor": "SecretWall4_2",
+      "scene": "RuinsLevel/Maps/800_FinalZone",
+      "region": "au",
+      "door": [
+        4843.456,
+        -25881.748,
+        -33239.957
+      ],
+      "opening_side_normal": [
+        -0.9904880534047361,
+        0.13759875022141924
+      ],
+      "stand_at": [
+        4397.736375967869,
+        -25819.828562400362,
+        -33159.957
+      ],
+      "atlas_id": "collect:secret:782C6C08-42198833-DFFF058B-AD4EA98A",
+      "check": false,
+      "one_way": null,
+      "gates": []
+    }
+  },
+  "secret_door_rule": "Secret doors are not checks. Each is a logic event: opening it connects the regions on either side (one_way doors only from the opening side). Routes must place 'open door' before the items it gates.",
+  "switches": {
+    "Dagger Button (100_GR/Dagger_Button_00_SM2)": {
+      "class": "DaggerButton_DamageTarget_C",
+      "level": "100_GR",
+      "at": [
+        7539,
+        1218,
+        451
+      ],
+      "opens": [
+        "100_GR/SecretWall18_2"
+      ],
+      "requires": "CanHitDaggerButton",
+      "note": "Diamond button: RequireAnyThrowingWeapon=true (thrown weapons only; guns/melee do not count). OnceEver. Has an UnAllowedItems list (6 entries, unresolved yet)."
+    },
+    "Dagger Button (110_GR_dungeon/Dagger_Button_00_SM_2)": {
+      "class": "DaggerButton_DamageTarget_C",
+      "level": "110_GR_dungeon",
+      "at": [
+        9104,
+        1662,
+        308
+      ],
+      "opens": [
+        "110_GR_dungeon/SecretWall21"
+      ],
+      "requires": "CanHitDaggerButton",
+      "note": "Same type; opens SecretWall21."
+    }
+  },
+  "switch_rule": "DamageTarget_BP_C actors (diamond buttons etc.) are logic events, not checks. RequireAnyThrowingWeapon -> CanThrow; RequireAnyPrimaryWeapon -> any weapon. ActivationTargets lists what they open (usually SecretWall_C in ActivatableMode).",
+  "key_items": {
+    "SwordShrineKey": {
+      "name": "Sword Shrine Key",
+      "found_at": {
+        "level": "110_GR_dungeon",
+        "actor": "SwordShrineKey_0",
+        "pos": [
+          2587,
+          -624,
+          -1333
+        ]
+      },
+      "opens": [
+        "100_GR/SwordShrineGate_BP2",
+        "100_GR/SwordShrineGate_BP_2"
+      ],
+      "note": "Picking it up also fires 110_GR_dungeon/SwordShrineKeyNamedSaveDatasetter (sets a named save flag). Shrine gate (SwordShrineGate_BP_C) leads to the boss arena with Holy Sword Endu."
+    }
+  },
+  "key_gates": {
+    "how_identified": "Any actor implementing the game's Keyable interface (has GetKeyableObjectInfo / TryUseKey or InsertKey). The key each one wants is a per-instance setting - read on a throwaway file only.",
+    "classes": {
+      "SwordShrineGate_BP_C": 2,
+      "Chest_C": 61,
+      "Castle_Door_Int_BP_C": 30,
+      "AQR_KeyRecepticle_BP_C": 18,
+      "ScienceSecretWall_C": 10,
+      "MementoRecepticle_C": 8,
+      "AQ_OfferingPoint_BP_C": 4,
+      "AquaDoor_00_C": 1,
+      "DAquaDoor_01_C": 1,
+      "JigekiDoor_BP_C": 1,
+      "LabElevatorSwitch_C": 1,
+      "ROS_Treelock_Interaction_BP_C": 1,
+      "SuperCubeAltar_C": 1
+    },
+    "other_lock_classes": {
+      "ROS_TreeLock_Tree_C": "Record of Sin tree locks",
+      "OW_BridgeLock_BP_C": "Overworld bridge locks",
+      "Lib_CLock_00_BP_C": "Library locks",
+      "LIB_BookRecepticle_BP_C": "Library book slots (Book Keys)",
+      "SG_Pedestal_TridentKeyReceptacle_C": "Trident Key slots",
+      "MAUS_Key_Slot_MESHONLY_BP_C": "Mausoleum key slots (visual)"
+    }
+  }
+}

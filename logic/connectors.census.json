@@ -1,0 +1,1537 @@
+{
+  "generated": "2026-11-26T00:59:04.465Z",
+  "source": "traversal_census.tsv + lever_targets.tsv",
+  "liftsWithoutFarEnd": [
+    "420_MAUS_mid/Elevator_Test2",
+    "420_MAUS_mid/Elevator_Test3",
+    "420_MAUS_mid/Elevator_Test4",
+    "420_MAUS_mid/Elevator_Test5",
+    "420_MAUS_mid/Elevator_Test6",
+    "420_MAUS_mid/Mausoleum_Lift_00_BP",
+    "450_MAUS_darkmaze/Elevator_Test7",
+    "400_MAUS_entrance/Mausoleum_Lift_00_BP2",
+    "210_AQ_underground/AQR_NoSoftLockLift",
+    "760_SZ_AUT/ROS_Lift_BP2_7",
+    "760_SZ_AUT/ROS_Lift_BP3_12",
+    "760_SZ_AUT/ROS_Lift_BP4_17",
+    "760_SZ_AUT/ROS_Lift_BP5_5",
+    "760_SZ_AUT/ROS_Lift_BP_2",
+    "600_Castle/OW_TimedLift_00_BP5_2",
+    "600_Castle/OW_TimedLift_00_BP6_7",
+    "500_AUT/OW_TimedLift_00_BP",
+    "500_AUT/OW_TimedLift_00_BP2",
+    "500_AUT/OW_TimedLift_00_BP3",
+    "500_AUT/OW_TimedLift_00_BP4_2",
+    "510_AUT_droptunnel/OW_BrokenLift_00_BP",
+    "600_Castle/Castle_Lift_00_SM_12",
+    "500_AUT/OW_Lift_00_BP2",
+    "500_AUT/OW_Lift_00_BP3",
+    "500_AUT/OW_Lift_00_BP_2"
+  ],
+  "links": [
+    {
+      "id": "lift:780_SZ_Depths/PT_Lift_00_BP_3",
+      "kind": "lift",
+      "a": [
+        -19253,
+        -6873,
+        -13407
+      ],
+      "b": [
+        -19177,
+        -6152,
+        -16351
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -13407); far end from its lever (z -16351). One-way until ridden once."
+    },
+    {
+      "id": "lift:780_SZ_Depths/PT_lift_00_SM_2",
+      "kind": "lift",
+      "a": [
+        -18129,
+        -1135,
+        -16978
+      ],
+      "b": [
+        -17427,
+        -958,
+        -19684
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -16978); far end from its lever (z -19684). One-way until ridden once."
+    },
+    {
+      "id": "lift:720_SZ_LIB/SZ_Lift_00_BP",
+      "kind": "lift",
+      "a": [
+        24416,
+        3363,
+        -7614
+      ],
+      "b": [
+        25092,
+        2689,
+        -1399
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -7614); far end from its lever (z -1399). One-way until ridden once."
+    },
+    {
+      "id": "lift:740_SZ_Prison/SZ_Lift_00_BP2",
+      "kind": "lift",
+      "a": [
+        13082,
+        -2500,
+        -16261
+      ],
+      "b": [
+        13891,
+        -2057,
+        -5899
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -16261); far end from its lever (z -5899). One-way until ridden once."
+    },
+    {
+      "id": "lift:700_SZ_GR/SZ_Lift_00_BP5",
+      "kind": "lift",
+      "a": [
+        13086,
+        -2499,
+        -3189
+      ],
+      "b": [
+        12568,
+        -2498,
+        971
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -3189); far end from its lever (z 971). One-way until ridden once."
+    },
+    {
+      "id": "lift:100_GR/IntroDungerLift_BP2_2",
+      "kind": "lift",
+      "a": [
+        7396,
+        -3764,
+        2147
+      ],
+      "b": [
+        7686,
+        -3824,
+        1109
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z 2147); far end from its lever (z 1109). One-way until ridden once."
+    },
+    {
+      "id": "lift:100_GR/IntroDungerLift_BP5",
+      "kind": "lift",
+      "a": [
+        7573,
+        -4099,
+        3931
+      ],
+      "b": [
+        7811,
+        -4195,
+        2315
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z 3931); far end from its lever (z 2315). One-way until ridden once."
+    },
+    {
+      "id": "lift:110_GR_dungeon/IntroDungerLift_BP_2",
+      "kind": "lift",
+      "a": [
+        73,
+        -1587,
+        -1394
+      ],
+      "b": [
+        365,
+        -1610,
+        810
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -1394); far end from its lever (z 810). One-way until ridden once."
+    },
+    {
+      "id": "lift:500_AUT/OfficeLift_00_BP2",
+      "kind": "lift",
+      "a": [
+        -49906,
+        11883,
+        -39660
+      ],
+      "b": [
+        -49828,
+        11407,
+        -33168
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -39660); far end from its lever (z -33168). One-way until ridden once."
+    },
+    {
+      "id": "lift:500_AUT/OfficeLift_00_BP3",
+      "kind": "lift",
+      "a": [
+        -32269,
+        69,
+        -38922
+      ],
+      "b": [
+        -32728,
+        232,
+        -33198
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -38922); far end from its lever (z -33198). One-way until ridden once."
+    },
+    {
+      "id": "lift:500_AUT/OfficeLift_00_BP_2",
+      "kind": "lift",
+      "a": [
+        -57555,
+        12486,
+        -35438
+      ],
+      "b": [
+        -57378,
+        12029,
+        -32916
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -35438); far end from its lever (z -32916). One-way until ridden once."
+    },
+    {
+      "id": "lift:500_AUT/LabUG_Tram_BP_2",
+      "kind": "lift",
+      "a": [
+        -51485,
+        60091,
+        -43471
+      ],
+      "b": [
+        -44568,
+        60338,
+        -42679
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -43471); far end from its lever (z -42679). One-way until ridden once."
+    },
+    {
+      "id": "lift:775_JigekiTemple/SZ_Lift_01_BP1_2",
+      "kind": "lift",
+      "a": [
+        -14217,
+        -15253,
+        -15937
+      ],
+      "b": [
+        -14392,
+        -15698,
+        -13125
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -15937); far end from its lever (z -13125). One-way until ridden once."
+    },
+    {
+      "id": "lift:600_Castle/Castle_Lift_00_BP_2",
+      "kind": "lift",
+      "a": [
+        -65851,
+        -25137,
+        -36969
+      ],
+      "b": [
+        -66380,
+        -24037,
+        -34921
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -36969); far end from its lever (z -34921). One-way until ridden once."
+    },
+    {
+      "id": "lift:500_AUT/Lab_Lift_BP",
+      "kind": "lift",
+      "a": [
+        -54898,
+        56961,
+        -36382
+      ],
+      "b": [
+        -54657,
+        57174,
+        -41230
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -36382); far end from its lever (z -41230). One-way until ridden once."
+    },
+    {
+      "id": "lift:300_LIB/Lib_Stairs_Rotate_00",
+      "kind": "lift",
+      "a": [
+        26260,
+        735,
+        9506
+      ],
+      "b": [
+        28607,
+        1480,
+        10908
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z 9506); far end from its lever (z 10908). One-way until ridden once."
+    },
+    {
+      "id": "lift:320_LIB_basement/Lib_ElevatorSmall_00BP3",
+      "kind": "lift",
+      "a": [
+        26363,
+        3681,
+        -2519
+      ],
+      "b": [
+        25955,
+        3745,
+        3717
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -2519); far end from its lever (z 3717). One-way until ridden once."
+    },
+    {
+      "id": "lift:300_LIB/Lib_ElevatorSmall_00BP",
+      "kind": "lift",
+      "a": [
+        27585,
+        -2517,
+        7198
+      ],
+      "b": [
+        27613,
+        -2090,
+        8520
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z 7198); far end from its lever (z 8520). One-way until ridden once."
+    },
+    {
+      "id": "lift:300_LIB/Lib_ElevatorSmall_00BP2",
+      "kind": "lift",
+      "a": [
+        25957,
+        -2712,
+        10759
+      ],
+      "b": [
+        26301,
+        -2482,
+        6180
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z 10759); far end from its lever (z 6180). One-way until ridden once."
+    },
+    {
+      "id": "lift:300_LIB/Lib_ElevatorSmall_00BP4",
+      "kind": "lift",
+      "a": [
+        24326,
+        4427,
+        10801
+      ],
+      "b": [
+        24840,
+        4121,
+        12156
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z 10801); far end from its lever (z 12156). One-way until ridden once."
+    },
+    {
+      "id": "lift:300_LIB/Lib_ElevatorSmall_00BP5",
+      "kind": "lift",
+      "a": [
+        29332,
+        -267,
+        3559
+      ],
+      "b": [
+        29788,
+        -58,
+        1356
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z 3559); far end from its lever (z 1356). One-way until ridden once."
+    },
+    {
+      "id": "lift:210_AQ_underground/AQR_Elevator_00_SM_2",
+      "kind": "lift",
+      "a": [
+        1733,
+        -14354,
+        -4954
+      ],
+      "b": [
+        2156,
+        -14784,
+        -125
+      ],
+      "twoWay": false,
+      "note": "lift starts at its car (z -4954); far end from its lever (z -125). One-way until ridden once."
+    },
+    {
+      "id": "lever:400_MAUS_entrance/AquaLever_22->EggDoor_BP6",
+      "kind": "lever-door",
+      "a": [
+        6051,
+        4981,
+        756
+      ],
+      "b": [
+        5085,
+        4793,
+        683
+      ],
+      "twoWay": false,
+      "target": "400_MAUS_entrance/EggDoor_BP6",
+      "targetClass": "EggDoor_BP_C",
+      "note": "Lever AquaLever_22 opens EggDoor_BP6 (EggDoor_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:320_LIB_basement/AquaLever_19->LibGate_00_BP6",
+      "kind": "lever-door",
+      "a": [
+        29699,
+        -3187,
+        157
+      ],
+      "b": [
+        29213,
+        -2977,
+        66
+      ],
+      "twoWay": false,
+      "target": "320_LIB_basement/LibGate_00_BP6",
+      "targetClass": "LibGate_00_BP_C",
+      "note": "Lever AquaLever_19 opens LibGate_00_BP6 (LibGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:320_LIB_basement/AquaLever_20->LibGate_00_BP5",
+      "kind": "lever-door",
+      "a": [
+        28097,
+        -4966,
+        149
+      ],
+      "b": [
+        27615,
+        -4536,
+        66
+      ],
+      "twoWay": false,
+      "target": "320_LIB_basement/LibGate_00_BP5",
+      "targetClass": "LibGate_00_BP_C",
+      "note": "Lever AquaLever_20 opens LibGate_00_BP5 (LibGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/AquaLever_11->Mausoleum_Lift_00_BP",
+      "kind": "lift-switch",
+      "a": [
+        2095,
+        20852,
+        -7046
+      ],
+      "b": [
+        2734,
+        21283,
+        -7095
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/Mausoleum_Lift_00_BP",
+      "targetClass": "Mausoleum_Lift_00_BP_C",
+      "note": "Lever AquaLever_11 opens Mausoleum_Lift_00_BP (Mausoleum_Lift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/AquaLever_12->Elevator_Test5",
+      "kind": "lift-switch",
+      "a": [
+        -3085,
+        21450,
+        -7035
+      ],
+      "b": [
+        -3856,
+        21027,
+        -3831
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/Elevator_Test5",
+      "targetClass": "Mausoleum_Lift_00_BP_C",
+      "note": "Lever AquaLever_12 opens Elevator_Test5 (Mausoleum_Lift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/AquaLever_12->Elevator_Test4",
+      "kind": "lift-switch",
+      "a": [
+        -3085,
+        21450,
+        -7035
+      ],
+      "b": [
+        -2425,
+        22418,
+        -4457
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/Elevator_Test4",
+      "targetClass": "Mausoleum_Lift_00_BP_C",
+      "note": "Lever AquaLever_12 opens Elevator_Test4 (Mausoleum_Lift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/AquaLever_13->Elevator_Test2",
+      "kind": "lift-switch",
+      "a": [
+        361,
+        16847,
+        -7026
+      ],
+      "b": [
+        -3797,
+        17197,
+        -5755
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/Elevator_Test2",
+      "targetClass": "Mausoleum_Lift_00_BP_C",
+      "note": "Lever AquaLever_13 opens Elevator_Test2 (Mausoleum_Lift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/AquaLever_13->Elevator_Test3",
+      "kind": "lift-switch",
+      "a": [
+        361,
+        16847,
+        -7026
+      ],
+      "b": [
+        -202,
+        18935,
+        -5755
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/Elevator_Test3",
+      "targetClass": "Mausoleum_Lift_00_BP_C",
+      "note": "Lever AquaLever_13 opens Elevator_Test3 (Mausoleum_Lift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:100_GR/AquaLever_1->SecretWall8",
+      "kind": "lever-door",
+      "a": [
+        10276,
+        15530,
+        3015
+      ],
+      "b": [
+        9990,
+        14138,
+        2801
+      ],
+      "twoWay": false,
+      "target": "100_GR/SecretWall8",
+      "targetClass": "SecretWall_C",
+      "note": "Lever AquaLever_1 opens SecretWall8 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:100_GR/AquaLever_23->AquaGate_01_BP10",
+      "kind": "lever-door",
+      "a": [
+        205,
+        -1959,
+        809
+      ],
+      "b": [
+        687,
+        -1749,
+        618
+      ],
+      "twoWay": false,
+      "target": "100_GR/AquaGate_01_BP10",
+      "targetClass": "AquaGate_01_BP_C",
+      "note": "Lever AquaLever_23 opens AquaGate_01_BP10 (AquaGate_01_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:100_GR/AquaLever_9->AquaGate_01_BP8_2",
+      "kind": "lever-door",
+      "a": [
+        11884,
+        -2876,
+        4308
+      ],
+      "b": [
+        10497,
+        -2404,
+        3696
+      ],
+      "twoWay": false,
+      "target": "100_GR/AquaGate_01_BP8_2",
+      "targetClass": "AquaGate_01_BP_C",
+      "note": "Lever AquaLever_9 opens AquaGate_01_BP8_2 (AquaGate_01_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:450_MAUS_darkmaze/AquaLever_14->M_WodasGate_00_BP",
+      "kind": "lever-door",
+      "a": [
+        -13205,
+        26011,
+        -8318
+      ],
+      "b": [
+        -8826,
+        22030,
+        -8499
+      ],
+      "twoWay": false,
+      "target": "450_MAUS_darkmaze/M_WodasGate_00_BP",
+      "targetClass": "M_WodasGate_00_BP_C",
+      "note": "Lever AquaLever_14 opens M_WodasGate_00_BP (M_WodasGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:450_MAUS_darkmaze/AquaLever_21->M_WodasGate_00_BP2",
+      "kind": "lever-door",
+      "a": [
+        -3680,
+        26023,
+        -8317
+      ],
+      "b": [
+        -8049,
+        22075,
+        -8499
+      ],
+      "twoWay": false,
+      "target": "450_MAUS_darkmaze/M_WodasGate_00_BP2",
+      "targetClass": "M_WodasGate_00_BP_C",
+      "note": "Lever AquaLever_21 opens M_WodasGate_00_BP2 (M_WodasGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:210_AQ_underground/AquaLever_1->AquaGate_01_BP2",
+      "kind": "lever-door",
+      "a": [
+        2653,
+        -16414,
+        -3050
+      ],
+      "b": [
+        2110,
+        -16491,
+        -3212
+      ],
+      "twoWay": false,
+      "target": "210_AQ_underground/AquaGate_01_BP2",
+      "targetClass": "AquaGate_01_BP_C",
+      "note": "Lever AquaLever_1 opens AquaGate_01_BP2 (AquaGate_01_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:210_AQ_underground/AquaLever_15->AQ_SCStairs_BP",
+      "kind": "lever-door",
+      "a": [
+        -8007,
+        -28844,
+        -3695
+      ],
+      "b": [
+        97,
+        254,
+        -2000
+      ],
+      "twoWay": false,
+      "target": "210_AQ_underground/AQ_SCStairs_BP",
+      "targetClass": "AQ_SCStairs_BP_C",
+      "note": "Lever AquaLever_15 opens AQ_SCStairs_BP (AQ_SCStairs_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:210_AQ_underground/AquaLever_2->AquaGate_01_BP3",
+      "kind": "lever-door",
+      "a": [
+        1744,
+        -15509,
+        -3050
+      ],
+      "b": [
+        1669,
+        -16051,
+        -3212
+      ],
+      "twoWay": false,
+      "target": "210_AQ_underground/AquaGate_01_BP3",
+      "targetClass": "AquaGate_01_BP_C",
+      "note": "Lever AquaLever_2 opens AquaGate_01_BP3 (AquaGate_01_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:210_AQ_underground/AquaLever_3->AquaGate_01_BP4",
+      "kind": "lever-door",
+      "a": [
+        858,
+        -15135,
+        -3050
+      ],
+      "b": [
+        532,
+        -15585,
+        -3212
+      ],
+      "twoWay": false,
+      "target": "210_AQ_underground/AquaGate_01_BP4",
+      "targetClass": "AquaGate_01_BP_C",
+      "note": "Lever AquaLever_3 opens AquaGate_01_BP4 (AquaGate_01_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:210_AQ_underground/AquaLever_4->AquaGate_01_BP5",
+      "kind": "lever-door",
+      "a": [
+        -425,
+        -15143,
+        -3050
+      ],
+      "b": [
+        -90,
+        -15568,
+        -3212
+      ],
+      "twoWay": false,
+      "target": "210_AQ_underground/AquaGate_01_BP5",
+      "targetClass": "AquaGate_01_BP_C",
+      "note": "Lever AquaLever_4 opens AquaGate_01_BP5 (AquaGate_01_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:210_AQ_underground/Lever3->AquaGate_00_BP4",
+      "kind": "lever-door",
+      "a": [
+        -2847,
+        -21235,
+        -3932
+      ],
+      "b": [
+        844,
+        -23478,
+        -3845
+      ],
+      "twoWay": false,
+      "target": "210_AQ_underground/AquaGate_00_BP4",
+      "targetClass": "AquaGate_00_BP_C",
+      "note": "Lever Lever3 opens AquaGate_00_BP4 (AquaGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:210_AQ_underground/Lever4->AquaGate_00_BP5",
+      "kind": "lever-door",
+      "a": [
+        -12872,
+        -26248,
+        -3180
+      ],
+      "b": [
+        -12940,
+        -25554,
+        -3302
+      ],
+      "twoWay": false,
+      "target": "210_AQ_underground/AquaGate_00_BP5",
+      "targetClass": "AquaGate_00_BP_C",
+      "note": "Lever Lever4 opens AquaGate_00_BP5 (AquaGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:210_AQ_underground/Lever4->AquaGate_00_BP6",
+      "kind": "lever-door",
+      "a": [
+        -12872,
+        -26248,
+        -3180
+      ],
+      "b": [
+        -12425,
+        -26770,
+        -3302
+      ],
+      "twoWay": false,
+      "target": "210_AQ_underground/AquaGate_00_BP6",
+      "targetClass": "AquaGate_00_BP_C",
+      "note": "Lever Lever4 opens AquaGate_00_BP6 (AquaGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:210_AQ_underground/Lever4->AquaGate_00_BP7",
+      "kind": "lever-door",
+      "a": [
+        -12872,
+        -26248,
+        -3180
+      ],
+      "b": [
+        -11415,
+        -25838,
+        -2560
+      ],
+      "twoWay": false,
+      "target": "210_AQ_underground/AquaGate_00_BP7",
+      "targetClass": "AquaGate_00_BP_C",
+      "note": "Lever Lever4 opens AquaGate_00_BP7 (AquaGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:770_SZ_Swamp/AquaLever_2->AquaGate_00_BP13_8",
+      "kind": "lever-door",
+      "a": [
+        -19762,
+        -28605,
+        -16983
+      ],
+      "b": [
+        -20377,
+        -28252,
+        -17062
+      ],
+      "twoWay": false,
+      "target": "770_SZ_Swamp/AquaGate_00_BP13_8",
+      "targetClass": "AquaGate_00_BP_C",
+      "note": "Lever AquaLever_2 opens AquaGate_00_BP13_8 (AquaGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:770_SZ_Swamp/AquaLever_27->AquaGate_00_BP17",
+      "kind": "lever-door",
+      "a": [
+        -25674,
+        -15152,
+        -15162
+      ],
+      "b": [
+        -25081,
+        -15659,
+        -15258
+      ],
+      "twoWay": false,
+      "target": "770_SZ_Swamp/AquaGate_00_BP17",
+      "targetClass": "AquaGate_00_BP_C",
+      "note": "Lever AquaLever_27 opens AquaGate_00_BP17 (AquaGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:300_LIB/AquaLever_00->LibGate_00_BP2",
+      "kind": "lever-door",
+      "a": [
+        27227,
+        -3302,
+        4874
+      ],
+      "b": [
+        26860,
+        -3921,
+        4793
+      ],
+      "twoWay": false,
+      "target": "300_LIB/LibGate_00_BP2",
+      "targetClass": "LibGate_00_BP_C",
+      "note": "Lever AquaLever_00 opens LibGate_00_BP2 (LibGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:300_LIB/AquaLever_10->LibGate_00_BP3",
+      "kind": "lever-door",
+      "a": [
+        26978,
+        -3181,
+        3674
+      ],
+      "b": [
+        27075,
+        -3767,
+        3594
+      ],
+      "twoWay": false,
+      "target": "300_LIB/LibGate_00_BP3",
+      "targetClass": "LibGate_00_BP_C",
+      "note": "Lever AquaLever_10 opens LibGate_00_BP3 (LibGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:300_LIB/AquaLever_18->Lib_Window_00_BP18",
+      "kind": "lever-door",
+      "a": [
+        25833,
+        2876,
+        3685
+      ],
+      "b": [
+        25367,
+        1961,
+        3968
+      ],
+      "twoWay": false,
+      "target": "300_LIB/Lib_Window_00_BP18",
+      "targetClass": "LibGate_00_BP_Circle_C",
+      "note": "Lever AquaLever_18 opens Lib_Window_00_BP18 (LibGate_00_BP_Circle_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:300_LIB/AquaLever_5->LibGate_00_BP",
+      "kind": "lever-door",
+      "a": [
+        29664,
+        -2646,
+        4872
+      ],
+      "b": [
+        29106,
+        -2544,
+        4793
+      ],
+      "twoWay": false,
+      "target": "300_LIB/LibGate_00_BP",
+      "targetClass": "LibGate_00_BP_C",
+      "note": "Lever AquaLever_5 opens LibGate_00_BP (LibGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:300_LIB/AquaLever_6->SecretWall10",
+      "kind": "lever-door",
+      "a": [
+        28757,
+        1992,
+        2458
+      ],
+      "b": [
+        22809,
+        -1442,
+        2602
+      ],
+      "twoWay": false,
+      "target": "300_LIB/SecretWall10",
+      "targetClass": "SecretWall_C",
+      "note": "Lever AquaLever_6 opens SecretWall10 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:300_LIB/AquaLever_7->LibGate_00_BP4",
+      "kind": "lever-door",
+      "a": [
+        27174,
+        -2593,
+        6074
+      ],
+      "b": [
+        27064,
+        -1957,
+        6000
+      ],
+      "twoWay": false,
+      "target": "300_LIB/LibGate_00_BP4",
+      "targetClass": "LibGate_00_BP_C",
+      "note": "Lever AquaLever_7 opens LibGate_00_BP4 (LibGate_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:300_LIB/LibraryLever2->Lib_Stairs_Lower_00",
+      "kind": "lever-door",
+      "a": [
+        28772,
+        1516,
+        6075
+      ],
+      "b": [
+        28247,
+        2088,
+        5988
+      ],
+      "twoWay": false,
+      "target": "300_LIB/Lib_Stairs_Lower_00",
+      "targetClass": "Library_LowerBridge_C",
+      "note": "Lever LibraryLever2 opens Lib_Stairs_Lower_00 (Library_LowerBridge_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:790_SG/Wodaso_Rune_BP_2->SecretWall_2",
+      "kind": "lever-door",
+      "a": [
+        9484,
+        -17942,
+        -13939
+      ],
+      "b": [
+        10661,
+        -22813,
+        -14047
+      ],
+      "twoWay": false,
+      "target": "790_SG/SecretWall_2",
+      "targetClass": "SecretWall_C",
+      "note": "Lever Wodaso_Rune_BP_2 opens SecretWall_2 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/Wodaso_Rune_BP->SecretWall22",
+      "kind": "lever-door",
+      "a": [
+        5874,
+        18505,
+        -6840
+      ],
+      "b": [
+        7411,
+        17662,
+        -6930
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/SecretWall22",
+      "targetClass": "SecretWall_C",
+      "note": "Lever Wodaso_Rune_BP opens SecretWall22 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/Wodaso_Rune_BP4->M_DoorSmall_00_BP10",
+      "kind": "lever-door",
+      "a": [
+        4704,
+        25597,
+        -6965
+      ],
+      "b": [
+        -523,
+        14706,
+        -4450
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/M_DoorSmall_00_BP10",
+      "targetClass": "M_DoorSmall_00_BP_C",
+      "note": "Lever Wodaso_Rune_BP4 opens M_DoorSmall_00_BP10 (M_DoorSmall_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/Wodaso_Rune_BP5->M_DoorSmall_00_BP10",
+      "kind": "lever-door",
+      "a": [
+        -5031,
+        17189,
+        -5620
+      ],
+      "b": [
+        -122,
+        14847,
+        -4450
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/M_DoorSmall_00_BP10",
+      "targetClass": "M_DoorSmall_00_BP_C",
+      "note": "Lever Wodaso_Rune_BP5 opens M_DoorSmall_00_BP10 (M_DoorSmall_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:790_SG/Puwema_Rune_BP_2->SecretWall_2",
+      "kind": "lever-door",
+      "a": [
+        15704,
+        -18494,
+        -13888
+      ],
+      "b": [
+        10355,
+        -22707,
+        -14047
+      ],
+      "twoWay": false,
+      "target": "790_SG/SecretWall_2",
+      "targetClass": "SecretWall_C",
+      "note": "Lever Puwema_Rune_BP_2 opens SecretWall_2 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/Puwema_Rune_BP4->SecretWall22",
+      "kind": "lever-door",
+      "a": [
+        5815,
+        18371,
+        -6734
+      ],
+      "b": [
+        7424,
+        17689,
+        -6930
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/SecretWall22",
+      "targetClass": "SecretWall_C",
+      "note": "Lever Puwema_Rune_BP4 opens SecretWall22 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:790_SG/Jigeki_Rune_BP_2->SecretWall_2",
+      "kind": "lever-door",
+      "a": [
+        -2289,
+        -18778,
+        -13382
+      ],
+      "b": [
+        10879,
+        -22605,
+        -14047
+      ],
+      "twoWay": false,
+      "target": "790_SG/SecretWall_2",
+      "targetClass": "SecretWall_C",
+      "note": "Lever Jigeki_Rune_BP_2 opens SecretWall_2 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/Jigeki_Rune_BP5->SecretWall22",
+      "kind": "lever-door",
+      "a": [
+        5756,
+        18235,
+        -6831
+      ],
+      "b": [
+        7435,
+        17718,
+        -6930
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/SecretWall22",
+      "targetClass": "SecretWall_C",
+      "note": "Lever Jigeki_Rune_BP5 opens SecretWall22 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:790_SG/SipehaRune_BP->SecretWall_2",
+      "kind": "lever-door",
+      "a": [
+        11209,
+        -19400,
+        -14317
+      ],
+      "b": [
+        10533,
+        -22815,
+        -14047
+      ],
+      "twoWay": false,
+      "target": "790_SG/SecretWall_2",
+      "targetClass": "SecretWall_C",
+      "note": "Lever SipehaRune_BP opens SecretWall_2 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/SipehaRune_BP5->SecretWall22",
+      "kind": "lever-door",
+      "a": [
+        5813,
+        18370,
+        -6972
+      ],
+      "b": [
+        7424,
+        17689,
+        -6930
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/SecretWall22",
+      "targetClass": "SecretWall_C",
+      "note": "Lever SipehaRune_BP5 opens SecretWall22 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:600_Castle/OW_Lever_00_BP6_3->OW_TimedLift_00_BP6_7",
+      "kind": "lift-switch",
+      "a": [
+        -69847,
+        -23817,
+        -39913
+      ],
+      "b": [
+        -67913,
+        -20227,
+        -40002
+      ],
+      "twoWay": false,
+      "target": "600_Castle/OW_TimedLift_00_BP6_7",
+      "targetClass": "OW_TimedLift_00_BP_C",
+      "note": "Lever OW_Lever_00_BP6_3 opens OW_TimedLift_00_BP6_7 (OW_TimedLift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:600_Castle/OW_Lever_00_lift_BP17_2->OW_TimedLift_00_BP5_2",
+      "kind": "lift-switch",
+      "a": [
+        -52884,
+        -20231,
+        -41785
+      ],
+      "b": [
+        -54403,
+        -23689,
+        -41919
+      ],
+      "twoWay": false,
+      "target": "600_Castle/OW_TimedLift_00_BP5_2",
+      "targetClass": "OW_TimedLift_00_BP_C",
+      "note": "Lever OW_Lever_00_lift_BP17_2 opens OW_TimedLift_00_BP5_2 (OW_TimedLift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:510_AUT_droptunnel/OW_Lever_00_BP->OW_BrokenLift_00_BP",
+      "kind": "lift-switch",
+      "a": [
+        -30763,
+        20195,
+        -16563
+      ],
+      "b": [
+        -29155,
+        17866,
+        -15932
+      ],
+      "twoWay": false,
+      "target": "510_AUT_droptunnel/OW_BrokenLift_00_BP",
+      "targetClass": "OW_BrokenLift_00_BP_C",
+      "note": "Lever OW_Lever_00_BP opens OW_BrokenLift_00_BP (OW_BrokenLift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:500_AUT/OW_Lever_00_BP->OW_TimedLift_00_BP2",
+      "kind": "lift-switch",
+      "a": [
+        -49596,
+        58185,
+        -42637
+      ],
+      "b": [
+        -51321,
+        58806,
+        -42780
+      ],
+      "twoWay": false,
+      "target": "500_AUT/OW_TimedLift_00_BP2",
+      "targetClass": "OW_TimedLift_00_BP_C",
+      "note": "Lever OW_Lever_00_BP opens OW_TimedLift_00_BP2 (OW_TimedLift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:500_AUT/OW_Lever_00_BP2->OW_TP_Building_00_Door_C",
+      "kind": "lever-door",
+      "a": [
+        -28532,
+        31676,
+        -39454
+      ],
+      "b": [
+        -28086,
+        30823,
+        -39190
+      ],
+      "twoWay": false,
+      "target": "500_AUT/OW_TP_Building_00_Door_C",
+      "targetClass": "OW_TP_Shutter_BP_C",
+      "note": "Lever OW_Lever_00_BP2 opens OW_TP_Building_00_Door_C (OW_TP_Shutter_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:500_AUT/OW_Lever_00_BP3->OW_TimedLift_00_BP",
+      "kind": "lift-switch",
+      "a": [
+        -64479,
+        15959,
+        -35549
+      ],
+      "b": [
+        -64650,
+        14650,
+        -34929
+      ],
+      "twoWay": false,
+      "target": "500_AUT/OW_TimedLift_00_BP",
+      "targetClass": "OW_TimedLift_00_BP_C",
+      "note": "Lever OW_Lever_00_BP3 opens OW_TimedLift_00_BP (OW_TimedLift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:500_AUT/OW_Lever_00_BP4->TPdoor2",
+      "kind": "lever-door",
+      "a": [
+        -36744,
+        -438,
+        -38730
+      ],
+      "b": [
+        -36292,
+        -1797,
+        -38424
+      ],
+      "twoWay": false,
+      "target": "500_AUT/TPdoor2",
+      "targetClass": "OW_TP_Shutter_BP_C",
+      "note": "Lever OW_Lever_00_BP4 opens TPdoor2 (OW_TP_Shutter_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:500_AUT/OW_Lever_00_BP5->OW_TimedLift_00_BP3",
+      "kind": "lift-switch",
+      "a": [
+        -49596,
+        58179,
+        -41852
+      ],
+      "b": [
+        -50267,
+        56106,
+        -42007
+      ],
+      "twoWay": false,
+      "target": "500_AUT/OW_TimedLift_00_BP3",
+      "targetClass": "OW_TimedLift_00_BP_C",
+      "note": "Lever OW_Lever_00_BP5 opens OW_TimedLift_00_BP3 (OW_TimedLift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/MausoLever_1->EggDoor_BP2",
+      "kind": "lever-door",
+      "a": [
+        4995,
+        21143,
+        -4385
+      ],
+      "b": [
+        4732,
+        21933,
+        -4453
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/EggDoor_BP2",
+      "targetClass": "EggDoor_BP_C",
+      "note": "Lever MausoLever_1 opens EggDoor_BP2 (EggDoor_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/MausoLever_2->EggDoor_BP4",
+      "kind": "lever-door",
+      "a": [
+        -1294,
+        16983,
+        -4385
+      ],
+      "b": [
+        -2101,
+        16753,
+        -4453
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/EggDoor_BP4",
+      "targetClass": "EggDoor_BP_C",
+      "note": "Lever MausoLever_2 opens EggDoor_BP4 (EggDoor_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/MausoLever_3->Elevator_Test6",
+      "kind": "lift-switch",
+      "a": [
+        -1136,
+        22500,
+        -4380
+      ],
+      "b": [
+        -199,
+        22344,
+        -7121
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/Elevator_Test6",
+      "targetClass": "Mausoleum_Lift_00_BP_C",
+      "note": "Lever MausoLever_3 opens Elevator_Test6 (Mausoleum_Lift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/MausoLever_4->EggDoor_BP3",
+      "kind": "lever-door",
+      "a": [
+        2457,
+        27122,
+        -4351
+      ],
+      "b": [
+        3185,
+        27542,
+        -4453
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/EggDoor_BP3",
+      "targetClass": "EggDoor_BP_C",
+      "note": "Lever MausoLever_4 opens EggDoor_BP3 (EggDoor_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:420_MAUS_mid/MausoLever_6->EggDoor_BP2",
+      "kind": "lever-door",
+      "a": [
+        4669,
+        21143,
+        -4385
+      ],
+      "b": [
+        4917,
+        21934,
+        -4453
+      ],
+      "twoWay": false,
+      "target": "420_MAUS_mid/EggDoor_BP2",
+      "targetClass": "EggDoor_BP_C",
+      "note": "Lever MausoLever_6 opens EggDoor_BP2 (EggDoor_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:450_MAUS_darkmaze/MausoLever_2->Elevator_Test7",
+      "kind": "lift-switch",
+      "a": [
+        -4783,
+        29435,
+        -7343
+      ],
+      "b": [
+        -4218,
+        28985,
+        -7419
+      ],
+      "twoWay": false,
+      "target": "450_MAUS_darkmaze/Elevator_Test7",
+      "targetClass": "Mausoleum_Lift_00_BP_C",
+      "note": "Lever MausoLever_2 opens Elevator_Test7 (Mausoleum_Lift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:450_MAUS_darkmaze/MausoLever_7->M_DoorSmall_00_BP13",
+      "kind": "lever-door",
+      "a": [
+        -11252,
+        35540,
+        -7345
+      ],
+      "b": [
+        -9413,
+        37586,
+        -7408
+      ],
+      "twoWay": false,
+      "target": "450_MAUS_darkmaze/M_DoorSmall_00_BP13",
+      "targetClass": "M_DoorSmall_00_BP_C",
+      "note": "Lever MausoLever_7 opens M_DoorSmall_00_BP13 (M_DoorSmall_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:780_SZ_Depths/MausoLever_2->SG_Gate_3",
+      "kind": "lever-door",
+      "a": [
+        -14183,
+        -18090,
+        -15659
+      ],
+      "b": [
+        -13075,
+        -19483,
+        -15841
+      ],
+      "twoWay": false,
+      "target": "780_SZ_Depths/SG_Gate_3",
+      "targetClass": "SecretWall_C",
+      "note": "Lever MausoLever_2 opens SG_Gate_3 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:780_SZ_Depths/MausoLever_2->SG_Gate_4",
+      "kind": "lever-door",
+      "a": [
+        -14183,
+        -18090,
+        -15659
+      ],
+      "b": [
+        -13075,
+        -19483,
+        -15841
+      ],
+      "twoWay": false,
+      "target": "780_SZ_Depths/SG_Gate_4",
+      "targetClass": "SecretWall_C",
+      "note": "Lever MausoLever_2 opens SG_Gate_4 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:780_SZ_Depths/MausoLever_2->SG_Gate_6",
+      "kind": "lever-door",
+      "a": [
+        -14183,
+        -18090,
+        -15659
+      ],
+      "b": [
+        -13073,
+        -16723,
+        -15841
+      ],
+      "twoWay": false,
+      "target": "780_SZ_Depths/SG_Gate_6",
+      "targetClass": "SecretWall_C",
+      "note": "Lever MausoLever_2 opens SG_Gate_6 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:780_SZ_Depths/MausoLever_2->SG_Gate_7",
+      "kind": "lever-door",
+      "a": [
+        -14183,
+        -18090,
+        -15659
+      ],
+      "b": [
+        -13073,
+        -16723,
+        -15841
+      ],
+      "twoWay": false,
+      "target": "780_SZ_Depths/SG_Gate_7",
+      "targetClass": "SecretWall_C",
+      "note": "Lever MausoLever_2 opens SG_Gate_7 (SecretWall_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:400_MAUS_entrance/AQR_ElevatorSwitch_00_SM2->AquaGate_01_Perma_LG_SM9",
+      "kind": "lever-door",
+      "a": [
+        9185,
+        6818,
+        857
+      ],
+      "b": [
+        8711,
+        7294,
+        748
+      ],
+      "twoWay": false,
+      "target": "400_MAUS_entrance/AquaGate_01_Perma_LG_SM9",
+      "targetClass": "AquaGate_01_BP_C",
+      "note": "Lever AQR_ElevatorSwitch_00_SM2 opens AquaGate_01_Perma_LG_SM9 (AquaGate_01_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:400_MAUS_entrance/AQR_ElevatorSwitch_00_SM3->AquaGate_01_Perma_LG_SM10",
+      "kind": "lever-door",
+      "a": [
+        10779,
+        8485,
+        710
+      ],
+      "b": [
+        10337,
+        8004,
+        637
+      ],
+      "twoWay": false,
+      "target": "400_MAUS_entrance/AquaGate_01_Perma_LG_SM10",
+      "targetClass": "AquaGate_01_BP_C",
+      "note": "Lever AQR_ElevatorSwitch_00_SM3 opens AquaGate_01_Perma_LG_SM10 (AquaGate_01_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:400_MAUS_entrance/MausoLever_00->Mausoleum_Lift_00_BP2",
+      "kind": "lift-switch",
+      "a": [
+        7435,
+        10617,
+        755
+      ],
+      "b": [
+        7922,
+        11362,
+        716
+      ],
+      "twoWay": false,
+      "target": "400_MAUS_entrance/Mausoleum_Lift_00_BP2",
+      "targetClass": "Mausoleum_Lift_00_BP_C",
+      "note": "Lever MausoLever_00 opens Mausoleum_Lift_00_BP2 (Mausoleum_Lift_00_BP_C) from the lever side only; two-way after."
+    },
+    {
+      "id": "lever:400_MAUS_entrance/MausoLever_5->EggDoor_BP5",
+      "kind": "lever-door",
+      "a": [
+        5225,
+        14773,
+        754
+      ],
+      "b": [
+        5290,
+        15526,
+        2146
+      ],
+      "twoWay": false,
+      "target": "400_MAUS_entrance/EggDoor_BP5",
+      "targetClass": "EggDoor_BP_C",
+      "note": "Lever MausoLever_5 opens EggDoor_BP5 (EggDoor_BP_C) from the lever side only; two-way after."
+    }
+  ]
+}

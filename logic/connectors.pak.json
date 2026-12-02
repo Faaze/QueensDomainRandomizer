@@ -1,0 +1,357 @@
+{
+ "generated": "2026-11-28 from data/probe/mechanisms.json (offline level files); only lifts with call levers at both ends; one-way from the car start",
+ "links": [
+  {
+   "id": "pak-lift:100_GR/IntroDungerLift_BP2_2",
+   "kind": "lift",
+   "a": [
+    7396,
+    -3764,
+    2147
+   ],
+   "b": [
+    7396,
+    -3764,
+    997
+   ],
+   "twoWay": false,
+   "note": "lift IntroDungerLift_BP_C from the level file: travels -12 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:100_GR/IntroDungerLift_BP5",
+   "kind": "lift",
+   "a": [
+    7573,
+    -4099,
+    3931
+   ],
+   "b": [
+    7573,
+    -4099,
+    2184
+   ],
+   "twoWay": false,
+   "note": "lift IntroDungerLift_BP_C from the level file: travels -17 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:110_GR_dungeon/IntroDungerLift_BP_2",
+   "kind": "lift",
+   "a": [
+    73,
+    -1587,
+    -1394
+   ],
+   "b": [
+    73,
+    -1587,
+    686
+   ],
+   "twoWay": false,
+   "note": "lift IntroDungerLift_BP_C from the level file: travels 21 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:210_AQ_underground/AQR_Elevator_00_SM_2",
+   "kind": "lift",
+   "a": [
+    1733,
+    -14354,
+    -4954
+   ],
+   "b": [
+    1733,
+    -14354,
+    -254
+   ],
+   "twoWay": false,
+   "note": "lift AquaElevator_00_BP_C from the level file: travels 47 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:300_LIB/Lib_ElevatorSmall_00BP",
+   "kind": "lift",
+   "a": [
+    27585,
+    -2517,
+    7198
+   ],
+   "b": [
+    27585,
+    -2517,
+    8368
+   ],
+   "twoWay": false,
+   "note": "lift Lib_ElevatorSmall_00BP_C from the level file: travels 12 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:300_LIB/Lib_ElevatorSmall_00BP2",
+   "kind": "lift",
+   "a": [
+    25957,
+    -2712,
+    10759
+   ],
+   "b": [
+    25957,
+    -2712,
+    5999
+   ],
+   "twoWay": false,
+   "note": "lift Lib_ElevatorSmall_00BP_C from the level file: travels -48 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:300_LIB/Lib_ElevatorSmall_00BP4",
+   "kind": "lift",
+   "a": [
+    24326,
+    4427,
+    10801
+   ],
+   "b": [
+    24326,
+    4427,
+    12001
+   ],
+   "twoWay": false,
+   "note": "lift Lib_ElevatorSmall_00BP_C from the level file: travels 12 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:300_LIB/Lib_ElevatorSmall_00BP5",
+   "kind": "lift",
+   "a": [
+    29332,
+    -267,
+    3559
+   ],
+   "b": [
+    29332,
+    -267,
+    1179
+   ],
+   "twoWay": false,
+   "note": "lift Lib_ElevatorSmall_00BP_C from the level file: travels -24 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:300_LIB/Lib_Stairs_Rotate_00",
+   "kind": "lift",
+   "a": [
+    26260,
+    735,
+    9506
+   ],
+   "b": [
+    26260,
+    735,
+    9506
+   ],
+   "twoWay": false,
+   "note": "lift Library_RotateBridge_C from the level file: travels 0 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:320_LIB_basement/Lib_ElevatorSmall_00BP3",
+   "kind": "lift",
+   "a": [
+    26363,
+    3681,
+    -2519
+   ],
+   "b": [
+    26363,
+    3681,
+    3581
+   ],
+   "twoWay": false,
+   "note": "lift Lib_ElevatorSmall_00BP_C from the level file: travels 61 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:500_AUT/LabUG_Tram_BP_2",
+   "kind": "lift",
+   "a": [
+    -51485,
+    60091,
+    -43471
+   ],
+   "b": [
+    -44855,
+    60091,
+    -43471
+   ],
+   "twoWay": false,
+   "note": "lift LabUG_Tram_BP_C from the level file: travels 0 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:500_AUT/OfficeLift_00_BP2",
+   "kind": "lift",
+   "a": [
+    -49906,
+    11883,
+    -39660
+   ],
+   "b": [
+    -49906,
+    11883,
+    -33395
+   ],
+   "twoWay": false,
+   "note": "lift OfficeLift_00_BP_C from the level file: travels 63 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:500_AUT/OfficeLift_00_BP3",
+   "kind": "lift",
+   "a": [
+    -32269,
+    69,
+    -38922
+   ],
+   "b": [
+    -32269,
+    69,
+    -33431
+   ],
+   "twoWay": false,
+   "note": "lift OfficeLift_00_BP_C from the level file: travels 55 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:500_AUT/OfficeLift_00_BP_2",
+   "kind": "lift",
+   "a": [
+    -57556,
+    12486,
+    -35438
+   ],
+   "b": [
+    -57556,
+    12486,
+    -33122
+   ],
+   "twoWay": false,
+   "note": "lift OfficeLift_00_BP_C from the level file: travels 23 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:600_Castle/Castle_Lift_00_BP_2",
+   "kind": "lift",
+   "a": [
+    -65851,
+    -25137,
+    -36969
+   ],
+   "b": [
+    -65851,
+    -25137,
+    -35144
+   ],
+   "twoWay": false,
+   "note": "lift Castle_Lift_00_BP_C from the level file: travels 18 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:600_Castle/Castle_Lift_00_SM_12",
+   "kind": "lift",
+   "a": [
+    -57078,
+    -16248,
+    -38732
+   ],
+   "b": [
+    -57078,
+    -16248,
+    -35152
+   ],
+   "twoWay": false,
+   "note": "lift Castle_Lift_00_BP_C from the level file: travels 36 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:700_SZ_GR/SZ_Lift_00_BP5",
+   "kind": "lift",
+   "a": [
+    13086,
+    -2499,
+    -3189
+   ],
+   "b": [
+    13086,
+    -2499,
+    966
+   ],
+   "twoWay": false,
+   "note": "lift SZ_Lift_00_BP_C from the level file: travels 42 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:720_SZ_LIB/SZ_Lift_00_BP",
+   "kind": "lift",
+   "a": [
+    24416,
+    3363,
+    -7614
+   ],
+   "b": [
+    24416,
+    3363,
+    -1404
+   ],
+   "twoWay": false,
+   "note": "lift SZ_Lift_00_BP_C from the level file: travels 62 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:740_SZ_Prison/SZ_Lift_00_BP2",
+   "kind": "lift",
+   "a": [
+    13082,
+    -2500,
+    -16261
+   ],
+   "b": [
+    13082,
+    -2500,
+    -5901
+   ],
+   "twoWay": false,
+   "note": "lift SZ_Lift_00_BP_C from the level file: travels 104 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:775_JigekiTemple/SZ_Lift_01_BP1_2",
+   "kind": "lift",
+   "a": [
+    -14217,
+    -15253,
+    -15937
+   ],
+   "b": [
+    -14217,
+    -15253,
+    -13397
+   ],
+   "twoWay": false,
+   "note": "lift SZ_Lift_01_BP1_C from the level file: travels 25 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:780_SZ_Depths/PT_Lift_00_BP_3",
+   "kind": "lift",
+   "a": [
+    -19253,
+    -6873,
+    -13408
+   ],
+   "b": [
+    -19253,
+    -6873,
+    -16474
+   ],
+   "twoWay": false,
+   "note": "lift PT_Lift_00_BP_C from the level file: travels -31 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  },
+  {
+   "id": "pak-lift:780_SZ_Depths/PT_lift_00_SM_2",
+   "kind": "lift",
+   "a": [
+    -18129,
+    -1135,
+    -16978
+   ],
+   "b": [
+    -18129,
+    -1135,
+    -19770
+   ],
+   "twoWay": false,
+   "note": "lift PT_Lift_00_BP_C from the level file: travels -28 m; starts where the car sits; locked until ridden from there once (player 2026-11-28: lifts need activating from their origin first), so one-way in logic"
+  }
+ ]
+}

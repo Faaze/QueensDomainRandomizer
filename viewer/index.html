@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Queen's Domain 3D map</title>
+<style>
+  :root { --bg:#101418; --panel:#181e24ee; --ink:#e8ecef; --muted:#9aa6b0; --line:#2c3640; --accent:#7cc4ff; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; overflow:hidden; }
+  #view { position:fixed; inset:0; }
+  #panel { position:fixed; top:10px; left:10px; width:290px; max-height:calc(100% - 20px); overflow:auto; background:var(--panel);
+           border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+  #panel h1 { font-size:14px; margin:0 0 8px; }
+  #panel h2 { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:12px 0 6px; }
+  select, input[type=text], button { width:100%; background:#0e1216; color:var(--ink); border:1px solid var(--line); border-radius:6px; padding:5px 7px; font:inherit; }
+  button { width:auto; cursor:pointer; }
+  button.on { border-color:var(--accent); color:var(--accent); }
+  .row { display:flex; gap:6px; align-items:center; margin:4px 0; }
+  .row label { flex:1; display:flex; gap:6px; align-items:center; cursor:pointer; }
+  .sw { width:10px; height:10px; border-radius:50%; display:inline-block; flex:none; }
+  .muted { color:var(--muted); }
+  #status { font-size:12px; color:var(--muted); margin-top:6px; }
+  #tip { position:fixed; pointer-events:none; background:#000d; border:1px solid var(--line); border-radius:6px; padding:5px 8px; max-width:320px; display:none; white-space:pre-line; }
+  #detail { position:fixed; right:10px; top:10px; width:320px; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px 12px; display:none; white-space:pre-line; }
+  #detail .x { float:right; cursor:pointer; color:var(--muted); }
+  .lbl { position:fixed; transform:translate(-50%,-140%); font-weight:600; font-size:11px; color:#fff; background:#1d6fb8cc; border-radius:9px; padding:0 5px; pointer-events:none; white-space:nowrap; }
+  .mlbl { position:fixed; transform:translate(-50%,-140%); font-size:10px; font-weight:600; color:#fff; border-radius:4px; padding:0 4px; pointer-events:none; white-space:nowrap; opacity:.92; }
+  .lbl.done { background:#2e7d32cc; } .lbl.blocked { background:#b23b3bcc; } .lbl.later { background:#8a6d1bcc; }
+  #results div { padding:3px 4px; border-radius:4px; cursor:pointer; } #results div:hover { background:#ffffff14; }
+</style>
+</head>
+<body>
+<div id="view"></div>
+<div id="panel">
+  <h1>Queen's Domain 3D map</h1>
+  <div class="row"><select id="area"></select></div>
+  <details id="extraBox" open><summary class="muted" style="cursor:pointer;margin:4px 0">Maps shown (auto or pick your own)</summary><div id="extra"></div></details>
+  <div class="row"><button id="follow">Follow player</button><button id="top">Top-down</button><button id="cut" class="on">Cut-away</button></div>
+  <div class="row"><span class="muted" style="width:90px">Cut height</span><input id="cuth" type="range" min="2" max="100" value="100" style="flex:1"><span id="cutv" class="muted">100 m</span></div>
+  <h2>Layers</h2>
+  <div id="layers"></div>
+  <div id="legend" style="display:none"></div>
+  <h2>Find</h2>
+  <input id="q" type="text" placeholder="item, actor or class (e.g. Chest, WindGem, Slate)">
+  <div id="results" class="muted"></div>
+  <div id="status">Loading…</div>
+</div>
+<div id="tip"></div>
+<div id="detail"><span class="x" id="dx">✕</span><div id="dbody"></div></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

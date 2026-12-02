@@ -1,0 +1,14 @@
+# game-derived and local working data (rebuilt from your own copy of the game)
+/data/
+/route.json
+# build output
+/release/
+/randomizer/out/
+# editor / tool leftovers
+__pycache__/
+*.pyc
+*.bak*
+*.before*
+node_modules/
+.DS_Store
+Thumbs.db
