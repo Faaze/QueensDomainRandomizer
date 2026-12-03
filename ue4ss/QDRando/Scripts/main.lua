@@ -575,10 +575,17 @@ local BOSS_REWARDS = {
 local EVOLVE_DROPS = { TridentKey_02_BP_C = "TridentKeyTrident_Item", JarHammerTreasure_Pickup_C = "JarHammer_Item" }
 
 local spawn_queue = {}     -- pickups that loaded before the save's binding was known: object paths
+-- pickups the spawn handler has seen (by object path): it runs 50 ms after a pickup appears, and when an NPC hands
+-- the pickup straight over (Aganmi's necklace, 2026-12-02) the Pickup pre-hook runs it first, before the grant
+local spawn_seen, spawn_seen_n = {}, 0
 local function on_pickup_spawned(pickup)
     if not pickup or not pickup:IsValid() then return end
+    local seen_path = obj_path(pickup)
+    if spawn_seen[seen_path] then return end
     local st = rando_state()
-    if st == nil then spawn_queue[#spawn_queue + 1] = obj_path(pickup) return end
+    if st == nil then spawn_queue[#spawn_queue + 1] = seen_path return end   -- handled once the save is known
+    spawn_seen[seen_path] = true; spawn_seen_n = spawn_seen_n + 1
+    if spawn_seen_n > 4000 then spawn_seen, spawn_seen_n = { [seen_path] = true }, 1 end
     if st ~= "on" then return end
     local key = actor_key(pickup)
     local item = key and placements[key]
@@ -885,7 +892,11 @@ local HOOKS = {
       pre = function(self, noRewards) if not (noRewards and noRewards:get() == true) then on_kill(self:get()) end end },
     { fn = "/Game/Items/Upgrades/SharedContent/Food_Pedestal_Base.Food_Pedestal_Base_C:Pickup",
       pre = function(self) on_pedestal_pickup(self:get()) end },
-    { fn = "/Game/Blueprints/ItemPickup_Base.ItemPickup_Base_C:Pickup", pre = function(self) local o = self:get(); on_stand_in_pickup(o); on_any_pickup(o) end },
+    { fn = "/Game/Blueprints/ItemPickup_Base.ItemPickup_Base_C:Pickup", pre = function(self)
+          local o = self:get()
+          if o and o:IsValid() and not spawn_seen[obj_path(o)] then pcall(on_pickup_spawned, o) end   -- picked up within 50 ms
+          on_stand_in_pickup(o); on_any_pickup(o)
+      end },
     { fn = "/Game/Items/Upgrades/SharedContent/Food_Pickup_Base.Food_Pickup_Base_C:Pickup", pre = function(self) on_any_pickup(self:get()) end },
     { fn = "/Game/Items/KeyItems/Mealticket/mealticket_BP.mealticket_BP_C:Pickup", pre = function(self) on_any_pickup(self:get()) end },
     { fn = "/Game/NPCs/NPC_MultiReward_Base.NPC_MultiReward_Base_C:SetUpReward",
