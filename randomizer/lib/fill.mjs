@@ -4,7 +4,7 @@
 // location. It is an "assumed fill": an item is placed only where it is reachable while every item that is
 // still waiting to be placed is assumed to be in the player's hands. Each placement keeps that assumption
 // true for the items placed later, so the finished seed is always beatable.
-import { makeRules, newInventory, addToInventory, cloneInventory, setCombatLevel } from './rules.mjs';
+import { makeRules, newInventory, addToInventory, cloneInventory, setCombatLevel, COMBAT } from './rules.mjs';
 import { makeRng } from './rng.mjs';
 import { matchLocations } from './options.mjs';
 
@@ -175,6 +175,18 @@ export function generate(world, options, seed, { trace = false, maxAttempts = 40
       if (!cls) continue;
       if (keep[cls] > 0) keep[cls]--; else it.classification = 'useful';
     }
+    // meals: logic counts at most the combat table's highest number of each; a meal that only counts toward that
+    // (no meal ticket, nothing else) is useful once the others already cover it
+    const need = {};
+    for (const terms of Object.values(COMBAT[options.combat_logic] || {})) for (const x of terms) { const m = /^(Meat|Chicken|Fish)>=(\d+)$/.exec(x); if (m) need[m[1]] = Math.max(need[m[1]] || 0, +m[2]); }
+    for (const name of ['Meat', 'Chicken', 'Fish']) {
+      const only = it => Object.keys(it.counts || {}).every(k => k === name) && (it.grants || []).every(g => !used.has(g));
+      let have = pool.filter(it => it.classification?.startsWith('progression') && it.counts?.[name] && !only(it)).reduce((t, it) => t + it.counts[name], 0);
+      for (const it of pool) {
+        if (!it.counts?.[name] || !only(it) || !it.classification?.startsWith('progression')) continue;
+        if (have < (need[name] || 0)) have += it.counts[name]; else it.classification = 'useful';
+      }
+    }
   }
   const progPool = pool.filter(i => i.classification.startsWith('progression'));
   const usefulPool = pool.filter(i => i.classification === 'useful');
@@ -196,13 +208,14 @@ export function generate(world, options, seed, { trace = false, maxAttempts = 40
   };
 
   // ---------------------------------------------------------------- 3. place
-  let attempt = 0, rnd;
+  let attempt = 0, rnd, lastReason = '';
   for (;; attempt++) {
-    if (attempt >= maxAttempts) throw new Error(`no valid placement after ${maxAttempts} attempts`);
+    if (attempt >= maxAttempts) throw new Error(`no valid placement after ${maxAttempts} attempts (last: ${lastReason})`);
     rnd = makeRng(`${seed}:${attempt}`);
     for (const l of checks) l.item = l.plandoItem || null;
     const res = tryPlace();
     if (res.ok) break;
+    lastReason = res.reason;
     note({ phase: 'restart', attempt, reason: res.reason });
   }
 
