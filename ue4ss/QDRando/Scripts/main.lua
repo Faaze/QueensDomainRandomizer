@@ -148,12 +148,12 @@ local function template_of(path)    -- "/Game/.../X.X_C:MeshTemplate_GEN_VARIABL
 end
 
 local MIN_VISUAL = 14   -- cm: smallest radius a swapped-in model is shown at
-local function set_visual(pickup, item)
+local function set_visual(pickup, item, comp)   -- comp: another mesh to change instead of the pickup's own
     for _, a in ipairs(item.assets or {}) do
         local cls = VISUALS[a[1]]
         if cls then
             local tmpl = template_of(cls)
-            local g = pickup.PickupGraphics
+            local g = comp or pickup.PickupGraphics
             if tmpl and g and g:IsValid() then
                 local mesh = tmpl.StaticMesh
                 if mesh and mesh:IsValid() then
@@ -555,6 +555,29 @@ local function stand_in_tick()
             local ok, err = pcall(make_stand_in, ped, path, w.key, w.item)
             if not ok then log("stand-in failed at " .. w.key .. ": " .. tostring(err)) end
             return
+        end
+    end
+end
+
+-- NPCs that show the item they will hand over before they do (Captain Aganmi wears his necklace): the model they
+-- show becomes the seed item's, as a hint. NPC class -> { mesh component, reward pickup class (spawn/<class>) }
+local NPC_PREVIEWS = { Raider_NPC_BP_C = { "Necklace", "RaidersFineNecklace_Pickup_C" } }
+local npc_previewed = {}
+local function npc_preview_tick()
+    for cls, w in pairs(NPC_PREVIEWS) do
+        local npc = FindFirstOf(cls)
+        if npc and npc:IsValid() then
+            local path = obj_path(npc)
+            local list = by_spawn[w[2]]
+            local item = list and list[1]
+            if not npc_previewed[path] and item and item["local"] ~= false and not item.empty then
+                npc_previewed[path] = true
+                local comp = npc[w[1]]
+                if comp and comp:IsValid() then
+                    local ok, err = pcall(set_visual, npc, item, comp)
+                    log(ok and (cls .. " shows " .. tostring(item.name or item.item)) or ("npc preview failed: " .. tostring(err)))
+                end
+            end
         end
     end
 end
@@ -1049,6 +1072,7 @@ LoopAsync(1000, function()
     if STAND_INS and (next(stand_ins) or next(pending_stand_ins)) then ExecuteInGameThread(function() local ok, err = pcall(stand_in_tick); if not ok then log("stand-in: " .. tostring(err)) end end) end
     if tick % 3 == 0 then ExecuteInGameThread(function() local ok, err = pcall(patch_dialogues); if not ok and tick % 60 == 0 then log("hints: " .. tostring(err)) end end) end
     if tick % 2 == 0 then ExecuteInGameThread(function() local ok, err = pcall(shop_tick); if not ok then log("shop: " .. tostring(err)) end end) end
+    if tick % 3 == 1 then ExecuteInGameThread(function() if not rando_on() then return end local ok, err = pcall(npc_preview_tick); if not ok and tick % 60 == 1 then log("npc preview: " .. tostring(err)) end end) end
     return false
 end)
 RegisterKeyBind(Key.F8, { ModifierKey.CONTROL }, function()
