@@ -109,7 +109,8 @@ class Shop(Choice):
 
 
 class Masteries(Choice):
-    """Weapon mastery rewards (raising a weapon to level 10). exclude keeps required items away from the grind."""
+    """Weapon mastery rewards (raising a weapon to level 10) and the shop listings a mastery unlocks. exclude keeps
+    required items away from the grind; the Trident and Flying Sword masteries, which the vanilla route needs, stay in."""
     display_name = "Weapon Masteries"
     option_exclude = 0
     option_include = 1

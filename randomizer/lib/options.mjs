@@ -26,7 +26,7 @@ export const OPTIONS = {
     doc: "all: every location is shuffled. placed: only pickups lying in the world and chest contents; boss, NPC and enemy rewards, shop listings and masteries keep their vanilla item (a fallback if one of those mechanisms misbehaves)." },
   shop: { default: 'shuffle', choices: ['shuffle', 'junk', 'vanilla'],
     doc: "Umbada's one-time shop listings. shuffle: any item. junk: listings only sell filler. vanilla: unchanged." },
-  masteries: { default: 'junk', choices: ['shuffle', 'junk'], doc: 'Weapon mastery rewards (raise a weapon to level 10). junk by default: a required item there means a long grind.' },
+  masteries: { default: 'junk', choices: ['shuffle', 'junk'], doc: 'Weapon mastery rewards (raise a weapon to level 10) and the shop listings a mastery unlocks. junk by default: none of them hold progression, so no seed needs a weapon grind. The Trident and Flying Sword masteries, which the vanilla route itself needs, stay in logic.' },
   hard_fights: { default: 'late', choices: ['include', 'late', 'junk'],
     doc: "Optional fights that hit hard (tier 4 or 1500+ HP). late: they only hold progression when they sit late in the game anyway (depth >= 0.5). junk: never." },
   long_quests: { default: 'junk', choices: ['shuffle', 'junk'],
