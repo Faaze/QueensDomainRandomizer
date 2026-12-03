@@ -41,6 +41,8 @@ local by_evolve = {}    -- weapon item asset ("JarHammer_Item") -> { item, vanil
 local by_shop = {}      -- shop entry key ("acc_attack") -> { [unit] = item }
 local shop_level = {}   -- shop entry key -> the duck level (ShopkeepUnlock1-4) that opens it, 0 = from the start
 local akunra_no_boost = false   -- seed option akunra = no_boost
+local pending_heal = nil        -- set by a death save: heal the respawned player to full
+local heal_tick
 local death_save = true         -- seed option death_save: write the save to disk the moment the player dies
 local start_items, seed_name = {}, nil   -- generator seeds: items handed out once at the start (AP sends them through the inbox)
 -- save binding (defined below): the seed only touches the save it was started on
@@ -794,6 +796,7 @@ local HOOKS = {
           local pawn = self:get()
           if sf and sf:IsValid() and pawn and pawn:IsValid() then
               sf:SaveGameToDisk(pawn)
+              pending_heal = { dead = pawn:GetFullName(), seen = 0 }
               log("died: game saved first (death_save)")
           end
       end },
@@ -826,6 +829,20 @@ local HOOKS = {
       post = function(self, item) local w = item and item:get(); if w and w:IsValid() then on_evolve(w) end end },
 }
 local hooks_left = #HOOKS
+
+-- After a death save the respawn restores the HP the save held at the moment of death (a sliver). Once the respawned
+-- player has been up for three ticks (the game has finished restoring from the save), heal to full as resting would.
+heal_tick = function()
+    local pawn = FindFirstOf("FS_PlayerChar_C")
+    if pawn and pawn:IsValid() and pawn.IsDead == true then pending_heal.was_dead = true end
+    if not pawn or not pawn:IsValid() or pawn.IsDead == true then pending_heal.seen = 0 return end
+    if pawn:GetFullName() == pending_heal.dead and pending_heal.seen == 0 and not pending_heal.was_dead then return end
+    pending_heal.seen = pending_heal.seen + 1
+    if pending_heal.seen < 3 then return end
+    pending_heal = nil
+    pawn:HealToFull()
+    log("respawned after a death save: healed to full")
+end
 local function hook_tick()   -- Blueprint classes load with the levels that use them: keep trying
     if hooks_left == 0 then return end
     for _, h in ipairs(HOOKS) do
@@ -932,6 +949,7 @@ LoopAsync(1000, function()
     ExecuteInGameThread(function() local ok, err = pcall(bind_tick); if not ok then log("binding: " .. tostring(err)) end end)
     ExecuteInGameThread(poll_inbox)
     if not start_done then ExecuteInGameThread(give_start) end
+    if pending_heal then ExecuteInGameThread(function() local ok, err = pcall(heal_tick); if not ok then pending_heal = nil; log("heal: " .. tostring(err)) end end) end
     if akunra_no_boost and not hooked_dash then ExecuteInGameThread(hook_dash_count) end
     if hooks_left > 0 and (tick < 600 or tick % 10 == 0) then ExecuteInGameThread(hook_tick) end
     if STAND_INS and (next(stand_ins) or next(pending_stand_ins)) then ExecuteInGameThread(function() local ok, err = pcall(stand_in_tick); if not ok then log("stand-in: " .. tostring(err)) end end) end
