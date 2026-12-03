@@ -4,7 +4,7 @@
 // evaluated in Lua (scripts/logic.lua) against the items you hold, with events counted as done once reachable.
 import fs from 'node:fs';
 import path from 'node:path';
-import { makeRules } from '../randomizer/lib/rules.mjs';
+import { makeRules, COMBAT } from '../randomizer/lib/rules.mjs';
 
 const here = path.dirname(new URL(import.meta.url).pathname);
 const root = path.join(here, '..');
@@ -217,6 +217,7 @@ QD_EVENTS = ${lua(events)}
 QD_PROVIDERS = ${lua(providers)}
 QD_WEIGHTS = ${lua(weights)}
 QD_GOALS = ${lua(goals)}
+QD_COMBAT = ${lua(Object.fromEntries(Object.entries(COMBAT).map(([k, v]) => [k, Object.fromEntries(Object.entries(v).map(([n, t]) => ['n' + n, t]))])))}
 `);
 const apItems = Object.fromEntries([...tracked.map(i => [i.id, [itemCode.get(i.name), items.find(x => x.codes === itemCode.get(i.name)).type]]),
   ...pooled.map(i => [i.id, [POOLS[poolOf(i)].code, 'consumable', i.counts[poolOf(i)]]])]); // {code, type, amount}

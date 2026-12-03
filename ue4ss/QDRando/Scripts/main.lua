@@ -43,6 +43,7 @@ local shop_level = {}   -- shop entry key -> the duck level (ShopkeepUnlock1-4) 
 local akunra_no_boost = false   -- seed option akunra = no_boost
 local pending_heal = nil        -- set by a death save: heal the respawned player to full
 local heal_tick
+local player_xp, weapon_xp = 1, 1   -- seed options: experience multipliers
 local death_save = true         -- seed option death_save: write the save to disk the moment the player dies
 local start_items, seed_name = {}, nil   -- generator seeds: items handed out once at the start (AP sends them through the inbox)
 -- save binding (defined below): the seed only touches the save it was started on
@@ -58,6 +59,13 @@ local function load_seed()
     local ds = (seed.options and seed.options.death_save)
     if ds == nil and seed.slot_data then ds = seed.slot_data.death_save end
     death_save = not (ds == "off" or ds == 0 or ds == false)
+    local function mult(k)
+        local v = (seed.options and seed.options[k]) or (seed.slot_data and seed.slot_data[k])
+        v = tonumber(v)
+        return (v and v > 0) and v or 1
+    end
+    player_xp, weapon_xp = mult("player_xp"), mult("weapon_xp")
+    if player_xp ~= 1 or weapon_xp ~= 1 then log(string.format("experience x%s, weapon experience x%s", player_xp, weapon_xp)) end
     seed_name = tostring(seed.seed)
     start_items = seed.slot_data and {} or (seed.start_inventory or {})
     local n, ns, nd, ne, nshop = 0, 0, 0, 0, 0
@@ -823,6 +831,11 @@ local HOOKS = {
               log("died: game saved first (death_save)")
           end
       end },
+    -- experience multipliers (seed options player_xp / weapon_xp): scale the amount before the game adds it
+    { fn = "/Game/Player/FS_PlayerChar.FS_PlayerChar_C:AddXP",
+      pre = function(self, xp) if player_xp ~= 1 and xp then xp:set(math.floor(xp:get() * player_xp + 0.5)) end end },
+    { fn = "/Game/Player/FS_PlayerChar.FS_PlayerChar_C:GrantXPDirectlyToWeapon",
+      pre = function(self, xp) if weapon_xp ~= 1 and xp then xp:set(xp:get() * weapon_xp) end end },
     { fn = "/Game/Enemies/EnemyBase.EnemyBase_C:Kill",
       pre = function(self, noRewards) if not (noRewards and noRewards:get() == true) then on_kill(self:get()) end end },
     { fn = "/Game/Items/Upgrades/SharedContent/Food_Pedestal_Base.Food_Pedestal_Base_C:Pickup",

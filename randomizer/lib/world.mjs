@@ -19,7 +19,7 @@ const EXTRA_NAMES = {
   Rusted_Great_MorningStar_Item: 'Rusted Great Morning Star', FlyingSwordChargeRelic: 'Wind Gem', FlyingSword: 'Holy Sword Endu',
   DAquaDoorKey_1_Data: 'Dark Triangular Slate', DAquaDoorKey_2_Data: 'Dark Triangular Slate', DAquaDoorKey_3_Data: 'Dark Triangular Slate', DAquaDoorKey_4_Data: 'Dark Triangular Slate',
 };
-const COUNT_NAMES = { TreasureCoins: 'Treasure', RosOrb: "Okbujo's Orb", Egg: 'Orbewa Egg', Skull: 'Silver Etched Skull', RaiderNecklace: 'Raider Necklace', MealTicket: 'Meal Ticket' };
+const COUNT_NAMES = { Meat: 'Broiled Meat', Chicken: 'Roasted Poultry', Fish: 'Grilled Fish', TreasureCoins: 'Treasure', RosOrb: "Okbujo's Orb", Egg: 'Orbewa Egg', Skull: 'Silver Etched Skull', RaiderNecklace: 'Raider Necklace', MealTicket: 'Meal Ticket' };
 const THROWABLES = new Set(['DefaultDagger', 'Chakram', 'Needle', 'HomingDagger', 'ParalyzeDagger', 'DiseaseDagger', 'ThrowingAxe', 'PoisonDagger', 'VampireDagger', 'KingsDagger', 'ExplodeDagger', 'TechDagger', 'EnergyDagger', 'MagicFireDagger', 'WeakenDagger', 'FreezeDagger', 'WindCutter', 'StrangeStoneBlock', 'ShopStoneBlock', 'Fireball', 'Vineshroom', 'SpikeBall', 'ThrowingDuckDagger']);
 // Flags that stay with the location that sets them (a beaten boss stays beaten, a lit beacon stays lit).
 const STORY_FLAGS = ['FishWifeQuestDone', 'MausoleumBosses', 'CastleDukes', 'TempleDragons', 'PowerTowers'];
@@ -342,6 +342,31 @@ export function buildWorld(root) {
     const v = sellValue(l.vanilla.assets);
     if (v) l.vanilla.counts = { ...l.vanilla.counts, TreasureCoins: v };
   }
+  // ---- combat strength (rules.mjs COMBAT): meals eaten and the class of the best melee weapon ----
+  // Meals count as Meat / Chicken / Fish; a hand-held melee weapon that needs no battery grants WeaponT2 or WeaponT3
+  // by its damage output at full level (combat_model.json dpsMax): T2 from 1.4 (Morning Star and up), T3 from 1.6.
+  // The rusted starters never count, whatever their numbers.
+  const CM = fs.existsSync(path.join(root, 'data/probe/combat_model.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'data/probe/combat_model.json'), 'utf8')) : { weapons: [] };
+  const DPS = new Map(CM.weapons.filter(w => !w.gun).map(w => [w.w, w.dpsMax]));
+  const MEAL = { Meat_Upgrade: 'Meat', Chicken_Upgrade: 'Chicken', Fish_Upgrade_Data: 'Fish' };
+  const STARTER_WEAPONS = new Set(['RustySword_Item', 'JarHammer_Item', 'BasicSpear_Item', 'WoodClub_Item', 'Rusted_LongHammer_Item', 'RustedGreatSword_Item',
+    'Rusted_LeafBlade_Item', 'Rusted_GreatAxe_Item', 'Rusted_Great_MorningStar_Item']);
+  const weaponClass = a => {
+    const d = CDI[a];
+    if (!d || !d.Weapon || d.EquipSlot !== 'ItemEquipSlotType::NewEnumerator3' || STARTER_WEAPONS.has(a)) return null;
+    if (d['Consumes Battery'] || (d.ItemTags || []).includes('ItemTags.EnergyWeapon')) return null;
+    const dps = DPS.get(String(d.StatData || '').replace(/_WeaponStats$/, ''));
+    return dps >= 1.6 ? 'WeaponT3' : dps >= 1.4 ? 'WeaponT2' : null;
+  };
+  for (const t of ['Meat', 'Chicken', 'Fish', 'WeaponT2', 'WeaponT3']) referenced.add(t);
+  for (const l of locations) {
+    if (l.event || !l.vanilla?.assets) continue;
+    for (const [a, n] of l.vanilla.assets) {
+      if (MEAL[a]) l.vanilla.counts = { ...l.vanilla.counts, [MEAL[a]]: (l.vanilla.counts?.[MEAL[a]] || 0) + (n || 1) };
+      const wc = weaponClass(a);
+      if (wc) l.vanilla.grants = [...new Set([...l.vanilla.grants, ...(wc === 'WeaponT3' ? ['WeaponT2', 'WeaponT3'] : ['WeaponT2'])])];
+    }
+  }
   for (const l of locations) {
     if (l.event) continue;
     if (!l.vanilla.name) { l.vanilla = { name: 'Coin Pouch', grants: [], counts: {}, generated: true }; }
@@ -372,12 +397,29 @@ export function buildWorld(root) {
   for (;;) {
     const open = locations.filter(l => !got.has(l) && rules.met(l.requires, inv));
     if (!open.length) break;
-    for (const l of open) { got.add(l); l.vanillaSphere = sphere; }
+    // combat strength the vanilla route has given you by the time these open (caps their fight requirement below)
+    const cap = [inv.count.Meat || 0, inv.count.Chicken || 0, inv.count.Fish || 0, inv.has.has('WeaponT3') ? 3 : inv.has.has('WeaponT2') ? 2 : 0];
+    for (const l of open) { got.add(l); l.vanillaSphere = sphere; l.vanillaStrength = cap; }
     for (const l of open) { for (const f of l.flags) inv.has.add(f); if (!l.event) addToInventory(inv, l.vanilla); }
     sphere++;
   }
   const maxSphere = Math.max(1, sphere - 1);
   for (const l of locations) { if (l.vanillaSphere === undefined) { l.vanillaSphere = null; l.tags.push('unreachable_vanilla'); } l.depth = l.vanillaSphere === null ? 1 : +(l.vanillaSphere / maxSphere).toFixed(3); }
+
+  // ---- combat logic: fights rated 2+ need combat strength (rules.mjs COMBAT); hard fights count as 4 ----
+  // The token is Fight<n>_<meat>_<chicken>_<fish>_<weapon class>: the second part caps the requirement at what the
+  // unrandomized game has given you when you first reach the fight. A story boss the vanilla route sends you to with
+  // 10 meals never asks for 15; an optional fight that sits late (or off the vanilla route) gets the full bar.
+  for (const l of locations) {
+    if (l.event) continue;
+    const n = l.tags.includes('hard_fight') ? 4 : l.combat?.tier >= 2 ? l.combat.tier : 0;
+    if (!n) continue;
+    const cap = l.vanillaStrength || [99, 99, 99, 3];
+    const tok = `Fight${n}_${cap.join('_')}`;
+    l.fight = n;
+    l.requires = (l.requires || '').split(' | ').map(c => c ? `${c} & ${tok}` : tok).join(' | ');
+  }
+  for (const l of locations) delete l.vanillaStrength;
 
   // The wooden barricade in front of the Knight's Encampment breaks only to a melee weapon: before it, only Knight
   // Ekonta's gift and the Grimoire alcove are open. The gift always holds a melee weapon (fill.mjs / AP pre_fill), so

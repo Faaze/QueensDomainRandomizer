@@ -67,9 +67,17 @@
              [
               "treasure_coins",
               "meal_tickets",
+              "roasted_poultry_meal_ticket",
+              "grilled_fish_meal_ticket",
+              "broiled_meat_meal_ticket",
               "raider_necklace",
               "orbewa_egg",
-              "silver_etched_skull",
+              "silver_etched_skull"
+             ],
+             [
+              "grilled_fish",
+              "broiled_meat",
+              "roasted_poultry",
               "okbujos_orb"
              ]
             ]
@@ -87,17 +95,41 @@
               "rusted_short_sword",
               "rusted_spear",
               "wooden_club",
+              "pandora_blade",
               "jar_club",
               "rusted_longhammer",
-              "trident_weapon",
-              "azure_torch",
-              "rusted_greatsword"
+              "golem_arm_crusher",
+              "giuss_judgement"
              ],
              [
+              "trident_weapon",
+              "azure_torch",
+              "crushing_lance",
+              "rusted_greatsword",
+              "blood_moon",
               "rusted_leaf_blade",
-              "shock_rifle",
+              "grave_reaper",
+              "shock_rifle"
+             ],
+             [
+              "josami_mechanical_mace",
               "rusted_greataxe",
+              "bipoum_the_raging",
+              "josami_greatsword",
+              "stone_duck_smasher",
+              "kintsugi_zweihander",
+              "sin_keepers_spear",
               "rusted_great_morning_star"
+             ],
+             [
+              "morning_star",
+              "diamond_blade",
+              "holy_sword_unok_replica",
+              "sturdy_trident",
+              "black_steel_greataxe",
+              "bronze_great_morning_star",
+              "scaled_greatsword",
+              "silver_longhammer"
              ]
             ]
            }
@@ -896,40 +928,40 @@
      "throwing_dagger_dagger_belt",
      "wooden_club",
      "sword_shrine_key",
-     "stone_duck_figurine"
+     "pandora_blade"
     ],
     [
+     "stone_duck_figurine",
      "holy_sword_endu",
      "chakram",
      "throwing_dagger",
      "jar_club",
      "wind_gem",
      "ratty_bug_compendium",
-     "the_great_work_iv_rubedo",
-     "strange_stone_block"
+     "the_great_work_iv_rubedo"
     ],
     [
+     "strange_stone_block",
      "rusted_longhammer",
+     "golem_arm_crusher",
      "teal_green_seal_breaker",
      "jigeki_key_top",
+     "giuss_judgement",
      "holy_data_module",
-     "ekontas_memento",
-     "jar_hammer_treasure",
-     "triangular_slate_1",
-     "triangular_slate_3"
+     "ekontas_memento"
     ],
     [
+     "jar_hammer_treasure",
+     "triangular_slate_1",
+     "triangular_slate_3",
      "trident_weapon",
      "triangular_slate_2",
      "triangular_slate_4",
      "sapphire_trident_key",
-     "emerald_trident_key",
-     "the_rotting_god",
-     "piercing_needle",
-     "silver_duck_figurine"
+     "emerald_trident_key"
     ],
     [
-     "fish_maiden_tiara_wrw"
+     "the_rotting_god"
     ]
    ]
   }

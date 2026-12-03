@@ -60,6 +60,7 @@ function Load-Seed {
     $script:goal = [string]$script:seed.goal
     $script:akunra = if ($script:seed.options -and $script:seed.options.akunra) { [string]$script:seed.options.akunra } else { "altar" }
     $script:logic = if ($script:seed.options -and $script:seed.options.logic) { [string]$script:seed.options.logic } else { "standard" }
+    $script:combat = if ($script:seed.options -and $script:seed.options.combat_logic) { [string]$script:seed.options.combat_logic } else { "normal" }
     Say ("seed {0}: {1} placements, goal {2}; counting checks logged since {3}" -f $script:seed.seed, @($script:seed.placements).Count, $script:goal, $script:sinceUtc)
 }
 
@@ -123,6 +124,7 @@ function Vars-Packet {
     '[{"cmd":"Var","name":"goal","value":' + (Json-Str $script:goal) + '},' +
      '{"cmd":"Var","name":"akunra","value":' + (Json-Str $script:akunra) + '},' +
      '{"cmd":"Var","name":"logic","value":' + (Json-Str $script:logic) + '},' +
+     '{"cmd":"Var","name":"combat","value":' + (Json-Str $script:combat) + '},' +
      '{"cmd":"Var","name":"items","value":' + $items + '},' +
      '{"cmd":"Var","name":"checked","value":' + $checked + '}]'
 }

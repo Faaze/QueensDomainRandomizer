@@ -48,6 +48,39 @@ class LogicLevel(Choice):
     default = 0
 
 
+class CombatLogic(Choice):
+    """Fights that hit hard need combat strength in logic: a strong melee weapon and meals eaten (Broiled Meat for
+    attack, Roasted Poultry for max HP, Grilled Fish for ailment resistance). normal: the toughest fights expect a
+    top-class weapon and about 15 Meat and 15 Poultry, which also puts them late. relaxed: about two thirds of that.
+    off: no combat requirements. Never more than the unrandomized game gives you by that fight."""
+    display_name = "Combat Logic"
+    option_normal = 0
+    option_relaxed = 1
+    option_off = 2
+    default = 0
+
+
+class PlayerXP(Choice):
+    """Multiplies the experience you gain (player level)."""
+    display_name = "Player XP Multiplier"
+    option_x1 = 0
+    option_x1_5 = 1
+    option_x2 = 2
+    option_x3 = 3
+    default = 0
+
+
+class WeaponXP(Choice):
+    """Multiplies the experience your weapons gain (weapon levels and masteries, Spirit Oil included)."""
+    display_name = "Weapon XP Multiplier"
+    option_x1 = 0
+    option_x1_5 = 1
+    option_x2 = 2
+    option_x3 = 3
+    option_x5 = 4
+    default = 0
+
+
 class StartTravel(Choice):
     """Travel items you start with (taken out of the pool). Neither opens anything new, so logic is unchanged.
     travel_crystal: the Travel Crystal, an unbreakable return to the last Crystal Monument you used.
@@ -143,6 +176,9 @@ class QueensDomainOptions(PerGameCommonOptions):
     flight: Flight
     akunra: Akunra
     logic_level: LogicLevel
+    combat_logic: CombatLogic
+    player_xp: PlayerXP
+    weapon_xp: WeaponXP
     start_travel: StartTravel
     death_save: DeathSave
     knight_gift: KnightGift

@@ -9,7 +9,10 @@
 local flags = {}
 local flags_strict, flags_alt = {}, {}
 local alt = false
+local combat_free = false   -- second pass: fights count as doable whatever your strength (a sequence break)
 local dirty = true
+-- Combat logic level from the seed (normal / relaxed / off); a manual tracker uses normal.
+QD_COMBAT_LEVEL = QD_COMBAT_LEVEL or "normal"
 
 local function standard_logic()
     local o = Tracker:FindObjectForCode("logic_standard")
@@ -39,7 +42,34 @@ local function weighted(name)
     return total
 end
 
-local function term_met(t)
+local term_met
+
+-- Fight<n>[_<meat>_<chicken>_<fish>_<weapon class>]: the combat strength a fight rated n needs, capped at what the
+-- unrandomized game gives you by that fight (same table as randomizer/lib/rules.mjs COMBAT)
+local function fight_met(n, cap)
+    if combat_free then return true end
+    local level = (QD_COMBAT or {})[QD_COMBAT_LEVEL] or (QD_COMBAT or {})["normal"] or {}
+    for _, x in ipairs(level["n" .. n] or {}) do
+        local w = string.match(x, "^WeaponT(%d)$")
+        if w then
+            local k = tonumber(w)
+            if cap then k = math.min(k, cap.W) end
+            if k >= 2 and not has_token("WeaponT" .. k) then return false end
+        else
+            local name, c = string.match(x, "^(%w+)>=(%d+)$")
+            c = tonumber(c)
+            if cap and cap[name] then c = math.min(c, cap[name]) end
+            if c > 0 and not term_met(name .. ">=" .. c) then return false end
+        end
+    end
+    return true
+end
+
+term_met = function(t)
+    local fn, m, c, f, w = string.match(t, "^Fight(%d)_(%d+)_(%d+)_(%d+)_(%d)$")
+    if fn then return fight_met(fn, { Meat = tonumber(m), Chicken = tonumber(c), Fish = tonumber(f), W = tonumber(w) }) end
+    local fn2 = string.match(t, "^Fight(%d)$")
+    if fn2 then return fight_met(fn2, nil) end
     local name, n = string.match(t, "^(%w+)>=(%d+)$")
     if name then
         n = tonumber(n)
@@ -83,8 +113,8 @@ end
 local function refresh()
     if not dirty then return end
     local std = standard_logic()
-    alt = std; flags_strict = compute_flags()
-    alt = true; flags_alt = compute_flags()
+    alt = std; combat_free = false; flags_strict = compute_flags()
+    alt = true; combat_free = true; flags_alt = compute_flags()
     dirty = false
 end
 
@@ -96,16 +126,16 @@ end
 function qd_access(index)
     refresh()
     local rule = QD_RULES[tonumber(index)]
-    alt = standard_logic(); flags = flags_strict
+    alt = standard_logic(); combat_free = false; flags = flags_strict
     if rule_met(rule) then return AccessibilityLevel.Normal end
-    alt = true; flags = flags_alt
+    alt = true; combat_free = true; flags = flags_alt
     if rule_met(rule) then return AccessibilityLevel.SequenceBreak end
     return AccessibilityLevel.None
 end
 
 function qd_goal_met()
     refresh()
-    alt = standard_logic(); flags = flags_strict
+    alt = standard_logic(); combat_free = false; flags = flags_strict
     local stage = Tracker:FindObjectForCode("goal")
     local key = "ending" .. tostring((stage and stage.CurrentStage or 0) + 1)
     return rule_met(QD_GOALS[key])

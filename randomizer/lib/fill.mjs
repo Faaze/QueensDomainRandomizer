@@ -4,7 +4,7 @@
 // location. It is an "assumed fill": an item is placed only where it is reachable while every item that is
 // still waiting to be placed is assumed to be in the player's hands. Each placement keeps that assumption
 // true for the items placed later, so the finished seed is always beatable.
-import { makeRules, newInventory, addToInventory, cloneInventory } from './rules.mjs';
+import { makeRules, newInventory, addToInventory, cloneInventory, setCombatLevel } from './rules.mjs';
 import { makeRng } from './rng.mjs';
 import { matchLocations } from './options.mjs';
 
@@ -12,6 +12,7 @@ const FILLER = { name: 'Coin Pouch', grants: [], counts: {}, classification: 'fi
 
 export function generate(world, options, seed, { trace = false, maxAttempts = 40 } = {}) {
   if (options.akunra === 'no_boost') world = withoutGrant(world, 'AkunraDashes');
+  setCombatLevel(options.combat_logic);
   const rules = makeRules(world.macros);
   const goal = world.goals[options.goal];
   const log = [];

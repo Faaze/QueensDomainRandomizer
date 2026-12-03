@@ -6,10 +6,30 @@
   "codes": "rusted_short_sword"
  },
  {
+  "name": "Roasted Poultry + Meal Ticket",
+  "type": "consumable",
+  "img": "images/items/roasted_poultry_meal_ticket.png",
+  "codes": "roasted_poultry_meal_ticket",
+  "max_quantity": 23,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
   "name": "Rusted Spear",
   "type": "toggle",
   "img": "images/items/rusted_spear.png",
   "codes": "rusted_spear"
+ },
+ {
+  "name": "Grilled Fish + Meal Ticket",
+  "type": "consumable",
+  "img": "images/items/grilled_fish_meal_ticket.png",
+  "codes": "grilled_fish_meal_ticket",
+  "max_quantity": 19,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
  },
  {
   "name": "Throwing Dagger + Dagger Belt",
@@ -24,10 +44,26 @@
   "codes": "wooden_club"
  },
  {
+  "name": "Broiled Meat + Meal Ticket",
+  "type": "consumable",
+  "img": "images/items/broiled_meat_meal_ticket.png",
+  "codes": "broiled_meat_meal_ticket",
+  "max_quantity": 18,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
   "name": "Sword Shrine Key",
   "type": "toggle",
   "img": "images/items/sword_shrine_key.png",
   "codes": "sword_shrine_key"
+ },
+ {
+  "name": "Pandora Blade",
+  "type": "toggle",
+  "img": "images/items/pandora_blade.png",
+  "codes": "pandora_blade"
  },
  {
   "name": "Stone Duck Figurine",
@@ -118,6 +154,12 @@
   "codes": "rusted_longhammer"
  },
  {
+  "name": "Golem Arm Crusher",
+  "type": "toggle",
+  "img": "images/items/golem_arm_crusher.png",
+  "codes": "golem_arm_crusher"
+ },
+ {
   "name": "Silver Etched Skull",
   "type": "consumable",
   "img": "images/items/silver_etched_skull.png",
@@ -138,6 +180,12 @@
   "type": "toggle",
   "img": "images/items/jigeki_key_top.png",
   "codes": "jigeki_key_top"
+ },
+ {
+  "name": "Gius's Judgement",
+  "type": "toggle",
+  "img": "images/items/giuss_judgement.png",
+  "codes": "giuss_judgement"
  },
  {
   "name": "Holy Data Module",
@@ -216,6 +264,16 @@
   "type": "toggle",
   "img": "images/items/silver_duck_figurine.png",
   "codes": "silver_duck_figurine"
+ },
+ {
+  "name": "Grilled Fish",
+  "type": "consumable",
+  "img": "images/items/grilled_fish.png",
+  "codes": "grilled_fish",
+  "max_quantity": 3,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
  },
  {
   "name": "Fish Maiden Tiara WRW",
@@ -326,6 +384,12 @@
   "codes": "wodasos_embrace"
  },
  {
+  "name": "Crushing Lance",
+  "type": "toggle",
+  "img": "images/items/crushing_lance.png",
+  "codes": "crushing_lance"
+ },
+ {
   "name": "Forbidden Archives Key",
   "type": "toggle",
   "img": "images/items/forbidden_archives_key.png",
@@ -392,6 +456,22 @@
   "codes": "throwing_axe"
  },
  {
+  "name": "Blood Moon",
+  "type": "toggle",
+  "img": "images/items/blood_moon.png",
+  "codes": "blood_moon"
+ },
+ {
+  "name": "Broiled Meat",
+  "type": "consumable",
+  "img": "images/items/broiled_meat.png",
+  "codes": "broiled_meat",
+  "max_quantity": 3,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
   "name": "How to Serve Humans",
   "type": "toggle",
   "img": "images/items/how_to_serve_humans.png",
@@ -426,6 +506,12 @@
   "type": "toggle",
   "img": "images/items/knights_key.png",
   "codes": "knights_key"
+ },
+ {
+  "name": "Grave Reaper",
+  "type": "toggle",
+  "img": "images/items/grave_reaper.png",
+  "codes": "grave_reaper"
  },
  {
   "name": "Vampiric Blade",
@@ -528,6 +614,16 @@
   "codes": "high_performance_blade"
  },
  {
+  "name": "Roasted Poultry",
+  "type": "consumable",
+  "img": "images/items/roasted_poultry.png",
+  "codes": "roasted_poultry",
+  "max_quantity": 2,
+  "min_quantity": 0,
+  "increment": 1,
+  "decrement": 1
+ },
+ {
   "name": "Shock Rifle",
   "type": "toggle",
   "img": "images/items/shock_rifle.png",
@@ -600,6 +696,12 @@
   "codes": "seal_breaker_of_pentacles"
  },
  {
+  "name": "Josami Mechanical Mace",
+  "type": "toggle",
+  "img": "images/items/josami_mechanical_mace.png",
+  "codes": "josami_mechanical_mace"
+ },
+ {
   "name": "Siraatsu's Data Module",
   "type": "toggle",
   "img": "images/items/siraatsus_data_module.png",
@@ -658,6 +760,12 @@
   "codes": "bone_blade"
  },
  {
+  "name": "Bipoum the Raging",
+  "type": "toggle",
+  "img": "images/items/bipoum_the_raging.png",
+  "codes": "bipoum_the_raging"
+ },
+ {
   "name": "Onyx Trident Key",
   "type": "toggle",
   "img": "images/items/onyx_trident_key.png",
@@ -674,6 +782,12 @@
   "type": "toggle",
   "img": "images/items/blood_angel_josami_key.png",
   "codes": "blood_angel_josami_key"
+ },
+ {
+  "name": "Josami Greatsword",
+  "type": "toggle",
+  "img": "images/items/josami_greatsword.png",
+  "codes": "josami_greatsword"
  },
  {
   "name": "Velvet Key Stone",
@@ -698,6 +812,12 @@
   "type": "toggle",
   "img": "images/items/true_holy_sword_akunra.png",
   "codes": "true_holy_sword_akunra"
+ },
+ {
+  "name": "Stone Duck Smasher",
+  "type": "toggle",
+  "img": "images/items/stone_duck_smasher.png",
+  "codes": "stone_duck_smasher"
  },
  {
   "name": "Dark Triangular Slate 3",
@@ -730,6 +850,12 @@
   "codes": "dark_triangular_slate_1"
  },
  {
+  "name": "Kintsugi Zweihander",
+  "type": "toggle",
+  "img": "images/items/kintsugi_zweihander.png",
+  "codes": "kintsugi_zweihander"
+ },
+ {
   "name": "Jade Key Stone",
   "type": "toggle",
   "img": "images/items/jade_key_stone.png",
@@ -746,6 +872,12 @@
   "type": "toggle",
   "img": "images/items/tarnished_cell_key_prison_key_2f.png",
   "codes": "tarnished_cell_key_prison_key_2f"
+ },
+ {
+  "name": "Sin Keeper's Spear",
+  "type": "toggle",
+  "img": "images/items/sin_keepers_spear.png",
+  "codes": "sin_keepers_spear"
  },
  {
   "name": "Rusted Cell Key (Prison key 1F)",
@@ -796,6 +928,18 @@
   "codes": "mr_quackers"
  },
  {
+  "name": "Morning Star",
+  "type": "toggle",
+  "img": "images/items/morning_star.png",
+  "codes": "morning_star"
+ },
+ {
+  "name": "Diamond Blade",
+  "type": "toggle",
+  "img": "images/items/diamond_blade.png",
+  "codes": "diamond_blade"
+ },
+ {
   "name": "Trident Key - Amethyst",
   "type": "toggle",
   "img": "images/items/trident_key_amethyst.png",
@@ -806,6 +950,42 @@
   "type": "toggle",
   "img": "images/items/blood_key_stone.png",
   "codes": "blood_key_stone"
+ },
+ {
+  "name": "Holy Sword Unok Replica",
+  "type": "toggle",
+  "img": "images/items/holy_sword_unok_replica.png",
+  "codes": "holy_sword_unok_replica"
+ },
+ {
+  "name": "Sturdy Trident",
+  "type": "toggle",
+  "img": "images/items/sturdy_trident.png",
+  "codes": "sturdy_trident"
+ },
+ {
+  "name": "Black Steel Greataxe",
+  "type": "toggle",
+  "img": "images/items/black_steel_greataxe.png",
+  "codes": "black_steel_greataxe"
+ },
+ {
+  "name": "Bronze Great Morning Star",
+  "type": "toggle",
+  "img": "images/items/bronze_great_morning_star.png",
+  "codes": "bronze_great_morning_star"
+ },
+ {
+  "name": "Scaled Greatsword",
+  "type": "toggle",
+  "img": "images/items/scaled_greatsword.png",
+  "codes": "scaled_greatsword"
+ },
+ {
+  "name": "Silver Longhammer",
+  "type": "toggle",
+  "img": "images/items/silver_longhammer.png",
+  "codes": "silver_longhammer"
  },
  {
   "name": "Treasure Value (coins from selling treasures)",
@@ -822,7 +1002,7 @@
   "type": "consumable",
   "img": "images/items/meal_tickets.png",
   "codes": "meal_tickets",
-  "max_quantity": 93,
+  "max_quantity": 33,
   "min_quantity": 0,
   "increment": 1,
   "decrement": 1

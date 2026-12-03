@@ -36,11 +36,40 @@ def dnf(expr: str, macros: Dict[str, str], depth: int = 0) -> List[List[str]]:
     return out
 
 
+# Combat logic (same table as randomizer/lib/rules.mjs): what a fight rated N needs at each level. A Fight token
+# Fight<n>_<meat>_<chicken>_<fish>_<weapon class> caps it at what the vanilla route has given you at that fight.
+COMBAT = {
+    "normal": {"2": ["WeaponT2"], "3": ["WeaponT2", "Meat>=8", "Chicken>=8", "Fish>=5"], "4": ["WeaponT3", "Meat>=15", "Chicken>=15", "Fish>=10"]},
+    "relaxed": {"2": [], "3": ["Meat>=5", "Chicken>=5"], "4": ["WeaponT2", "Meat>=10", "Chicken>=10", "Fish>=5"]},
+    "off": {},
+}
+_FIGHT = re.compile(r"^Fight(\d)(?:_(\d+)_(\d+)_(\d+)_(\d))?$")
+
+
+def fight_terms(table: Dict[str, List[str]], m) -> List[str]:
+    cap = None if m.group(2) is None else {"Meat": int(m.group(2)), "Chicken": int(m.group(3)), "Fish": int(m.group(4)), "W": int(m.group(5))}
+    out = []
+    for x in table.get(m.group(1), []):
+        w = re.match(r"^WeaponT(\d)$", x)
+        if w:
+            k = min(int(w.group(1)), cap["W"]) if cap else int(w.group(1))
+            if k >= 2:
+                out.append(f"WeaponT{k}")
+            continue
+        name, need = x.split(">=")
+        c = min(int(need), cap[name]) if cap and name in cap else int(need)
+        if c > 0:
+            out.append(f"{name}>={c}")
+    return out
+
+
 class RuleCompiler:
     """Turns requirement strings into CollectionState checks for one player."""
 
-    def __init__(self, player: int, macros: Dict[str, str], items: Iterable[dict], flags: Set[str], alt_routes: bool = True):
+    def __init__(self, player: int, macros: Dict[str, str], items: Iterable[dict], flags: Set[str], alt_routes: bool = True,
+                 combat: str = "normal"):
         self.player = player
+        self.combat = COMBAT.get(combat, COMBAT["normal"])   # combat logic level (normal / relaxed / off)
         self.alt_routes = alt_routes   # AltRoutes: movement-only shortcuts, in logic unless the casual logic level is chosen
         self.macros = macros
         self.flags = flags
@@ -58,6 +87,10 @@ class RuleCompiler:
         p = self.player
         if t == "AltRoutes":
             return (lambda state: True) if self.alt_routes else (lambda state: False)
+        f = _FIGHT.match(t)
+        if f:
+            parts = [self.term(x) for x in fight_terms(self.combat, f)]
+            return lambda state: all(g(state) for g in parts)
         m = _COUNT.match(t)
         if m:
             name, need = m.group(1), int(m.group(2))

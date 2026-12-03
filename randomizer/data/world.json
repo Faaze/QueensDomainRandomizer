@@ -526,7 +526,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -686,7 +687,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -853,7 +855,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -1011,7 +1014,9 @@
     "name": "Pandora Blade",
     "grants": [
      "PandoraBlade_Item",
-     "Pandora"
+     "Pandora",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -1021,7 +1026,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 2695,
    "y": -2682,
@@ -1177,7 +1182,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -1234,7 +1240,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -1281,7 +1288,7 @@
     "area:gr",
     "treasure"
    ],
-   "requires": "Dash>=1 & BarricadeBroken | Cestus & BarricadeBroken",
+   "requires": "Dash>=1 & Fight2_1_1_1_3 & BarricadeBroken | Cestus & Fight2_1_1_1_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -1327,6 +1334,7 @@
    },
    "vanillaSphere": 3,
    "depth": 0.111,
+   "fight": 2,
    "longName": "Isle of Neasied: Silver Ratty Bug Figurine · Mimic",
    "id": 7410017
   },
@@ -1584,7 +1592,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -1856,7 +1865,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -2547,7 +2557,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -2638,7 +2649,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -2684,14 +2696,16 @@
     "pickup",
     "area:gr"
    ],
-   "requires": "Dash>=2 & BarricadeBroken",
+   "requires": "Dash>=2 & Fight2_2_4_2_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
    "vanilla": {
     "name": "Golem Arm Crusher",
     "grants": [
-     "GolemCrusher_Item"
+     "GolemCrusher_Item",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -2705,7 +2719,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 1499,
    "y": 3498,
@@ -2728,6 +2742,7 @@
    },
    "vanillaSphere": 4,
    "depth": 0.148,
+   "fight": 2,
    "longName": "Isle of Neasied: Golem Arm Crusher · Mossy Golem",
    "id": 7410040
   },
@@ -2789,7 +2804,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -2846,7 +2862,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -3013,7 +3030,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -3176,7 +3194,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -3223,7 +3242,7 @@
     "area:gr",
     "hard_fight"
    ],
-   "requires": "AcidVial & ArchivesKey_Item & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=3 & BarricadeBroken | AcidVial & ArchivesKey_Item & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & Dash>=4 & BarricadeBroken",
+   "requires": "AcidVial & ArchivesKey_Item & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=3 & Fight4_12_15_9_3 & BarricadeBroken | AcidVial & ArchivesKey_Item & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & Dash>=4 & Fight4_12_15_9_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -3262,6 +3281,7 @@
    },
    "vanillaSphere": 12,
    "depth": 0.444,
+   "fight": 4,
    "longName": "Isle of Neasied: Noble Sentinel (optional, one-time kill)",
    "id": 7410049
   },
@@ -3653,7 +3673,7 @@
     "area:gr",
     "loot"
    ],
-   "requires": "AcidVial & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & BarricadeBroken | AcidVial & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken",
+   "requires": "AcidVial & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Fight3_12_15_9_3 & BarricadeBroken | AcidVial & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & Dash>=4 & Fight3_12_15_9_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight3_12_15_9_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -3695,6 +3715,7 @@
    },
    "vanillaSphere": 12,
    "depth": 0.444,
+   "fight": 3,
    "longName": "Isle of Neasied: Bound Spiker (optional, one-time kill)",
    "id": 7410057
   },
@@ -3777,7 +3798,8 @@
    "vanilla": {
     "name": "Gius's Judgement",
     "grants": [
-     "King_Hammer_ItemData"
+     "King_Hammer_ItemData",
+     "WeaponT2"
     ],
     "counts": {},
     "assets": [
@@ -3787,7 +3809,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 4415,
    "y": 3039,
@@ -3882,7 +3904,7 @@
     "optional_area",
     "hard_fight"
    ],
-   "requires": "TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & BarricadeBroken",
+   "requires": "TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Fight4_15_17_13_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -3921,6 +3943,7 @@
    },
    "vanillaSphere": 15,
    "depth": 0.556,
+   "fight": 4,
    "longName": "Isle of Neasied: White Tree Guardian (optional, one-time kill)",
    "id": 7410660
   },
@@ -4765,7 +4788,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -5072,7 +5096,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -5181,7 +5206,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -5467,7 +5493,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -5567,7 +5594,7 @@
     "area:aqr",
     "hard_fight"
    ],
-   "requires": "AquaDoorKey_1_Data & AquaDoorKey_2_Data & AquaDoorKey_3_Data & AquaDoorKey_4_Data & TridentKey_00_Data & Dash>=3 & BarricadeBroken | AquaDoorKey_1_Data & AquaDoorKey_2_Data & AquaDoorKey_3_Data & AquaDoorKey_4_Data & TridentKey_01_Data & Dash>=3 & BarricadeBroken | AquaDoorKey_1_Data & AquaDoorKey_2_Data & AquaDoorKey_3_Data & AquaDoorKey_4_Data & TridentKey_02_Data & Dash>=3 & BarricadeBroken | AquaDoorKey_1_Data & AquaDoorKey_2_Data & AquaDoorKey_3_Data & AquaDoorKey_4_Data & TridentKey_03_Data & Dash>=3 & BarricadeBroken | AquaDoorKey_1_Data & AquaDoorKey_2_Data & AquaDoorKey_3_Data & AquaDoorKey_4_Data & TridentKey_04_Data & Dash>=3 & BarricadeBroken | AltRoutes & TridentKey_00_Data & Dash>=3 & BarricadeBroken | AltRoutes & TridentKey_01_Data & Dash>=3 & BarricadeBroken | AltRoutes & TridentKey_02_Data & Dash>=3 & BarricadeBroken | AltRoutes & TridentKey_03_Data & Dash>=3 & BarricadeBroken | AltRoutes & TridentKey_04_Data & Dash>=3 & BarricadeBroken",
+   "requires": "AquaDoorKey_1_Data & AquaDoorKey_2_Data & AquaDoorKey_3_Data & AquaDoorKey_4_Data & TridentKey_00_Data & Dash>=3 & Fight4_3_5_3_3 & BarricadeBroken | AquaDoorKey_1_Data & AquaDoorKey_2_Data & AquaDoorKey_3_Data & AquaDoorKey_4_Data & TridentKey_01_Data & Dash>=3 & Fight4_3_5_3_3 & BarricadeBroken | AquaDoorKey_1_Data & AquaDoorKey_2_Data & AquaDoorKey_3_Data & AquaDoorKey_4_Data & TridentKey_02_Data & Dash>=3 & Fight4_3_5_3_3 & BarricadeBroken | AquaDoorKey_1_Data & AquaDoorKey_2_Data & AquaDoorKey_3_Data & AquaDoorKey_4_Data & TridentKey_03_Data & Dash>=3 & Fight4_3_5_3_3 & BarricadeBroken | AquaDoorKey_1_Data & AquaDoorKey_2_Data & AquaDoorKey_3_Data & AquaDoorKey_4_Data & TridentKey_04_Data & Dash>=3 & Fight4_3_5_3_3 & BarricadeBroken | AltRoutes & TridentKey_00_Data & Dash>=3 & Fight4_3_5_3_3 & BarricadeBroken | AltRoutes & TridentKey_01_Data & Dash>=3 & Fight4_3_5_3_3 & BarricadeBroken | AltRoutes & TridentKey_02_Data & Dash>=3 & Fight4_3_5_3_3 & BarricadeBroken | AltRoutes & TridentKey_03_Data & Dash>=3 & Fight4_3_5_3_3 & BarricadeBroken | AltRoutes & TridentKey_04_Data & Dash>=3 & Fight4_3_5_3_3 & BarricadeBroken",
    "event": false,
    "flags": [
     "Dagoom"
@@ -5608,6 +5635,7 @@
    },
    "vanillaSphere": 7,
    "depth": 0.259,
+   "fight": 4,
    "longName": "Obmuer Temple: Dagoom the Sea King",
    "id": 7410086
   },
@@ -6241,7 +6269,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "Dash>=3 & BarricadeBroken",
+   "requires": "Dash>=3 & Fight2_3_5_3_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -6283,6 +6311,7 @@
    },
    "vanillaSphere": 7,
    "depth": 0.259,
+   "fight": 2,
    "longName": "Obmuer Temple: Gleaming Star Lizard (one-time kill, unique drop)",
    "id": 7410098
   },
@@ -6310,7 +6339,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -6534,7 +6564,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -6701,7 +6732,9 @@
     "grants": [
      "Fish_Upgrade_Data"
     ],
-    "counts": {},
+    "counts": {
+     "Fish": 1
+    },
     "assets": [
      [
       "Fish_Upgrade_Data",
@@ -6709,7 +6742,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "filler"
+    "classification": "progression_skip_balancing"
    },
    "x": 635,
    "y": -15212,
@@ -6958,7 +6991,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -8223,7 +8257,7 @@
     "hard_fight",
     "loot"
    ],
-   "requires": "FishWifeQuestDone & Dash>=2 & BarricadeBroken",
+   "requires": "FishWifeQuestDone & Dash>=2 & Fight4_21_25_22_3 & BarricadeBroken",
    "event": false,
    "flags": [
     "SeaPrince"
@@ -8263,6 +8297,7 @@
    },
    "vanillaSphere": 27,
    "depth": 1,
+   "fight": 4,
    "longName": "Obmuer Temple: Treacherous Sea Prince (optional, one-time kill)",
    "id": 7410134
   },
@@ -8560,7 +8595,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -8808,7 +8844,9 @@
    "vanilla": {
     "name": "Azure Torch",
     "grants": [
-     "Torch_Weapon_Item"
+     "Torch_Weapon_Item",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -8862,7 +8900,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -9679,7 +9718,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -9726,7 +9766,7 @@
     "area:lib",
     "treasure"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Torch_Weapon_Item & Dash>=4 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight3_6_8_5_3 & BarricadeBroken | AltRoutes & Torch_Weapon_Item & Dash>=4 & Fight3_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -9772,6 +9812,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 3,
    "longName": "Tower of Knowledge: Silver Star Lizard Statuette · Iron Star Lizard",
    "id": 7410156
   },
@@ -9955,7 +9996,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -10334,7 +10376,9 @@
    "vanilla": {
     "name": "Crushing Lance",
     "grants": [
-     "CrushingLance_Item"
+     "CrushingLance_Item",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -10344,7 +10388,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 24889,
    "y": 352,
@@ -10541,7 +10585,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -10598,7 +10643,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -10645,7 +10691,7 @@
     "area:lib",
     "hard_fight"
    ],
-   "requires": "ArchivesKey_Item & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & ArchivesKey_Item & Torch_Weapon_Item & Dash>=4 & BarricadeBroken",
+   "requires": "ArchivesKey_Item & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight4_11_14_9_3 & BarricadeBroken | AltRoutes & ArchivesKey_Item & Torch_Weapon_Item & Dash>=4 & Fight4_11_14_9_3 & BarricadeBroken",
    "event": false,
    "flags": [
     "NecronomiconDefeated",
@@ -10692,6 +10738,7 @@
    },
    "vanillaSphere": 11,
    "depth": 0.407,
+   "fight": 4,
    "longName": "Tower of Knowledge: The Necronomicon",
    "id": 7410173
   },
@@ -11052,7 +11099,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -11519,7 +11567,7 @@
     "area:lib",
     "hard_fight"
    ],
-   "requires": "SkullFlight & BarricadeBroken",
+   "requires": "SkullFlight & Fight4_19_23_20_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -11558,6 +11606,7 @@
    },
    "vanillaSphere": 20,
    "depth": 0.741,
+   "fight": 4,
    "longName": "Tower of Knowledge: Brass Drilling Unit (optional, one-time kill)",
    "id": 7410658
   },
@@ -12252,7 +12301,8 @@
    "vanilla": {
     "name": "Blood Moon",
     "grants": [
-     "VampireHammer_Item"
+     "VampireHammer_Item",
+     "WeaponT2"
     ],
     "counts": {},
     "assets": [
@@ -12262,7 +12312,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": -1482,
    "y": 26291,
@@ -12308,7 +12358,9 @@
     "grants": [
      "Meat_Upgrade"
     ],
-    "counts": {},
+    "counts": {
+     "Meat": 1
+    },
     "assets": [
      [
       "Meat_Upgrade",
@@ -12316,7 +12368,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "filler"
+    "classification": "progression_skip_balancing"
    },
    "x": -11296,
    "y": 14395,
@@ -13058,7 +13110,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -13106,7 +13159,7 @@
     "hard_fight",
     "treasure"
    ],
-   "requires": "AcidVial & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken",
+   "requires": "AcidVial & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & Dash>=4 & Fight4_13_17_11_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight4_13_17_11_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -13148,6 +13201,7 @@
    },
    "vanillaSphere": 13,
    "depth": 0.481,
+   "fight": 4,
    "longName": "Deimpo Mausoleum: Silver Crown · Metallic Pus Bag",
    "id": 7410215
   },
@@ -13175,7 +13229,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -13383,7 +13438,8 @@
    "vanilla": {
     "name": "Grave Reaper",
     "grants": [
-     "Scythe_ItemData"
+     "Scythe_ItemData",
+     "WeaponT2"
     ],
     "counts": {},
     "assets": [
@@ -13393,7 +13449,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 8480,
    "y": 21249,
@@ -13759,7 +13815,7 @@
     "area:maus",
     "loot"
    ],
-   "requires": "AcidVial & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken",
+   "requires": "AcidVial & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & Dash>=4 & Fight2_13_17_11_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight2_13_17_11_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -13797,6 +13853,7 @@
    },
    "vanillaSphere": 13,
    "depth": 0.481,
+   "fight": 2,
    "longName": "Deimpo Mausoleum: Ujji's Reanimated Corpse (optional, one-time kill)",
    "id": 7410230
   },
@@ -14153,7 +14210,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -14251,7 +14309,7 @@
     "hard_fight",
     "loot"
    ],
-   "requires": "AcidVial & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken",
+   "requires": "AcidVial & DefaultDagger & KnifeBelt_KeyItem & Torch_Weapon_Item & Dash>=4 & Fight4_13_17_11_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight4_13_17_11_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -14293,6 +14351,7 @@
    },
    "vanillaSphere": 13,
    "depth": 0.481,
+   "fight": 4,
    "longName": "Deimpo Mausoleum: Wodaso's Temple Keeper (optional, one-time kill)",
    "id": 7410239
   },
@@ -14605,7 +14664,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -15468,7 +15528,7 @@
     "hard_fight",
     "loot"
    ],
-   "requires": "AcidVial & DefaultDagger & KnifeBelt_KeyItem & SkullFlight & Torch_Weapon_Item & Dash>=4 & BarricadeBroken | AltRoutes & SkullFlight & Dash>=4 & BarricadeBroken",
+   "requires": "AcidVial & DefaultDagger & KnifeBelt_KeyItem & SkullFlight & Torch_Weapon_Item & Dash>=4 & Fight4_19_23_20_3 & BarricadeBroken | AltRoutes & SkullFlight & Dash>=4 & Fight4_19_23_20_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -15510,6 +15570,7 @@
    },
    "vanillaSphere": 20,
    "depth": 0.741,
+   "fight": 4,
    "longName": "Deimpo Mausoleum: Bone Machine (optional, one-time kill)",
    "id": 7410236
   },
@@ -16098,7 +16159,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -16442,7 +16504,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -16542,7 +16605,7 @@
     "area:au",
     "treasure"
    ],
-   "requires": "MausoleumBosses & Dash>=1 & BarricadeBroken",
+   "requires": "MausoleumBosses & Dash>=1 & Fight2_15_17_13_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -16584,6 +16647,7 @@
    },
    "vanillaSphere": 15,
    "depth": 0.556,
+   "fight": 2,
    "longName": "Ancient World: Deep Star Lizard (one-time kill, unique drop)",
    "id": 7410277
   },
@@ -16796,7 +16860,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -16952,7 +17017,7 @@
     "area:au",
     "treasure"
    ],
-   "requires": "MausoleumBosses & Dash>=1 & BarricadeBroken",
+   "requires": "MausoleumBosses & Dash>=1 & Fight2_15_17_13_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -16998,6 +17063,7 @@
    },
    "vanillaSphere": 15,
    "depth": 0.556,
+   "fight": 2,
    "longName": "Ancient World: Gold Star Lizard Statuette · Raging Star Lizard",
    "id": 7410284
   },
@@ -17015,7 +17081,7 @@
     "area:au",
     "loot"
    ],
-   "requires": "MausoleumBosses & Dash>=1 & BarricadeBroken",
+   "requires": "MausoleumBosses & Dash>=1 & Fight2_15_17_13_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -17057,6 +17123,7 @@
    },
    "vanillaSphere": 15,
    "depth": 0.556,
+   "fight": 2,
    "longName": "Ancient World: King Upobna (optional, one-time kill)",
    "id": 7410285
   },
@@ -17394,7 +17461,7 @@
     "area:au",
     "treasure"
    ],
-   "requires": "MausoleumBosses & Dash>=1 & BarricadeBroken",
+   "requires": "MausoleumBosses & Dash>=1 & Fight2_15_17_13_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -17436,6 +17503,7 @@
    },
    "vanillaSphere": 15,
    "depth": 0.556,
+   "fight": 2,
    "longName": "Ancient World: Deep Star Lizard (one-time kill, unique drop) [2]",
    "id": 7410292
   },
@@ -17463,7 +17531,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -17627,7 +17696,7 @@
     "area:au",
     "treasure"
    ],
-   "requires": "MausoleumBosses & Dash>=5 & BarricadeBroken | Cestus & MausoleumBosses & Dash>=4 & BarricadeBroken",
+   "requires": "MausoleumBosses & Dash>=5 & Fight2_18_21_18_3 & BarricadeBroken | Cestus & MausoleumBosses & Dash>=4 & Fight2_18_21_18_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -17669,6 +17738,7 @@
    },
    "vanillaSphere": 17,
    "depth": 0.63,
+   "fight": 2,
    "longName": "Ancient World: Deep Star Lizard (one-time kill, unique drop) [3]",
    "id": 7410296
   },
@@ -17850,7 +17920,9 @@
     "grants": [
      "Meat_Upgrade"
     ],
-    "counts": {},
+    "counts": {
+     "Meat": 1
+    },
     "assets": [
      [
       "Meat_Upgrade",
@@ -17858,7 +17930,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "filler"
+    "classification": "progression_skip_balancing"
    },
    "x": -50472,
    "y": 59779,
@@ -17901,7 +17973,9 @@
     "grants": [
      "Fish_Upgrade_Data"
     ],
-    "counts": {},
+    "counts": {
+     "Fish": 1
+    },
     "assets": [
      [
       "Fish_Upgrade_Data",
@@ -17909,7 +17983,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "filler"
+    "classification": "progression_skip_balancing"
    },
    "x": -50504,
    "y": 59832,
@@ -17952,7 +18026,9 @@
     "grants": [
      "Chicken_Upgrade"
     ],
-    "counts": {},
+    "counts": {
+     "Chicken": 1
+    },
     "assets": [
      [
       "Chicken_Upgrade",
@@ -17960,7 +18036,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "filler"
+    "classification": "progression_skip_balancing"
    },
    "x": -50467,
    "y": 59863,
@@ -18004,7 +18080,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -18052,7 +18129,7 @@
     "hard_fight",
     "loot"
    ],
-   "requires": "MausoleumBosses & Dash>=5 & BarricadeBroken | Cestus & MausoleumBosses & Dash>=4 & BarricadeBroken",
+   "requires": "MausoleumBosses & Dash>=5 & Fight4_18_21_18_3 & BarricadeBroken | Cestus & MausoleumBosses & Dash>=4 & Fight4_18_21_18_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -18090,6 +18167,7 @@
    },
    "vanillaSphere": 17,
    "depth": 0.63,
+   "fight": 4,
    "longName": "Ancient World: Furtive Nautigallus (optional, one-time kill)",
    "id": 7410304
   },
@@ -18441,7 +18519,7 @@
     "area:au",
     "loot"
    ],
-   "requires": "MausoleumBosses & OrangeCypher & Dash>=5 & BarricadeBroken | Cestus & MausoleumBosses & OrangeCypher & Dash>=4 & BarricadeBroken",
+   "requires": "MausoleumBosses & OrangeCypher & Dash>=5 & Fight3_18_21_18_3 & BarricadeBroken | Cestus & MausoleumBosses & OrangeCypher & Dash>=4 & Fight3_18_21_18_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -18479,6 +18557,7 @@
    },
    "vanillaSphere": 17,
    "depth": 0.63,
+   "fight": 3,
    "longName": "Ancient World: Arch Sepiicanis (optional, one-time kill)",
    "id": 7410311
   },
@@ -18506,7 +18585,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -18563,7 +18643,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -18730,7 +18811,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -18778,7 +18860,7 @@
     "hard_fight",
     "loot"
    ],
-   "requires": "MausoleumBosses & OrangeCypher & Dash>=1 & BarricadeBroken",
+   "requires": "MausoleumBosses & OrangeCypher & Dash>=1 & Fight4_18_20_16_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -18820,6 +18902,7 @@
    },
    "vanillaSphere": 16,
    "depth": 0.593,
+   "fight": 4,
    "longName": "Ancient World: Ghost Manticore (optional, one-time kill)",
    "id": 7410317
   },
@@ -18888,7 +18971,7 @@
     "hard_fight",
     "loot"
    ],
-   "requires": "MausoleumBosses & OrangeCypher & Dash>=1 & BarricadeBroken",
+   "requires": "MausoleumBosses & OrangeCypher & Dash>=1 & Fight4_18_20_16_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -18930,6 +19013,7 @@
    },
    "vanillaSphere": 16,
    "depth": 0.593,
+   "fight": 4,
    "longName": "Ancient World: Ghost Manticore (optional, one-time kill) [2]",
    "id": 7410319
   },
@@ -19156,7 +19240,7 @@
     "area:au",
     "treasure"
    ],
-   "requires": "ElecGun_item & EnergyCell & MausoleumBosses & OrangeCypher & Dash>=1 & BarricadeBroken | ElecGun_item & EnergyCell_Half & MausoleumBosses & OrangeCypher & Dash>=1 & BarricadeBroken | MausoleumBosses & OrangeCypher & TowerDoor_Key_Data & Dash>=1 & BarricadeBroken",
+   "requires": "ElecGun_item & EnergyCell & MausoleumBosses & OrangeCypher & Dash>=1 & Fight2_18_21_18_3 & BarricadeBroken | ElecGun_item & EnergyCell_Half & MausoleumBosses & OrangeCypher & Dash>=1 & Fight2_18_21_18_3 & BarricadeBroken | MausoleumBosses & OrangeCypher & TowerDoor_Key_Data & Dash>=1 & Fight2_18_21_18_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -19198,6 +19282,7 @@
    },
    "vanillaSphere": 17,
    "depth": 0.63,
+   "fight": 2,
    "longName": "Ancient World: Deep Star Lizard (one-time kill, unique drop) [4]",
    "id": 7410324
   },
@@ -19265,7 +19350,7 @@
     "area:au",
     "hard_fight"
    ],
-   "requires": "MausoleumBosses & TowerDoor_Key_Data & Dash>=5 & BarricadeBroken | Cestus & MausoleumBosses & TowerDoor_Key_Data & Dash>=4 & BarricadeBroken",
+   "requires": "MausoleumBosses & TowerDoor_Key_Data & Dash>=5 & Fight4_18_21_18_3 & BarricadeBroken | Cestus & MausoleumBosses & TowerDoor_Key_Data & Dash>=4 & Fight4_18_21_18_3 & BarricadeBroken",
    "event": false,
    "flags": [
     "BesomCutter"
@@ -19306,6 +19391,7 @@
    },
    "vanillaSphere": 18,
    "depth": 0.667,
+   "fight": 4,
    "longName": "Ancient World: Ancient Besom Cutter",
    "id": 7410326
   },
@@ -20243,7 +20329,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -20300,7 +20387,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -20357,7 +20445,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -21093,7 +21182,7 @@
     "area:cs",
     "treasure"
    ],
-   "requires": "JosamiLord & PowerTowers & Dash>=1 & BarricadeBroken",
+   "requires": "JosamiLord & PowerTowers & Dash>=1 & Fight2_20_24_21_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -21135,6 +21224,7 @@
    },
    "vanillaSphere": 21,
    "depth": 0.778,
+   "fight": 2,
    "longName": "Siraatsu Castle: Regal Star Lizard (one-time kill, unique drop)",
    "id": 7410357
   },
@@ -21264,7 +21354,7 @@
     "hard_fight",
     "treasure"
    ],
-   "requires": "JosamiLord & PowerTowers & Dash>=1 & BarricadeBroken",
+   "requires": "JosamiLord & PowerTowers & Dash>=1 & Fight4_20_24_21_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -21310,6 +21400,7 @@
    },
    "vanillaSphere": 21,
    "depth": 0.778,
+   "fight": 4,
    "longName": "Siraatsu Castle: Gold Crown · Gilded Pus Bag",
    "id": 7410360
   },
@@ -21617,7 +21708,7 @@
     "area:cs",
     "treasure"
    ],
-   "requires": "Castle_Key_Cup_Data & JosamiLord & PowerTowers & Dash>=1 & BarricadeBroken",
+   "requires": "Castle_Key_Cup_Data & JosamiLord & PowerTowers & Dash>=1 & Fight2_20_24_21_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -21659,6 +21750,7 @@
    },
    "vanillaSphere": 22,
    "depth": 0.815,
+   "fight": 2,
    "longName": "Siraatsu Castle: Regal Star Lizard (one-time kill, unique drop) [2]",
    "id": 7410365
   },
@@ -21685,7 +21777,9 @@
     "grants": [
      "Chicken_Upgrade"
     ],
-    "counts": {},
+    "counts": {
+     "Chicken": 1
+    },
     "assets": [
      [
       "Chicken_Upgrade",
@@ -21693,7 +21787,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "filler"
+    "classification": "progression_skip_balancing"
    },
    "x": -63738,
    "y": -21635,
@@ -21736,7 +21830,9 @@
     "grants": [
      "Fish_Upgrade_Data"
     ],
-    "counts": {},
+    "counts": {
+     "Fish": 1
+    },
     "assets": [
      [
       "Fish_Upgrade_Data",
@@ -21744,7 +21840,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "filler"
+    "classification": "progression_skip_balancing"
    },
    "x": -64224,
    "y": -21988,
@@ -21787,7 +21883,9 @@
     "grants": [
      "Meat_Upgrade"
     ],
-    "counts": {},
+    "counts": {
+     "Meat": 1
+    },
     "assets": [
      [
       "Meat_Upgrade",
@@ -21795,7 +21893,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "filler"
+    "classification": "progression_skip_balancing"
    },
    "x": -64927,
    "y": -21955,
@@ -22428,7 +22526,8 @@
    "vanilla": {
     "name": "Josami Mechanical Mace",
     "grants": [
-     "JosamiMace_Item"
+     "JosamiMace_Item",
+     "WeaponT2"
     ],
     "counts": {},
     "assets": [
@@ -22438,7 +22537,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": -62761,
    "y": -17349,
@@ -22672,7 +22771,7 @@
     "area:cs",
     "treasure"
    ],
-   "requires": "Castle_Key_Pentacle_Data & JosamiLord & PowerTowers & Dash>=1 & BarricadeBroken",
+   "requires": "Castle_Key_Pentacle_Data & JosamiLord & PowerTowers & Dash>=1 & Fight2_21_25_22_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -22714,6 +22813,7 @@
    },
    "vanillaSphere": 25,
    "depth": 0.926,
+   "fight": 2,
    "longName": "Siraatsu Castle: Regal Star Lizard (one-time kill, unique drop) [3]",
    "id": 7410383
   },
@@ -23011,7 +23111,7 @@
     "area:cs",
     "loot"
    ],
-   "requires": "Castle_Key_Pentacle_Data & JosamiLord & PowerTowers & Dash>=1 & BarricadeBroken",
+   "requires": "Castle_Key_Pentacle_Data & JosamiLord & PowerTowers & Dash>=1 & Fight3_21_25_22_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -23053,6 +23153,7 @@
    },
    "vanillaSphere": 25,
    "depth": 0.926,
+   "fight": 3,
    "longName": "Siraatsu Castle: Cosmic Bones (optional, one-time kill)",
    "id": 7410389
   },
@@ -23907,7 +24008,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "MausoleumBosses & Dash>=5 & BarricadeBroken | Cestus & MausoleumBosses & Dash>=4 & BarricadeBroken",
+   "requires": "MausoleumBosses & Dash>=5 & Fight2_18_21_18_3 & BarricadeBroken | Cestus & MausoleumBosses & Dash>=4 & Fight2_18_21_18_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -23949,6 +24050,7 @@
    },
    "vanillaSphere": 17,
    "depth": 0.63,
+   "fight": 2,
    "longName": "Record of Sin: Gleaming Star Lizard (one-time kill, unique drop)",
    "id": 7410414
   },
@@ -24132,7 +24234,7 @@
     "hard_fight",
     "loot"
    ],
-   "requires": "MausoleumBosses & Dash>=5 & BarricadeBroken | Cestus & MausoleumBosses & Dash>=4 & BarricadeBroken",
+   "requires": "MausoleumBosses & Dash>=5 & Fight4_18_21_18_3 & BarricadeBroken | Cestus & MausoleumBosses & Dash>=4 & Fight4_18_21_18_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -24174,6 +24276,7 @@
    },
    "vanillaSphere": 17,
    "depth": 0.63,
+   "fight": 4,
    "longName": "Record of Sin: Raw Glaucusion (optional, one-time kill)",
    "id": 7410420
   },
@@ -24368,7 +24471,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -24463,7 +24567,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -24680,7 +24785,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "MausoleumBosses & RosOrb>=3 & Dash>=5 & BarricadeBroken | Cestus & MausoleumBosses & RosOrb>=3 & Dash>=4 & BarricadeBroken",
+   "requires": "MausoleumBosses & RosOrb>=3 & Dash>=5 & Fight2_18_21_18_3 & BarricadeBroken | Cestus & MausoleumBosses & RosOrb>=3 & Dash>=4 & Fight2_18_21_18_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -24722,6 +24827,7 @@
    },
    "vanillaSphere": 18,
    "depth": 0.667,
+   "fight": 2,
    "longName": "Record of Sin: Gleaming Star Lizard (one-time kill, unique drop) [2]",
    "id": 7410403
   },
@@ -24740,7 +24846,7 @@
     "optional_area",
     "hard_fight"
    ],
-   "requires": "MausoleumBosses & RosOrb>=3 & Dash>=5 & BarricadeBroken | Cestus & MausoleumBosses & RosOrb>=3 & Dash>=4 & BarricadeBroken",
+   "requires": "MausoleumBosses & RosOrb>=3 & Dash>=5 & Fight4_18_21_18_3 & BarricadeBroken | Cestus & MausoleumBosses & RosOrb>=3 & Dash>=4 & Fight4_18_21_18_3 & BarricadeBroken",
    "event": false,
    "flags": [
     "HeraldDefeated",
@@ -24782,6 +24888,7 @@
    },
    "vanillaSphere": 18,
    "depth": 0.667,
+   "fight": 4,
    "longName": "Record of Sin: Herald of Okbujo",
    "id": 7410427
   },
@@ -25024,7 +25131,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -25244,7 +25352,9 @@
    "vanilla": {
     "name": "Bipoum the Raging",
     "grants": [
-     "SpikedClub_Item"
+     "SpikedClub_Item",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -25254,7 +25364,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": -916,
    "y": 6326,
@@ -25659,7 +25769,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -25717,7 +25828,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -25775,7 +25887,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -25914,7 +26027,7 @@
     "optional_area",
     "hard_fight"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Dash>=1 & BarricadeBroken | AltRoutes & TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Dash>=4 & BarricadeBroken | AltRoutes & TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Dash>=1 & Fight4_15_17_13_3 & BarricadeBroken | AltRoutes & TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Dash>=4 & Fight4_15_17_13_3 & BarricadeBroken | AltRoutes & TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Dash>=1 & Fight4_15_17_13_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -25954,6 +26067,7 @@
    },
    "vanillaSphere": 15,
    "depth": 0.556,
+   "fight": 4,
    "longName": "Petrified Garden: Epha Mimic (one-time kill, unique drop)",
    "id": 7410438
   },
@@ -26195,7 +26309,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight2_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight2_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=1 & Fight2_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -26237,6 +26351,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 2,
    "longName": "Verdant Hollow: Gleaming Star Lizard (one-time kill, unique drop)",
    "id": 7410443
   },
@@ -26434,7 +26549,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -26708,7 +26824,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -26826,7 +26943,7 @@
     "optional_area",
     "loot"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight2_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight2_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=1 & Fight2_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -26868,6 +26985,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 2,
    "longName": "Verdant Hollow: Ghost Coelacanth (optional, one-time kill)",
    "id": 7410456
   },
@@ -27053,7 +27171,7 @@
     "hard_fight",
     "loot"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -27095,6 +27213,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 4,
    "longName": "Verdant Hollow: Vespula Ungulacrita (optional, one-time kill)",
    "id": 7410460
   },
@@ -27225,7 +27344,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -27267,6 +27386,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 4,
    "longName": "Verdant Hollow: Gleaming Star Lizard (one-time kill, unique drop) [2]",
    "id": 7410451
   },
@@ -27295,7 +27415,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -27499,7 +27620,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=2 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=4 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2 & BarricadeBroken",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=2 & Fight2_11_13_9_3 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=4 & Fight2_11_13_9_3 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2 & Fight2_11_13_9_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -27541,6 +27662,7 @@
    },
    "vanillaSphere": 10,
    "depth": 0.37,
+   "fight": 2,
    "longName": "Verdant Hollow: Gleaming Star Lizard (one-time kill, unique drop) [3]",
    "id": 7410468
   },
@@ -27618,7 +27740,9 @@
    "vanilla": {
     "name": "Josami Greatsword",
     "grants": [
-     "JosamiSword_Item"
+     "JosamiSword_Item",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -27628,7 +27752,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": -18392,
    "y": -9358,
@@ -27928,7 +28052,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -28043,7 +28168,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -28409,7 +28535,9 @@
     "name": "True Holy Sword Akunra",
     "grants": [
      "SecretSword",
-     "AkunraDashes"
+     "AkunraDashes",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -28568,7 +28696,9 @@
    "vanilla": {
     "name": "Stone Duck Smasher",
     "grants": [
-     "DuckHammer_Item"
+     "DuckHammer_Item",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -28578,7 +28708,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 6638,
    "y": 7748,
@@ -28680,7 +28810,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -28942,7 +29073,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -29274,7 +29406,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight2_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight2_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=1 & Fight2_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -29316,6 +29448,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 2,
    "longName": "Rotting Cavern: Gleaming Star Lizard (one-time kill, unique drop)",
    "id": 7410495
   },
@@ -29567,7 +29700,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -29668,7 +29802,7 @@
     "optional_area",
     "loot"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=3 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=3 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=3 & Fight3_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight3_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=3 & Fight3_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -29710,6 +29844,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 3,
    "longName": "Rotting Cavern: Jejano The Forgotten (optional, one-time kill)",
    "id": 7410505
   },
@@ -29893,7 +30028,9 @@
    "vanilla": {
     "name": "Kintsugi Zweihander",
     "grants": [
-     "Zweihander_Item"
+     "Zweihander_Item",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -29903,7 +30040,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": -18244,
    "y": -30768,
@@ -29938,7 +30075,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=2 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=4 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2 & BarricadeBroken",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=2 & Fight2_11_13_9_3 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=4 & Fight2_11_13_9_3 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=2 & Fight2_11_13_9_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -29980,6 +30117,7 @@
    },
    "vanillaSphere": 10,
    "depth": 0.37,
+   "fight": 2,
    "longName": "Rotting Cavern: Gleaming Star Lizard (one-time kill, unique drop) [2]",
    "id": 7410510
   },
@@ -30053,7 +30191,7 @@
     "hard_fight",
     "loot"
    ],
-   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=4 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=1 & BarricadeBroken",
+   "requires": "DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight4_11_13_9_3 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=4 & Fight4_11_13_9_3 & BarricadeBroken | AltRoutes & DAquaDoorKey_1_Data & DAquaDoorKey_2_Data & DAquaDoorKey_3_Data & DAquaDoorKey_4_Data & Dash>=1 & Fight4_11_13_9_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -30091,6 +30229,7 @@
    },
    "vanillaSphere": 10,
    "depth": 0.37,
+   "fight": 4,
    "longName": "Rotting Cavern: Huge Rotting Bat (optional, one-time kill)",
    "id": 7410508
   },
@@ -30224,7 +30363,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -30918,7 +31058,7 @@
     "optional_area",
     "loot"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight3_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight3_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=1 & Fight3_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -30956,6 +31096,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 3,
    "longName": "Forgotten Dungeon: Sparkle Bug (one-time kill, unique drop)",
    "id": 7410521
   },
@@ -30974,7 +31115,7 @@
     "optional_area",
     "hard_fight"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [
     "WitchSkeletonKilled"
@@ -31015,6 +31156,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 4,
    "longName": "Forgotten Dungeon: Black Skeletal Witch Husipo (optional, one-time kill)",
    "id": 7410522
   },
@@ -31039,7 +31181,9 @@
    "vanilla": {
     "name": "Sin Keeper's Spear",
     "grants": [
-     "GreatSpear_Item"
+     "GreatSpear_Item",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -31049,7 +31193,7 @@
      ]
     ],
     "bundle": false,
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 17562,
    "y": 823,
@@ -31084,7 +31228,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -31126,6 +31270,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 4,
    "longName": "Forgotten Dungeon: Gleaming Star Lizard (one-time kill, unique drop)",
    "id": 7410524
   },
@@ -31208,7 +31353,8 @@
      "Meat_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Meat": 1
     },
     "assets": [
      [
@@ -31489,7 +31635,8 @@
      "Chicken_Upgrade"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Chicken": 1
     },
     "assets": [
      [
@@ -31931,7 +32078,8 @@
      "Fish_Upgrade_Data"
     ],
     "counts": {
-     "MealTicket": 1
+     "MealTicket": 1,
+     "Fish": 1
     },
     "assets": [
      [
@@ -31980,7 +32128,7 @@
     "hard_fight",
     "loot"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight4_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -32022,6 +32170,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 4,
    "longName": "Forgotten Dungeon: Obsidian Golem (optional, one-time kill)",
    "id": 7410540
   },
@@ -32040,7 +32189,7 @@
     "optional_area",
     "hard_fight"
    ],
-   "requires": "Josami_Key_Red_Item & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Josami_Key_Red_Item & Dash>=4 & BarricadeBroken | AltRoutes & Josami_Key_Red_Item & Dash>=1 & BarricadeBroken",
+   "requires": "Josami_Key_Red_Item & Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight4_11_14_9_3 & BarricadeBroken | AltRoutes & Josami_Key_Red_Item & Dash>=4 & Fight4_11_14_9_3 & BarricadeBroken | AltRoutes & Josami_Key_Red_Item & Dash>=1 & Fight4_11_14_9_3 & BarricadeBroken",
    "event": false,
    "flags": [
     "BloodAngelLords"
@@ -32076,6 +32225,7 @@
    },
    "vanillaSphere": 11,
    "depth": 0.407,
+   "fight": 4,
    "longName": "Forgotten Dungeon: Blood Angel Lords Yuumed & Woyeki",
    "id": 7410657
   },
@@ -32396,7 +32546,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight3_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight3_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=1 & Fight3_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -32438,6 +32588,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 3,
    "longName": "Underworld: Gleaming Star Lizard (one-time kill, unique drop)",
    "id": 7410546
   },
@@ -32626,7 +32777,7 @@
     "hard_fight",
     "treasure"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken | AltRoutes & Dash>=1 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight4_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=1 & Fight4_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -32672,6 +32823,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 4,
    "longName": "Underworld: Demonic Ritual Skull · Scarlet Mimic",
    "id": 7410550
   },
@@ -32851,7 +33003,7 @@
     "optional_area",
     "treasure"
    ],
-   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & BarricadeBroken | AltRoutes & Dash>=4 & BarricadeBroken",
+   "requires": "Torch_Weapon_Item & TowerBeacon1 & TowerBeacon2 & TowerBeacon3 & Dash>=1 & Fight2_6_8_5_3 & BarricadeBroken | AltRoutes & Dash>=4 & Fight2_6_8_5_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -32893,6 +33045,7 @@
    },
    "vanillaSphere": 9,
    "depth": 0.333,
+   "fight": 2,
    "longName": "Underworld: Gleaming Star Lizard (one-time kill, unique drop) [2]",
    "id": 7410554
   },
@@ -33241,7 +33394,9 @@
    "vanilla": {
     "name": "Spectral Sword",
     "grants": [
-     "SpectralSword_Item"
+     "SpectralSword_Item",
+     "WeaponT2",
+     "WeaponT3"
     ],
     "counts": {},
     "assets": [
@@ -33442,7 +33597,7 @@
     "hard_fight",
     "unreachable_vanilla"
    ],
-   "requires": "AltRoutes & Dash>=10 & BarricadeBroken | Merchant_Door_Key_Item & StoneDuckShopUnlock & BarricadeBroken",
+   "requires": "AltRoutes & Dash>=10 & Fight4_99_99_99_3 & BarricadeBroken | Merchant_Door_Key_Item & StoneDuckShopUnlock & Fight4_99_99_99_3 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -33481,6 +33636,7 @@
    },
    "vanillaSphere": null,
    "depth": 1,
+   "fight": 4,
    "longName": "Umbada's Islet: Forgotten Sentinel (optional, one-time kill)",
    "id": 7410659
   },
@@ -33929,7 +34085,9 @@
    "shopLevel": 0,
    "vanilla": {
     "name": "Morning Star",
-    "grants": [],
+    "grants": [
+     "WeaponT2"
+    ],
     "counts": {},
     "assets": [
      [
@@ -33937,7 +34095,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 5892,
    "y": 46214,
@@ -34265,7 +34423,10 @@
    "shopLevel": 1,
    "vanilla": {
     "name": "Diamond Blade",
-    "grants": [],
+    "grants": [
+     "WeaponT2",
+     "WeaponT3"
+    ],
     "counts": {},
     "assets": [
      [
@@ -34273,7 +34434,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 5892,
    "y": 46214,
@@ -37199,7 +37360,10 @@
    "shopLevel": 0,
    "vanilla": {
     "name": "Holy Sword Unok Replica",
-    "grants": [],
+    "grants": [
+     "WeaponT2",
+     "WeaponT3"
+    ],
     "counts": {},
     "assets": [
      [
@@ -37207,7 +37371,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 5892,
    "y": 46214,
@@ -37391,7 +37555,10 @@
    "shopLevel": 0,
    "vanilla": {
     "name": "Sturdy Trident",
-    "grants": [],
+    "grants": [
+     "WeaponT2",
+     "WeaponT3"
+    ],
     "counts": {},
     "assets": [
      [
@@ -37399,7 +37566,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 5892,
    "y": 46214,
@@ -37487,7 +37654,9 @@
    "shopLevel": 0,
    "vanilla": {
     "name": "Black Steel Greataxe",
-    "grants": [],
+    "grants": [
+     "WeaponT2"
+    ],
     "counts": {},
     "assets": [
      [
@@ -37495,7 +37664,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 5892,
    "y": 46214,
@@ -37535,7 +37704,10 @@
    "shopLevel": 0,
    "vanilla": {
     "name": "Bronze Great Morning Star",
-    "grants": [],
+    "grants": [
+     "WeaponT2",
+     "WeaponT3"
+    ],
     "counts": {},
     "assets": [
      [
@@ -37543,7 +37715,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 5892,
    "y": 46214,
@@ -37631,7 +37803,10 @@
    "shopLevel": 0,
    "vanilla": {
     "name": "Scaled Greatsword",
-    "grants": [],
+    "grants": [
+     "WeaponT2",
+     "WeaponT3"
+    ],
     "counts": {},
     "assets": [
      [
@@ -37639,7 +37814,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 5892,
    "y": 46214,
@@ -37679,7 +37854,9 @@
    "shopLevel": 0,
    "vanilla": {
     "name": "Silver Longhammer",
-    "grants": [],
+    "grants": [
+     "WeaponT2"
+    ],
     "counts": {},
     "assets": [
      [
@@ -37687,7 +37864,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "progression"
    },
    "x": 5892,
    "y": 46214,
@@ -38114,7 +38291,8 @@
     "Chicken_Upgrade"
    ],
    "counts": {
-    "MealTicket": 1
+    "MealTicket": 1,
+    "Chicken": 1
    },
    "classification": "progression_skip_balancing",
    "copies": 23,
@@ -38169,7 +38347,8 @@
     "Fish_Upgrade_Data"
    ],
    "counts": {
-    "MealTicket": 1
+    "MealTicket": 1,
+    "Fish": 1
    },
    "classification": "progression_skip_balancing",
    "copies": 19,
@@ -38231,7 +38410,8 @@
     "Meat_Upgrade"
    ],
    "counts": {
-    "MealTicket": 1
+    "MealTicket": 1,
+    "Meat": 1
    },
    "classification": "progression_skip_balancing",
    "copies": 18,
@@ -38283,10 +38463,12 @@
    "name": "Pandora Blade",
    "grants": [
     "PandoraBlade_Item",
-    "Pandora"
+    "Pandora",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -38611,10 +38793,12 @@
   {
    "name": "Golem Arm Crusher",
    "grants": [
-    "GolemCrusher_Item"
+    "GolemCrusher_Item",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -38722,10 +38906,11 @@
   {
    "name": "Gius's Judgement",
    "grants": [
-    "King_Hammer_ItemData"
+    "King_Hammer_ItemData",
+    "WeaponT2"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -39235,8 +39420,10 @@
    "grants": [
     "Fish_Upgrade_Data"
    ],
-   "counts": {},
-   "classification": "filler",
+   "counts": {
+    "Fish": 1
+   },
+   "classification": "progression_skip_balancing",
    "copies": 3,
    "assets": [
     [
@@ -39627,7 +39814,9 @@
   {
    "name": "Azure Torch",
    "grants": [
-    "Torch_Weapon_Item"
+    "Torch_Weapon_Item",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
    "classification": "progression",
@@ -39925,10 +40114,12 @@
   {
    "name": "Crushing Lance",
    "grants": [
-    "CrushingLance_Item"
+    "CrushingLance_Item",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -40272,10 +40463,11 @@
   {
    "name": "Blood Moon",
    "grants": [
-    "VampireHammer_Item"
+    "VampireHammer_Item",
+    "WeaponT2"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -40291,8 +40483,10 @@
    "grants": [
     "Meat_Upgrade"
    ],
-   "counts": {},
-   "classification": "filler",
+   "counts": {
+    "Meat": 1
+   },
+   "classification": "progression_skip_balancing",
    "copies": 3,
    "assets": [
     [
@@ -40442,10 +40636,11 @@
   {
    "name": "Grave Reaper",
    "grants": [
-    "Scythe_ItemData"
+    "Scythe_ItemData",
+    "WeaponT2"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -41145,8 +41340,10 @@
    "grants": [
     "Chicken_Upgrade"
    ],
-   "counts": {},
-   "classification": "filler",
+   "counts": {
+    "Chicken": 1
+   },
+   "classification": "progression_skip_balancing",
    "copies": 2,
    "assets": [
     [
@@ -41728,10 +41925,11 @@
   {
    "name": "Josami Mechanical Mace",
    "grants": [
-    "JosamiMace_Item"
+    "JosamiMace_Item",
+    "WeaponT2"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -42093,10 +42291,12 @@
   {
    "name": "Bipoum the Raging",
    "grants": [
-    "SpikedClub_Item"
+    "SpikedClub_Item",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -42389,10 +42589,12 @@
   {
    "name": "Josami Greatsword",
    "grants": [
-    "JosamiSword_Item"
+    "JosamiSword_Item",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -42532,7 +42734,9 @@
    "name": "True Holy Sword Akunra",
    "grants": [
     "SecretSword",
-    "AkunraDashes"
+    "AkunraDashes",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
    "classification": "progression",
@@ -42548,10 +42752,12 @@
   {
    "name": "Stone Duck Smasher",
    "grants": [
-    "DuckHammer_Item"
+    "DuckHammer_Item",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -42757,10 +42963,12 @@
   {
    "name": "Kintsugi Zweihander",
    "grants": [
-    "Zweihander_Item"
+    "Zweihander_Item",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -42871,10 +43079,12 @@
   {
    "name": "Sin Keeper's Spear",
    "grants": [
-    "GreatSpear_Item"
+    "GreatSpear_Item",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -43115,7 +43325,9 @@
   {
    "name": "Spectral Sword",
    "grants": [
-    "SpectralSword_Item"
+    "SpectralSword_Item",
+    "WeaponT2",
+    "WeaponT3"
    ],
    "counts": {},
    "classification": "progression",
@@ -43259,9 +43471,11 @@
   },
   {
    "name": "Morning Star",
-   "grants": [],
+   "grants": [
+    "WeaponT2"
+   ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -43361,9 +43575,12 @@
   },
   {
    "name": "Diamond Blade",
-   "grants": [],
+   "grants": [
+    "WeaponT2",
+    "WeaponT3"
+   ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -43816,9 +44033,12 @@
   },
   {
    "name": "Holy Sword Unok Replica",
-   "grants": [],
+   "grants": [
+    "WeaponT2",
+    "WeaponT3"
+   ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -43876,9 +44096,12 @@
   },
   {
    "name": "Sturdy Trident",
-   "grants": [],
+   "grants": [
+    "WeaponT2",
+    "WeaponT3"
+   ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -43906,9 +44129,11 @@
   },
   {
    "name": "Black Steel Greataxe",
-   "grants": [],
+   "grants": [
+    "WeaponT2"
+   ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -43921,9 +44146,12 @@
   },
   {
    "name": "Bronze Great Morning Star",
-   "grants": [],
+   "grants": [
+    "WeaponT2",
+    "WeaponT3"
+   ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -43951,9 +44179,12 @@
   },
   {
    "name": "Scaled Greatsword",
-   "grants": [],
+   "grants": [
+    "WeaponT2",
+    "WeaponT3"
+   ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [
@@ -43966,9 +44197,11 @@
   },
   {
    "name": "Silver Longhammer",
-   "grants": [],
+   "grants": [
+    "WeaponT2"
+   ],
    "counts": {},
-   "classification": "useful",
+   "classification": "progression",
    "copies": 1,
    "assets": [
     [

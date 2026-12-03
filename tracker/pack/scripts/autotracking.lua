@@ -29,6 +29,10 @@ function onClear(slot_data)
     reset_items()
     reset_locations()
     QD_AKUNRA_BOOST = not (slot_data and slot_data.akunra == "no_boost") -- no_boost: Akunra is only a sword
+    -- combat logic level: Archipelago sends 0/1/2, the tracker bridge the option's name
+    local cl = slot_data and slot_data.combat_logic
+    QD_COMBAT_LEVEL = ({ [0] = "normal", [1] = "relaxed", [2] = "off" })[cl] or (type(cl) == "string" and cl) or "normal"
+    if qd_mark_dirty then qd_mark_dirty() end
     -- logic level: standard (shortcuts in logic) unless the seed says casual; a manual tracker keeps the toggle as set
     if slot_data and slot_data.logic_level ~= nil then
         local t = Tracker:FindObjectForCode("logic_standard")
@@ -76,7 +80,7 @@ Archipelago:AddLocationHandler("location handler", onLocation)
 if ScriptHost.AddVariableWatch then
     local function apply_uat(store)
         local goal = store:ReadVariable("goal")
-        onClear({ goal = goal, akunra = store:ReadVariable("akunra"), logic_level = store:ReadVariable("logic") })
+        onClear({ goal = goal, akunra = store:ReadVariable("akunra"), logic_level = store:ReadVariable("logic"), combat_logic = store:ReadVariable("combat") })
         local items = store:ReadVariable("items")
         if type(items) == "table" then
             local i = 0
@@ -87,5 +91,5 @@ if ScriptHost.AddVariableWatch then
             for _, id in ipairs(checked) do onLocation(id) end
         end
     end
-    ScriptHost:AddVariableWatch("qd_bridge", { "goal", "akunra", "logic", "items", "checked" }, function(store, changed) apply_uat(store) end)
+    ScriptHost:AddVariableWatch("qd_bridge", { "goal", "akunra", "logic", "combat", "items", "checked" }, function(store, changed) apply_uat(store) end)
 end

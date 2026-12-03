@@ -153,7 +153,8 @@ class QueensDomainWorld(World):
         if self.options.akunra == self.options.akunra.option_no_boost:  # Akunra is only a sword: it no longer counts as 10 dashes
             items = [dict(it, grants=[g for g in it["grants"] if g != "AkunraDashes"]) for it in items]
         self.rules = RuleCompiler(self.player, data["macros"], items, flags,
-                                  alt_routes=self.options.logic_level == self.options.logic_level.option_standard)
+                                  alt_routes=self.options.logic_level == self.options.logic_level.option_standard,
+                                  combat=self.options.combat_logic.current_key)
         self.locked: List[tuple] = []
         self.check_count = 0
         for l in data["locations"]:
@@ -235,5 +236,7 @@ class QueensDomainWorld(World):
             "goal": self.goal_key,
             "goal_requires": self.goal_requires,
             "data_built": world_data()["built"],
-            **self.options.as_dict("flight", "akunra", "knight_gift", "swap_scope", "start_travel", "death_save", "logic_level", "long_quests", "shop", "masteries", "hard_fights", "optional_areas", "death_link"),
+            **self.options.as_dict("flight", "akunra", "knight_gift", "swap_scope", "start_travel", "death_save", "logic_level", "combat_logic", "long_quests", "shop", "masteries", "hard_fights", "optional_areas", "death_link"),
+            "player_xp": [1, 1.5, 2, 3][self.options.player_xp.value],
+            "weapon_xp": [1, 1.5, 2, 3, 5][self.options.weapon_xp.value],
         }
