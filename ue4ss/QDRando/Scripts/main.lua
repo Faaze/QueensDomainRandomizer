@@ -562,7 +562,7 @@ end
 -- runtime pickup class -> the placed pickup whose location it hands out (logic.json "runtime" actors)
 local HANDOVER = { Knight_RustySwordPickup_C = "100_GR/Knight_RustySwordPickup_2" }
 -- pickup class a mastery drops -> the weapon whose mastery it is (evolve/<weapon> in the seed)
-local EVOLVE_DROPS = { TridentKey_02_BP_C = "TridentKeyTrident_Item" }
+local EVOLVE_DROPS = { TridentKey_02_BP_C = "TridentKeyTrident_Item", JarHammerTreasure_Pickup_C = "JarHammer_Item" }
 
 local spawn_queue = {}     -- pickups that loaded before the save's binding was known: object paths
 local function on_pickup_spawned(pickup)
@@ -602,8 +602,9 @@ local function on_pickup_spawned(pickup)
         log(ok and ("hand-over " .. cls .. " swapped") or ("hand-over swap failed: " .. tostring(err)))
         return
     end
-    -- masteries that break the weapon and drop their result as a pickup (the Trident drops the Ruby Trident Head;
-    -- "DoEvo Weapon Swap" never runs for it, 2026-12-02)
+    -- masteries that break the weapon and drop their result as a pickup (the Trident drops the Ruby Trident Head, the
+    -- Jar Club the Jigeki symbol;
+    -- "DoEvo Weapon Swap" never runs for them, 2026-12-02)
     local weapon = EVOLVE_DROPS[cls]
     local m = weapon and by_evolve[weapon]
     if m and m.item and not m.done then

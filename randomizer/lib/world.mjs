@@ -382,12 +382,15 @@ export function buildWorld(root) {
   const CD = fs.existsSync(path.join(root, 'data/probe/combat_data.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'data/probe/combat_data.json'), 'utf8')).items : {};
   const STARTERS = new Set(['RustySword_Item', 'JarHammer_Item', 'BasicSpear_Item', 'WoodClub_Item', 'Rusted_LongHammer_Item', 'RustedGreatSword_Item',
     'Rusted_LeafBlade_Item', 'Rusted_GreatAxe_Item', 'Rusted_Great_MorningStar_Item']);
+  const BREAKS = new Set(['JarHammer_Item', 'TridentKeyTrident_Item']);
   for (const it of items.values()) {
     const a = (it.assets || [])[0]?.[0]; const d = a && CD[a];
     if (!d || !d.Weapon || d.EquipSlot !== 'ItemEquipSlotType::NewEnumerator3') continue;
     const tags = d.ItemTags || [];
     if (d['Consumes Battery'] || tags.includes('ItemTags.EnergyWeapon') || tags.includes('ItemTags.FlyingSword') || a === 'ParryShield_Item') continue;
-    it.weapon = STARTERS.has(a) ? 'starter' : 'melee';
+    // the Jar Club and the Trident break when mastered (into the Jigeki symbol / the Ruby Trident Head): never a
+    // starting weapon, or a player who masters their only weapon is left with none
+    it.weapon = BREAKS.has(a) ? 'breaks' : STARTERS.has(a) ? 'starter' : 'melee';
   }
   // every copy of a progression item counts as progression
   for (const l of locations) if (!l.event) l.vanilla.classification = items.get(l.vanilla.name).classification;
