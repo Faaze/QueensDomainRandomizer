@@ -418,23 +418,25 @@ end
 -- NPC, ghost, boss and event rewards: one location per pickup class (spawn/<Class>), except Chef Gagi's six
 -- pizzas, which are told apart by the reward index SetUpReward is called with.
 local function reward_for_class(cls) local l = by_spawn[cls]; return l, l and #l or 0 end
+local last_setup = nil   -- { npc, index, t }: the last NPC_MultiReward_Base SetUpReward call (pre-hook)
+-- which of several locations sharing a reward class this NPC's reward index is (Chef Gagi's six pizzas)
+local function reward_ordinal(npc, index, cls)
+    local ord = 0
+    local rl = npc.RewardList
+    for i = 1, (index or 0) + 1 do
+        local entry = rl[i]
+        local c = entry and entry["ItemPickup_2_3C01E2484933689ED08E15911CC55E43"]
+        if c and c:IsValid() and c:GetFName():ToString() == cls then ord = ord + 1 end
+    end
+    return math.max(ord, 1)
+end
 local function on_set_up_reward(npc, index)
     local reward = npc["Reward Actor"]
     if not reward or not reward:IsValid() then return end
     local cls = class_name(reward)
     local list, n = reward_for_class(cls)
     if n == 0 then return end
-    local ord = 1
-    if n > 1 then
-        ord = 0
-        local rl = npc.RewardList
-        for i = 1, (index or 0) + 1 do
-            local entry = rl[i]
-            local c = entry and entry["ItemPickup_2_3C01E2484933689ED08E15911CC55E43"]
-            if c and c:IsValid() and c:GetFName():ToString() == cls then ord = ord + 1 end
-        end
-        if ord < 1 then ord = 1 end
-    end
+    local ord = n > 1 and reward_ordinal(npc, index, cls) or 1
     local item = list[ord]
     if item then
         swap_contents(reward, item)
@@ -473,6 +475,7 @@ local function stand_in_class()
     if not cls and LoadAsset then LoadAsset("/Game/Items/Consumables/WeaponXPOrb/WeaponXPPotion_Pickup_Bp.WeaponXPPotion_Pickup_Bp"); cls = find(STAND_IN_CLASS) end
     return cls
 end
+local making_stand_in = false   -- set while the mod spawns its own stand-in (the creation hook leaves it alone)
 local function make_stand_in(pedestal, path, key, item)
     local cls = stand_in_class()
     if not cls then log("stand-in: pickup class not loaded yet") return false end
@@ -482,7 +485,10 @@ local function make_stand_in(pedestal, path, key, item)
     local base = pedestal:K2_GetActorLocation()
     local z = math.min(at.Z, base.Z + STAND_IN_LIFT)
     local xf = { Rotation = { X = 0, Y = 0, Z = 0, W = 1 }, Translation = { X = at.X, Y = at.Y, Z = z }, Scale3D = { X = 1, Y = 1, Z = 1 } }
-    local actor = GS:BeginDeferredActorSpawnFromClass(pedestal, cls, xf, 1, nil)
+    making_stand_in = true
+    local okS, actor = pcall(function() return GS:BeginDeferredActorSpawnFromClass(pedestal, cls, xf, 1, nil) end)
+    making_stand_in = false
+    if not okS then actor = nil end
     if not actor or not actor:IsValid() then log("stand-in: spawn failed at " .. key) return false end
     local sp = obj_path(actor)
     stand_in_paths[sp] = true          -- before FinishSpawning: the spawn handler must leave it alone
@@ -596,14 +602,68 @@ local BOSS_REWARDS = {
 }
 -- pickup class a mastery drops -> the weapon whose mastery it is (evolve/<weapon> in the seed)
 local EVOLVE_DROPS = { TridentKey_02_BP_C = "TridentKeyTrident_Item", JarHammerTreasure_Pickup_C = "JarHammer_Item" }
+-- Diagnostics (2026-12-02: some NPC rewards gave the vanilla item as well as the seed item): what a runtime reward
+-- pickup holds at the moment it is picked up
+local function log_grants(pickup)
+    if not pickup or not pickup:IsValid() then return end
+    local cls = pickup:GetClass():GetFName():ToString()
+    if not (HANDOVER[cls] or BOSS_REWARDS[cls] or EVOLVE_DROPS[cls] or by_spawn[cls]) then return end
+    local names = {}
+    pcall(function() pickup.ItemsToGrant:ForEach(function(k, v) local n = "?"; pcall(function() n = k:get():ToString():match("([%w_]+)$") end); names[#names + 1] = n .. " x" .. tostring(v:get()) end) end)
+    log("picked up " .. cls .. ": " .. (#names > 0 and table.concat(names, ", ") or "(nothing)"))
+end
+
 
 local spawn_queue = {}     -- pickups that loaded before the save's binding was known: object paths
 -- pickups the spawn handler has seen (by object path): it runs 50 ms after a pickup appears, and when an NPC hands
 -- the pickup straight over (Aganmi's necklace, 2026-12-02) the Pickup pre-hook runs it first, before the grant
 local spawn_seen, spawn_seen_n = {}, 0
+local pending_visual = {}   -- pickups swapped at creation: path -> item, their model is set by the delayed handler
+
+-- The item a runtime reward pickup of this class holds, or nil when it is not one: hand-overs, story boss rewards,
+-- mastery drops and NPC / event rewards (spawn/<Class>; several locations of one class need the last SetUpReward).
+local function runtime_item(cls)
+    local h = HANDOVER[cls] and placements[HANDOVER[cls]]
+    if h then return h, "hand-over" end
+    local boss = BOSS_REWARDS[cls]
+    if boss and placements[boss[1]] then return boss.empty and EMPTY or placements[boss[1]], "boss reward" end
+    local weapon = EVOLVE_DROPS[cls]
+    local m = weapon and by_evolve[weapon]
+    if m and m.item and not m.done then m.done = true; return m.item, "mastery drop" end
+    local list, n = reward_for_class(cls)
+    if n == 1 then return list[1], "reward" end
+    if n > 1 and last_setup and os.clock() - last_setup.t < 2 and last_setup.npc:IsValid() then
+        return list[reward_ordinal(last_setup.npc, last_setup.index, cls)], "reward"
+    end
+    return nil
+end
+
+-- Called as the object is created (NotifyOnNewObject), before the game can hand it over: NPCs spawn a reward and
+-- pick it up for you within a frame or two, faster than the delayed handler (Aganmi, Erma, 2026-12-02). Only the
+-- contents change here (its mesh does not exist yet); the delayed handler sets the model.
+local function swap_at_creation(obj)
+    if making_stand_in or pending_pedestal then return end   -- our own stand-ins; a meal pedestal's food
+    local cls = obj:GetClass():GetFName():ToString()
+    if not (HANDOVER[cls] or BOSS_REWARDS[cls] or EVOLVE_DROPS[cls] or by_spawn[cls]) then return end
+    if rando_state() ~= "on" then return end
+    local item, what = runtime_item(cls)
+    if not item then return end
+    local path = obj_path(obj)
+    swap_contents(obj, item, true)
+    pending_visual[path] = item
+    spawn_seen[path] = true; spawn_seen_n = spawn_seen_n + 1
+    log(what .. " " .. cls .. " -> " .. tostring(item.name or item.item or (item.empty and "(emptied)")) .. " (at creation)")
+end
+
 local function on_pickup_spawned(pickup)
     if not pickup or not pickup:IsValid() then return end
     local seen_path = obj_path(pickup)
+    local pv = pending_visual[seen_path]
+    if pv then
+        pending_visual[seen_path] = nil
+        if not pv.empty then pcall(set_visual, pickup, pv) end
+        return
+    end
     if spawn_seen[seen_path] then return end
     local st = rando_state()
     if st == nil then spawn_queue[#spawn_queue + 1] = seen_path return end   -- handled once the save is known
@@ -918,20 +978,39 @@ local HOOKS = {
     { fn = "/Game/Blueprints/ItemPickup_Base.ItemPickup_Base_C:Pickup", pre = function(self)
           local o = self:get()
           if o and o:IsValid() and not spawn_seen[obj_path(o)] then pcall(on_pickup_spawned, o) end   -- picked up within 50 ms
-          on_stand_in_pickup(o); on_any_pickup(o)
+          log_grants(o); on_stand_in_pickup(o); on_any_pickup(o)
       end },
-    { fn = "/Game/Items/Upgrades/SharedContent/Food_Pickup_Base.Food_Pickup_Base_C:Pickup", pre = function(self) on_any_pickup(self:get()) end },
+    { fn = "/Game/Items/Upgrades/SharedContent/Food_Pickup_Base.Food_Pickup_Base_C:Pickup", pre = function(self)
+          local o = self:get()
+          if o and o:IsValid() and not spawn_seen[obj_path(o)] and not pending_pedestal then pcall(on_pickup_spawned, o) end
+          log_grants(o); on_any_pickup(o)
+      end },
+    { fn = "/Game/Items/Treasure/Shared/TreasurePickup_Base.TreasurePickup_Base_C:Pickup", pre = function(self)
+          local o = self:get()
+          if o and o:IsValid() and not spawn_seen[obj_path(o)] then pcall(on_pickup_spawned, o) end
+          log_grants(o)
+      end },
     { fn = "/Game/Items/KeyItems/Mealticket/mealticket_BP.mealticket_BP_C:Pickup", pre = function(self) on_any_pickup(self:get()) end },
+    -- (no "post" hooks: they never run in this game, 2026-12-02; a pre-hook plus a short delay instead)
     { fn = "/Game/NPCs/NPC_MultiReward_Base.NPC_MultiReward_Base_C:SetUpReward",
-      post = function(self, index) on_set_up_reward(self:get(), index and index:get()) end },
-    { fn = "/Game/Blueprints/Shop/ShopEntry.ShopEntry_C:Refresh", post = function(self) mark_entry(self:get()) end },
+      pre = function(self, index)
+          local npc, idx = self:get(), index and index:get()
+          last_setup = { npc = npc, index = idx, t = os.clock() }
+          ExecuteWithDelay(30, function() ExecuteInGameThread(function()
+              if npc:IsValid() then local ok, err = pcall(on_set_up_reward, npc, idx); if not ok then log("reward setup: " .. tostring(err)) end end
+          end) end)
+      end },
+    { fn = "/Game/Blueprints/Shop/ShopEntry.ShopEntry_C:Refresh", pre = function(self)
+          local e = self:get()
+          ExecuteWithDelay(30, function() ExecuteInGameThread(function() if e:IsValid() then pcall(mark_entry, e) end end) end)
+      end },
     -- After a purchase the shop menu keeps showing the copies of the listings it made when it opened: the next unit's
     -- seed item and newly unlocked listings (a weapon's capacity listing) only appeared after reopening. Rewrite the
     -- stock right away and rebuild the menu's list ("Refresh List" rebuilds the entries from the stock table).
     { fn = "/Game/Blueprints/Shop/ShopMenu.ShopMenu_C:Refresh Post Transaction",
-      post = function(self)
+      pre = function(self)
           local menu = self:get()
-          ExecuteWithDelay(50, function() ExecuteInGameThread(function()
+          ExecuteWithDelay(150, function() ExecuteInGameThread(function()
               local ok, err = pcall(shop_tick)
               if not ok then log("shop refresh: " .. tostring(err)) end
               if menu and menu:IsValid() then
@@ -941,7 +1020,11 @@ local HOOKS = {
           end) end)
       end },
     { fn = "/Game/Player/PlayerStatsAndUtils.PlayerStatsAndUtils_C:DoEvo Weapon Swap",
-      post = function(self, item) local w = item and item:get(); if w and w:IsValid() then on_evolve(w) end end },
+      pre = function(self, item)
+          local w = item and item:get()
+          if not (w and w:IsValid()) then return end
+          ExecuteWithDelay(300, function() ExecuteInGameThread(function() local ok, err = pcall(on_evolve, w); if not ok then log("mastery: " .. tostring(err)) end end) end)
+      end },
 }
 local hooks_left = #HOOKS
 
@@ -1055,6 +1138,8 @@ end
 load_seed()
 load_given()
 NotifyOnNewObject("/Game/Blueprints/ItemPickup_Base.ItemPickup_Base_C", function(obj)
+    local okc, errc = pcall(swap_at_creation, obj)
+    if not okc then log("swap at creation: " .. tostring(errc)) end
     ExecuteWithDelay(50, function() ExecuteInGameThread(function()
         local ok, err = pcall(on_pickup_spawned, obj)
         if not ok then log("spawn handler: " .. tostring(err)) end
