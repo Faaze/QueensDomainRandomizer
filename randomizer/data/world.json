@@ -174,7 +174,7 @@
   ],
   "ending4": null
  },
- "built": "2026-12-02",
+ "built": "2026-12-03",
  "goals": {
   "ending1": {
    "name": "Ending 1: defeat Queen Siraatsu",
@@ -20677,7 +20677,8 @@
     "area:au",
     "count_gated",
     "optional_area",
-    "event"
+    "event",
+    "unreachable_vanilla"
    ],
    "requires": "RuneVisionCharm & RuneVisionUnlock1 & RuneVisionUnlock2 & RuneVisionUnlock3 & RuneVisionUnlock4 & Skull>=69 & TridentKey_00_Data & TridentKey_01_Data & TridentKey_02_Data & TridentKey_03_Data & TridentKey_04_Data & Dash>=1 & BarricadeBroken",
    "event": true,
@@ -20696,8 +20697,8 @@
     ],
     "event": "SkullRitual"
    },
-   "vanillaSphere": 26,
-   "depth": 0.963,
+   "vanillaSphere": null,
+   "depth": 1,
    "longName": "Ancient World: the skull ritual behind the skull door (all 69 Silver Etched Skulls)"
   },
   {
@@ -33321,7 +33322,7 @@
     "treasure",
     "unreachable_vanilla"
    ],
-   "requires": "AltRoutes & Dash>=10 & BarricadeBroken | Merchant_Door_Key_Item & StoneDuckShopUnlock & BarricadeBroken",
+   "requires": "AltRoutes & Dash>=10 & BarricadeBroken | Merchant_Door_Key_Item & StoneDuckShopUnlock & Dash>=4 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -33488,7 +33489,7 @@
    "area": "umbada",
    "areaName": "Umbada's Islet",
    "n": 4,
-   "name": "Umbada's Islet - Yellow Chest 1",
+   "name": "Umbada's Islet - Umbada's Gift (1000 coins spent)",
    "label": "Spend 1000 coins at Umbada's → Merchant's Chest Key (opens his yellow chests)",
    "kind": "event",
    "level": null,
@@ -33548,9 +33549,10 @@
    "tags": [
     "pickup",
     "area:umbada",
-    "skull"
+    "skull",
+    "unreachable_vanilla"
    ],
-   "requires": "SkullFlight & StoneDuckShopUnlock & BarricadeBroken",
+   "requires": "AltRoutes & Dash>=10 & BarricadeBroken | Merchant_Door_Key_Item & StoneDuckShopUnlock & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -33584,8 +33586,8 @@
     "event": null,
     "guids": []
    },
-   "vanillaSphere": 20,
-   "depth": 0.741,
+   "vanillaSphere": null,
+   "depth": 1,
    "longName": "Umbada's Islet: Silver Etched Skull 08",
    "id": 7410563
   },
@@ -33594,7 +33596,7 @@
    "area": "umbada",
    "areaName": "Umbada's Islet",
    "n": 96,
-   "name": "Umbada's Islet - Yellow Chest 2",
+   "name": "Umbada's Islet - Yellow Chest",
    "label": "Mr Quackers · Umbada’s yellow chest",
    "kind": "pickup",
    "level": null,
@@ -33604,7 +33606,7 @@
     "optional_area",
     "unreachable_vanilla"
    ],
-   "requires": "AltRoutes & Merchant_Chest_Key_Item & Dash>=10 & BarricadeBroken | Merchant_Chest_Key_Item & Merchant_Door_Key_Item & StoneDuckShopUnlock & BarricadeBroken",
+   "requires": "AltRoutes & Merchant_Chest_Key_Item & Dash>=10 & BarricadeBroken | Merchant_Chest_Key_Item & Merchant_Door_Key_Item & StoneDuckShopUnlock & Dash>=1 & BarricadeBroken",
    "event": false,
    "flags": [],
    "siblings": 1,
@@ -33793,9 +33795,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "acc_allresists",
     "index": 1,
@@ -33841,9 +33843,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "acc_attack",
     "index": 1,
@@ -33889,9 +33891,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "acc_defense",
     "index": 1,
@@ -33937,9 +33939,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_MorningStar",
     "index": 1,
@@ -33985,9 +33987,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_NeedleRapier",
     "index": 1,
@@ -34033,9 +34035,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_SimpleAxe",
     "index": 1,
@@ -34081,9 +34083,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_cestus",
     "index": 1,
@@ -34129,9 +34131,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_wind",
     "index": 1,
@@ -34177,9 +34179,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "acc_attack_1",
     "index": 1,
@@ -34225,9 +34227,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "acc_defense_1",
     "index": 1,
@@ -34273,9 +34275,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_diamondblade",
     "index": 1,
@@ -34321,9 +34323,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_spikeshield",
     "index": 1,
@@ -34369,9 +34371,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "acc_trw_cooldown",
     "index": 1,
@@ -34419,9 +34421,9 @@
     ],
     "classification": "progression"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "key_tridentkey_3",
     "index": 1,
@@ -34467,9 +34469,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_light",
     "index": 1,
@@ -34515,9 +34517,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_magicwarhammer",
     "index": 1,
@@ -34563,9 +34565,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_vampirescimitar",
     "index": 1,
@@ -34613,9 +34615,9 @@
     ],
     "classification": "progression"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "key_sz_door_red",
     "index": 1,
@@ -34661,9 +34663,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_energysword",
     "index": 1,
@@ -34709,9 +34711,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_heavyriflegun",
     "index": 1,
@@ -34759,9 +34761,9 @@
     ],
     "classification": "progression"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "upgrade_energycap_half",
     "index": 1,
@@ -34807,9 +34809,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "runecharm_food",
     "index": 1,
@@ -34855,9 +34857,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "runecharm_egg",
     "index": 1,
@@ -34903,9 +34905,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "runecharm_skull",
     "index": 1,
@@ -34951,9 +34953,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "runecharm_chest",
     "index": 1,
@@ -34999,9 +35001,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "runecharm_lizer",
     "index": 1,
@@ -35047,9 +35049,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "runecharm_sci",
     "index": 1,
@@ -35095,9 +35097,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_axe",
     "index": 1,
@@ -35143,9 +35145,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_axe",
     "index": 2,
@@ -35191,9 +35193,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_axe",
     "index": 3,
@@ -35239,9 +35241,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_basic_dagger",
     "index": 1,
@@ -35287,9 +35289,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_basic_dagger",
     "index": 2,
@@ -35335,9 +35337,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_basic_dagger",
     "index": 3,
@@ -35383,9 +35385,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_chakram",
     "index": 1,
@@ -35431,9 +35433,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_chakram",
     "index": 2,
@@ -35479,9 +35481,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_disease_dagger",
     "index": 1,
@@ -35527,9 +35529,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_disease_dagger",
     "index": 2,
@@ -35575,9 +35577,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_disease_dagger",
     "index": 3,
@@ -35623,9 +35625,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_energydagger",
     "index": 1,
@@ -35671,9 +35673,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_energydagger",
     "index": 2,
@@ -35719,9 +35721,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_grenade",
     "index": 1,
@@ -35767,9 +35769,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_grenade",
     "index": 2,
@@ -35815,9 +35817,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_heavy_dagger",
     "index": 1,
@@ -35863,9 +35865,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_heavy_dagger",
     "index": 2,
@@ -35911,9 +35913,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_heavy_dagger",
     "index": 3,
@@ -35959,9 +35961,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_homing_dagger",
     "index": 1,
@@ -36007,9 +36009,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_homing_dagger",
     "index": 2,
@@ -36055,9 +36057,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_homing_dagger",
     "index": 3,
@@ -36103,9 +36105,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_king_dagger",
     "index": 1,
@@ -36151,9 +36153,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_king_dagger",
     "index": 2,
@@ -36199,9 +36201,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_king_dagger",
     "index": 3,
@@ -36247,9 +36249,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_magicfire_dagger",
     "index": 1,
@@ -36295,9 +36297,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_magicfire_dagger",
     "index": 2,
@@ -36343,9 +36345,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_magicfire_dagger",
     "index": 3,
@@ -36391,9 +36393,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_needle",
     "index": 1,
@@ -36439,9 +36441,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_needle",
     "index": 2,
@@ -36487,9 +36489,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_needle",
     "index": 3,
@@ -36535,9 +36537,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_ow_weaken_dagger",
     "index": 1,
@@ -36583,9 +36585,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_ow_weaken_dagger",
     "index": 2,
@@ -36631,9 +36633,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_para_dagger",
     "index": 1,
@@ -36679,9 +36681,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_para_dagger",
     "index": 2,
@@ -36727,9 +36729,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_para_dagger",
     "index": 3,
@@ -36775,9 +36777,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_poison_dagger",
     "index": 1,
@@ -36823,9 +36825,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_poison_dagger",
     "index": 2,
@@ -36871,9 +36873,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_poison_dagger",
     "index": 3,
@@ -36919,9 +36921,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_tech_dagger",
     "index": 1,
@@ -36967,9 +36969,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_tech_dagger",
     "index": 2,
@@ -37015,9 +37017,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_tech_dagger",
     "index": 3,
@@ -37063,9 +37065,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_vampire_dagger",
     "index": 1,
@@ -37111,9 +37113,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_vampire_dagger",
     "index": 2,
@@ -37159,9 +37161,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_vampire_dagger",
     "index": 3,
@@ -37207,9 +37209,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_flingsword_shop",
     "index": 1,
@@ -37255,9 +37257,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_jarhammer_shop",
     "index": 1,
@@ -37303,9 +37305,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_rustyspear_shop",
     "index": 1,
@@ -37351,9 +37353,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_rustysword_shop",
     "index": 1,
@@ -37399,9 +37401,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_tridentkeytrident_shop",
     "index": 1,
@@ -37447,9 +37449,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_woodclub_shop",
     "index": 1,
@@ -37495,9 +37497,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_rusted_greataxe_shop",
     "index": 1,
@@ -37543,9 +37545,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_rusted_morningstar_shop",
     "index": 1,
@@ -37591,9 +37593,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_rusted_leafblade_shop",
     "index": 1,
@@ -37639,9 +37641,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_rusted_greatsword_shop",
     "index": 1,
@@ -37687,9 +37689,9 @@
     ],
     "classification": "useful"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "wep_rusted_hammer_shop",
     "index": 1,
@@ -37735,9 +37737,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_shop_stone_block",
     "index": 1,
@@ -37783,9 +37785,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_shop_stone_block",
     "index": 2,
@@ -37831,9 +37833,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_shop_stone_block",
     "index": 3,
@@ -37879,9 +37881,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_shop_stone_block",
     "index": 4,
@@ -37927,9 +37929,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_shop_stone_block",
     "index": 5,
@@ -37975,9 +37977,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_shop_stone_block",
     "index": 6,
@@ -38023,9 +38025,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_shop_stone_block",
     "index": 7,
@@ -38071,9 +38073,9 @@
     ],
     "classification": "filler"
    },
-   "x": 7584,
-   "y": 33410,
-   "z": 3001,
+   "x": 5892,
+   "y": 46214,
+   "z": 2341,
    "game": {
     "shopKey": "trw_shop_stone_block",
     "index": 8,

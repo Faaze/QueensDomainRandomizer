@@ -16080,14 +16080,14 @@
    {
     "name": "Umbada's Islet - Star Lizard 2",
     "access_rules": [
-     "$qd_access|214"
+     "$qd_access|215"
     ],
     "sections": [
      {
       "name": "Item",
       "item_count": 1,
       "access_rules": [
-       "$qd_access|214"
+       "$qd_access|215"
       ]
      }
     ],
@@ -16101,28 +16101,6 @@
    },
    {
     "name": "Umbada's Islet - Miniboss: Forgotten Sentinel",
-    "access_rules": [
-     "$qd_access|214"
-    ],
-    "sections": [
-     {
-      "name": "Item",
-      "item_count": 1,
-      "access_rules": [
-       "$qd_access|214"
-      ]
-     }
-    ],
-    "map_locations": [
-     {
-      "map": "umbada",
-      "x": 442,
-      "y": 729
-     }
-    ]
-   },
-   {
-    "name": "Umbada's Islet - Yellow Chest 1",
     "access_rules": [
      "$qd_access|215"
     ],
@@ -16138,13 +16116,13 @@
     "map_locations": [
      {
       "map": "umbada",
-      "x": 619,
-      "y": 1239
+      "x": 442,
+      "y": 729
      }
     ]
    },
    {
-    "name": "Umbada's Islet - Silver Etched Skull",
+    "name": "Umbada's Islet - Umbada's Gift (1000 coins spent)",
     "access_rules": [
      "$qd_access|216"
     ],
@@ -16160,13 +16138,35 @@
     "map_locations": [
      {
       "map": "umbada",
+      "x": 619,
+      "y": 1239
+     }
+    ]
+   },
+   {
+    "name": "Umbada's Islet - Silver Etched Skull",
+    "access_rules": [
+     "$qd_access|215"
+    ],
+    "sections": [
+     {
+      "name": "Item",
+      "item_count": 1,
+      "access_rules": [
+       "$qd_access|215"
+      ]
+     }
+    ],
+    "map_locations": [
+     {
+      "map": "umbada",
       "x": 698,
       "y": 1239
      }
     ]
    },
    {
-    "name": "Umbada's Islet - Yellow Chest 2",
+    "name": "Umbada's Islet - Yellow Chest",
     "access_rules": [
      "$qd_access|217"
     ],
@@ -16190,21 +16190,21 @@
    {
     "name": "Umbada's Islet - Chest",
     "access_rules": [
-     "$qd_access|214"
+     "$qd_access|215"
     ],
     "sections": [
      {
       "name": "Item 1",
       "item_count": 1,
       "access_rules": [
-       "$qd_access|214"
+       "$qd_access|215"
       ]
      },
      {
       "name": "Item 2",
       "item_count": 1,
       "access_rules": [
-       "$qd_access|214"
+       "$qd_access|215"
       ]
      }
     ],
@@ -16856,8 +16856,8 @@
     "map_locations": [
      {
       "map": "umbada",
-      "x": 777,
-      "y": 160
+      "x": 633,
+      "y": 1247
      }
     ]
    }

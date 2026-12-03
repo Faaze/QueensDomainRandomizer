@@ -139,6 +139,7 @@ local function template_of(path)    -- "/Game/.../X.X_C:MeshTemplate_GEN_VARIABL
     return nil
 end
 
+local MIN_VISUAL = 14   -- cm: smallest radius a swapped-in model is shown at
 local function set_visual(pickup, item)
     for _, a in ipairs(item.assets or {}) do
         local cls = VISUALS[a[1]]
@@ -150,6 +151,16 @@ local function set_visual(pickup, item)
                 if mesh and mesh:IsValid() then
                     g:SetStaticMesh(mesh)
                     g:SetRelativeScale3D(tmpl.RelativeScale3D)   -- always copy the scale (grimoire -> tiny pineapple)
+                    -- some models are tiny (charms, keys): make them at least MIN_VISUAL cm in radius so they can be
+                    -- seen in a chest or on the ground (the Data Charm was all but invisible, 2026-12-02)
+                    pcall(function()
+                        local sc = tmpl.RelativeScale3D
+                        local r = mesh:GetBounds().SphereRadius * math.max(sc.X, sc.Y, sc.Z)
+                        if r > 0 and r < MIN_VISUAL then
+                            local k = MIN_VISUAL / r
+                            g:SetRelativeScale3D({ X = sc.X * k, Y = sc.Y * k, Z = sc.Z * k })
+                        end
+                    end)
                     return true
                 end
             end

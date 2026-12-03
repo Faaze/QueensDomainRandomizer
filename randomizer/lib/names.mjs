@@ -19,6 +19,7 @@ export function what(l) {
     return t.replace(/^(\w+( \w+)?): /, (m, a) => a[0] + a.slice(1).toLowerCase() + ': ').replace(/ \(.*$/, '').replace(/ with the .*$/, '').replace(/ — .*$/, '').replace(/ → .*$/, '');
   if (/^KEY: /.test(t)) return t.slice(5).replace(/ \(.*$/, '').replace(/ \d+$/, '') + ' Spot';
   if (/^Chest \d+/.test(t) || l.kind === 'chest') return /Brass/.test(t) ? 'Brass Chest' : 'Chest';
+  if (/^Spend \d+ coins at Umbada/.test(t)) return "Umbada's Gift (1000 coins spent)";
   if (/yellow chest|Mr Quackers/.test(t)) return 'Yellow Chest';
   if (/^Silver Etched Skull/.test(t)) return 'Silver Etched Skull';
   if (/^Orbewa Egg/.test(t)) return 'Orbewa Egg';

@@ -54,6 +54,25 @@ def level_tris(name):
     return _tri_cache[name]
 
 
+NAV_MAPS = {'umbada'}     # maps drawn over the walkable-floor data too (tracker/export-nav.mjs)
+_nav = None
+
+
+def nav_polys(x0, x1, y0, y1):
+    """Walkable-floor polygons whose centre lies in the box: [(points (k, 2), height)]."""
+    global _nav
+    if _nav is None:
+        N = json.load(open(os.path.join(ROOT, 'data', 'cache', 'navigation-floor.json')))
+        pts = np.array(N['points'], np.float32).reshape(-1, 2)
+        _nav = [(pts[s:s + c], h) for s, c, h in zip(N['starts'], N['counts'], N['heights'])]
+    out = []
+    for poly, h in _nav:
+        cx, cy = poly[:, 0].mean(), poly[:, 1].mean()
+        if x0 <= cx <= x1 and y0 <= cy <= y1:
+            out.append((poly, h))
+    return out
+
+
 def ramp(t):
     """Height colour for floors: deep blue-teal (low) -> sea green -> pale sand (high)."""
     stops = [(0.0, (46, 70, 104)), (0.35, (58, 122, 132)), (0.7, (132, 172, 128)), (1.0, (226, 214, 160))]
@@ -116,6 +135,13 @@ def render(key, title, levels, locs, marks, out):
         blo, bhi = gz_lo[cx, cy], gz_hi[cx, cy]
         k = (hi[:, 2] >= blo) & (lo[:, 2] <= bhi)
         tris.append(t[k]); mids.append(gz_mid[cx, cy][k])
+    # walkable floor from the navigation data, for maps whose ground is landscape terrain the mesh export lacks
+    if key in NAV_MAPS:
+        for poly, z in nav_polys(x0, x1, y0, y1):
+            cx = int(min(max((poly[:, 0].mean() - x0) // CELL, 0), gz_lo.shape[0] - 1))
+            cy = int(min(max((poly[:, 1].mean() - y0) // CELL, 0), gz_lo.shape[1] - 1))
+            if gz_lo[cx, cy] <= z <= gz_hi[cx, cy]:
+                d.polygon([((px - x0) * sc, (py - y0) * sc) for px, py in poly], fill=ramp((z - z0) / max(1.0, z1 - z0)))
     if tris:
         tv = np.concatenate(tris)
         n = np.cross(tv[:, 1] - tv[:, 0], tv[:, 2] - tv[:, 0])

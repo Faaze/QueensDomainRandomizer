@@ -241,6 +241,8 @@ export function buildWorld(root) {
     const S = read('data/probe/shop_stock.json').Stock;
     const str = read('data/probe/strings_en.json');
     const shopArea = route.areas.find(a => a.key === 'umbada');
+    // pins at Umbada herself (her listings' stops), not the area's first stop (a Star Lizard up on a cliff)
+    const shopAt = shopArea.stops.find(s => /^SHOP: /.test(s.label)) || shopArea.stops[0];
     const base = normalizeExpr((shopArea.stops.find(s => /Cestus/.test(s.label)) || {}).logicRequires || 'StoneDuckShopUnlock');
     const UNLOCK = { PuwemaRapier_Item: 'Mastered_Rusted_LeafBlade', RuneVisionCharm: 'RuneVisionCharm', SecretSword: 'SecretSword', JarHammerTreasure_Data: 'JarHammerTreasure_Data',
       BasicSpearEvolved_Item: 'Mastered_BasicSpear', RustedSwordEvolved_Item: 'Mastered_RustySword', TridentKey_02_Data: 'TridentKey_02_Data', WoodClubEvolved_Item: 'Mastered_WoodClub',
@@ -269,7 +271,7 @@ export function buildWorld(root) {
         locations.push({ key: `shop:${k}${N > 1 ? '#' + j : ''}`, area: 'umbada', areaName: shopArea.name, n: `shop-${k}${N > 1 ? '-' + j : ''}`,
           name: `Umbada's Shop: ${nm}${cap ? ` capacity (${j}/${N})` : N > 1 ? ` (${j}/${N})` : ''}`, label: `SHOP: ${nm}`, kind: 'shop', level: '140_GR_ShopIsleOnly', tags: ['shop', 'area:umbada', `shop_level:${e.RequiredProgression}`],
           requires: normalizeExpr([reqBase, coinReq(j)].filter(Boolean).join(' & ')), event: false, flags: [], price: e.Price, chainCost: e.Price * j, shopLevel: e.RequiredProgression,
-          vanilla: { name: vname, grants: token ? [token] : [], counts: {}, assets: (e.ItemsToGrant || []).map(([ip, c]) => [ip.split('.').pop(), c]) }, x: shopArea.stops[0]?.x, y: shopArea.stops[0]?.y, z: shopArea.stops[0]?.z,
+          vanilla: { name: vname, grants: token ? [token] : [], counts: {}, assets: (e.ItemsToGrant || []).map(([ip, c]) => [ip.split('.').pop(), c]) }, x: shopAt?.x, y: shopAt?.y, z: shopAt?.z,
           game: { shopKey: k, index: j, level: e.RequiredProgression || 0, actors: [`shop/${k}#${j}`] } }); // QDRando logs a purchase as level 'shop', actor '<key>#<unit>'
       }
     }

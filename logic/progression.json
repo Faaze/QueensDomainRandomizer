@@ -2951,8 +2951,8 @@
    "actor": "140_GR_ShopIsleOnly/Lizer_Potion_Spawner7",
    "exclusive": true,
    "ignore_level_entry": true,
-   "requires": "@UmbadaIsland",
-   "why": "Star Lizard: Umbada's island (outside the hut): 10 wind dashes (Akunra), or teleport into the hut with a duck figurine and open the hut door from inside with Umbada's Trading Outpost Key (player-confirmed 2026-12-01; flight does not reach it).",
+   "requires": "@UmbadaIsland & Dash>=4",
+   "why": "Star Lizard: Umbada's island (outside the hut): 10 wind dashes (Akunra), or teleport into the hut with a duck figurine and open the hut door from inside with Umbada's Trading Outpost Key (player-confirmed 2026-12-01; flight does not reach it). High on a cliff: 4 dashes once on the island (player 2026-12-02).",
    "confidence": "player"
   },
   {
@@ -2999,11 +2999,19 @@
    "confidence": "player"
   },
   {
+   "actor": "140_GR_ShopIsleOnly/SkullKeyRelic_BP22_2",
+   "exclusive": true,
+   "ignore_level_entry": true,
+   "requires": "@UmbadaIsland",
+   "why": "Silver Etched Skull 08: outside Umbada's hut, an easy grab once the island is open (Trading Outpost Key from inside the hut, or 10 dashes) (player 2026-12-02).",
+   "confidence": "player"
+  },
+  {
    "actor": "VideoConfigMap/Chest_Merchant2",
    "exclusive": true,
    "ignore_level_entry": true,
-   "requires": "Merchant_Chest_Key_Item & @UmbadaIsland",
-   "why": "Mr Quackers (Umbada's yellow chest) on his island outside the hut: Umbada's island (outside the hut): 10 wind dashes (Akunra), or teleport into the hut with a duck figurine and open the hut door from inside with Umbada's Trading Outpost Key (player-confirmed 2026-12-01; flight does not reach it).",
+   "requires": "Merchant_Chest_Key_Item & @UmbadaIsland & Dash>=1",
+   "why": "Mr Quackers (Umbada's yellow chest) on his island outside the hut: Umbada's island (outside the hut): 10 wind dashes (Akunra), or teleport into the hut with a duck figurine and open the hut door from inside with Umbada's Trading Outpost Key (player-confirmed 2026-12-01; flight does not reach it). Needs 1 dash to reach (player 2026-12-02).",
    "confidence": "player"
   },
   {
