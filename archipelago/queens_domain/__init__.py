@@ -2,6 +2,7 @@
 
 Locations, items and rules come from data/world.json, which is generated from the same project data the
 standalone randomizer and the tracker pack use (randomizer/export-ap.mjs)."""
+import re
 from typing import Any, Dict, List, Mapping
 
 from BaseClasses import Item, ItemClassification, Location, LocationProgressType, Region, Tutorial
@@ -11,6 +12,10 @@ from worlds.LauncherComponents import Component, Type, components, launch_subpro
 from .data_loader import world_data
 from .options import QueensDomainOptions
 from .rules import RuleCompiler
+
+# weapon masteries the vanilla route itself needs: kept in logic when masteries are excluded
+_KEEP_MASTERY = re.compile(r"TridentKeyTrident|Master: Trident|FlyingSword")
+_KEEP_MASTERED = re.compile(r"Mastered_(TridentKeyTrident|FlyingSword)$")
 
 GAME = "Queen's Domain"
 
@@ -119,8 +124,10 @@ class QueensDomainWorld(World):
         o = self.options
         if loc["kind"] == "shop" and o.shop == o.shop.option_exclude:
             return True
-        if loc["kind"] == "mastery" and o.masteries == o.masteries.option_exclude:
-            return True
+        if o.masteries == o.masteries.option_exclude and not _KEEP_MASTERY.search(loc["key"] + " " + loc["name"]):
+            # mastery rewards and the shop listings a mastery unlocks; the Trident's and the Flying Sword's stay in
+            if loc["kind"] == "mastery" or any(not _KEEP_MASTERED.match(m) for m in re.findall(r"Mastered_\w+", loc.get("requires") or "")):
+                return True
         if "count_gated" in tags and o.long_quests == o.long_quests.option_exclude:
             return True
         if "hard_fight" in tags and (o.hard_fights == o.hard_fights.option_exclude or (o.hard_fights == o.hard_fights.option_late and loc["depth"] < 0.5)):

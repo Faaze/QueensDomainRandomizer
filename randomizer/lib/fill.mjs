@@ -25,6 +25,8 @@ export function generate(world, options, seed, { trace = false, maxAttempts = 40
   const goalLevels = world.goalLevels[options.goal] ? new Set(world.goalLevels[options.goal]) : null;
   const excluded = matchLocations({ locations: checks }, options.excluded_locations);
   const priority = matchLocations({ locations: checks }, options.priority_locations);
+  const KEEP_MASTERY = /TridentKeyTrident|Master: Trident|FlyingSword/;
+  const masteryGated = req => (String(req || '').match(/Mastered_\w+/g) || []).some(m => !/Mastered_(TridentKeyTrident|FlyingSword)$/.test(m));
   const junk = (l, why) => { if (l.rule !== 'vanilla') { l.rule = 'junk'; l.why.push(why); } };
   for (const l of checks) {
     if (options.shop === 'vanilla' && l.kind === 'shop') { l.rule = 'vanilla'; l.why.push('shop: vanilla'); }
@@ -33,7 +35,9 @@ export function generate(world, options, seed, { trace = false, maxAttempts = 40
     if (options.swap_scope === 'placed' && !modSwaps(l)) { l.rule = 'vanilla'; l.why.push('swap_scope: the mod cannot swap this yet'); }
     if (options.shop === 'junk' && l.kind === 'shop') junk(l, 'shop: junk');
 
-    if (options.masteries === 'junk' && l.kind === 'mastery') junk(l, 'masteries: junk');
+    // masteries out of logic: their rewards, and shop listings a mastery unlocks, hold no progression. The Trident's
+    // (it breaks into a Ruby Trident Head the vanilla route needs) and the Flying Sword's (Akunra) stay in.
+    if (options.masteries === 'junk' && (l.kind === 'mastery' || masteryGated(l.requires)) && !KEEP_MASTERY.test(l.key + ' ' + l.name)) junk(l, 'masteries: junk');
     if (options.long_quests === 'junk' && l.tags.includes('count_gated')) junk(l, 'long quest');
     if (options.hard_fights === 'junk' && l.tags.includes('hard_fight')) junk(l, 'hard fight: junk');
     if (options.hard_fights === 'late' && l.tags.includes('hard_fight') && l.depth < 0.5) junk(l, 'hard fight early in the game');
