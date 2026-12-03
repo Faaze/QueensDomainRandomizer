@@ -438,6 +438,8 @@ end
 local STAND_INS = true
 local STAND_IN_CLASS = "/Game/Items/Consumables/WeaponXPOrb/WeaponXPPotion_Pickup_Bp.WeaponXPPotion_Pickup_Bp_C"
 local STAND_IN_RANGE = 5000            -- cm
+local STAND_IN_LIFT = 40               -- cm above the pedestal's origin
+local STAND_IN_REACH = 120             -- cm, radius of the stand-in's interaction sphere
 local pending_stand_ins = {}           -- pedestal object path -> { key, item }
 local stand_ins = {}                   -- pedestal object path -> { sp = stand-in object path, key }
 local stand_in_paths = {}              -- stand-in object path -> true
@@ -453,8 +455,11 @@ local function make_stand_in(pedestal, path, key, item)
     local cls = stand_in_class()
     if not cls then log("stand-in: pickup class not loaded yet") return false end
     GS = GS or StaticFindObject("/Script/Engine.Default__GameplayStatics")
+    -- under the food, near the floor (the pedestal's origin) rather than at table height, where it floated
     local at = pedestal.PickupGraphics:K2_GetComponentLocation()
-    local xf = { Rotation = { X = 0, Y = 0, Z = 0, W = 1 }, Translation = { X = at.X, Y = at.Y, Z = at.Z }, Scale3D = { X = 1, Y = 1, Z = 1 } }
+    local base = pedestal:K2_GetActorLocation()
+    local z = math.min(at.Z, base.Z + STAND_IN_LIFT)
+    local xf = { Rotation = { X = 0, Y = 0, Z = 0, W = 1 }, Translation = { X = at.X, Y = at.Y, Z = z }, Scale3D = { X = 1, Y = 1, Z = 1 } }
     local actor = GS:BeginDeferredActorSpawnFromClass(pedestal, cls, xf, 1, nil)
     if not actor or not actor:IsValid() then log("stand-in: spawn failed at " .. key) return false end
     local sp = obj_path(actor)
@@ -462,6 +467,9 @@ local function make_stand_in(pedestal, path, key, item)
     actor.TransientPickup = true
     GS:FinishSpawningActor(actor, xf)
     swap_contents(actor, item)
+    -- a generous interaction sphere: the player's interact trace has to hit it, and the stock one is small
+    local okR = pcall(function() actor.InteractCollision:SetSphereRadius(STAND_IN_REACH, true) end)
+    if not okR then log("stand-in: interaction sphere not enlarged at " .. key) end
     pedestal:SetActorHiddenInGame(true)
     pedestal:SetActorEnableCollision(false)
     stand_ins[path] = { sp = sp, key = key, item = item }

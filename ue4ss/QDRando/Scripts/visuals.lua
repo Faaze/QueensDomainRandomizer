@@ -318,7 +318,7 @@ return {
   ["Spear_ItemData"] = "/Game/Items/Weapons/Spear/Spear_Pickup.Spear_Pickup_C:PickupGraphics_GEN_VARIABLE",
   ["SpectralSword_Item"] = "/Game/Items/Weapons/SpectralSword/SpectralSword_Pickup.SpectralSword_Pickup_C:PickupGraphics_GEN_VARIABLE",
   ["SpikeBall"] = "/Game/Items/Weapons/Daggers/SpikeBall/SpikeBall_Pickup.SpikeBall_Pickup_C:PickupGraphics_GEN_VARIABLE",
-  ["SpikedClub_Item"] = "/Game/Items/Weapons/SpikedClub/SpikedClub_Pickup.SpikedClub_Pickup_C:PickupGraphics_GEN_VARIABLE",
+  ["SpikedClub_Item"] = "/Game/Items/Weapons/MorningStar/MorningStar_Pickup.MorningStar_Pickup_C:PickupGraphics_GEN_VARIABLE",
   ["StickyCure"] = "/Game/Items/Consumables/StickyCure/StickyCure_Pickup_Bp.StickyCure_Pickup_Bp_C:PickupGraphics_GEN_VARIABLE",
   ["StickyResistCharm"] = "/Game/Items/Accessories/StickyResistCharm/StickyResistCharm_Pickup.StickyResistCharm_Pickup_C:PickupGraphics_GEN_VARIABLE",
   ["StoneDuckShopUnlock"] = "/Game/Items/KeyItems/ShopProgressionKey/StoneDuckShopUnlock_BP.StoneDuckShopUnlock_BP_C:PickupGraphics_GEN_VARIABLE",

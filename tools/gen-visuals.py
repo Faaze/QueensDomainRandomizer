@@ -19,7 +19,8 @@ MANUAL = {
     # items whose data names no pickup class although one exists
     'KnifeBelt_KeyItem': 'Knifebelt_Pickup_C', 'MagicIceSword_Item': 'MagicIceSword_Pickup_C',
     'TridentKeyTrident_Item': 'TridentKeyTrident_Pickup_C',
-    'Shotgun_Item': '@ElecGun_item',   # the Wave Gun's only model is skeletal: show it as the other energy gun 'TridentKeyTrident_Shop_Item': 'TridentKeyTrident_Shop_Pickup_C',
+    'Shotgun_Item': '@ElecGun_item',   # the Wave Gun's only model is skeletal: show it as the other energy gun
+    'SpikedClub_Item': '@MorningStar_Item',   # skeletal too: show it as the nearest spiked weapon
     'RustedSwordEvolved_Item': '@RustySword_Item', 'WoodClubEvolved_Item': '@WoodClub_Item',
     'BasicSpearEvolved_Item': '@BasicSpear_Item', 'TridentKeyTrident_Shop_Item': '@TridentKeyTrident_Item',
 }
