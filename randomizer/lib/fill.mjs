@@ -161,6 +161,21 @@ export function generate(world, options, seed, { trace = false, maxAttempts = 40
     const k = Object.keys(it.counts || {});
     if (k.length === 1 && k[0] === 'TreasureCoins' && it.classification === 'progression_skip_balancing') it.classification = 'filler';
   }
+  // combat strength (rules.mjs COMBAT): logic never needs more than a few strong weapons, so beyond that a weapon is
+  // only useful; with combat logic off none of them matter. Meals keep counting (they also feed meal tickets).
+  {
+    const keep = options.combat_logic === 'off' ? { WeaponT3: 0, WeaponT2: 0 } : { WeaponT3: 3, WeaponT2: 3 };
+    const used = new Set();
+    for (const x of [...world.locations, ...(world.events || [])]) for (const t of rules.tokensOf(x.requires)) used.add(t);
+    for (const g of Object.values(world.goals || {})) for (const t of rules.tokensOf(g.requires || '')) used.add(t);
+    const onlyCombat = it => (it.grants || []).every(g => g === 'WeaponT2' || g === 'WeaponT3' || !used.has(g));
+    for (const it of makeRng(`${seed}:combat`).shuffle([...pool])) {
+      if (!it.classification?.startsWith('progression') || !onlyCombat(it)) continue;
+      const cls = it.grants.includes('WeaponT3') ? 'WeaponT3' : it.grants.includes('WeaponT2') ? 'WeaponT2' : null;
+      if (!cls) continue;
+      if (keep[cls] > 0) keep[cls]--; else it.classification = 'useful';
+    }
+  }
   const progPool = pool.filter(i => i.classification.startsWith('progression'));
   const usefulPool = pool.filter(i => i.classification === 'useful');
   const fillerPool = pool.filter(i => !i.classification.startsWith('progression') && i.classification !== 'useful');
