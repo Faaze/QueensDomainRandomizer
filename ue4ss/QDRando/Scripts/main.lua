@@ -43,7 +43,7 @@ local shop_level = {}   -- shop entry key -> the duck level (ShopkeepUnlock1-4) 
 local akunra_no_boost = false   -- seed option akunra = no_boost
 local pending_heal = nil        -- set by a death save: heal the respawned player to full
 local heal_tick
-local player_xp, weapon_xp = 1, 1   -- seed options: experience multipliers (read but not applied yet: see the hooks list)
+local player_xp, weapon_xp = 1, 1   -- seed options: experience multipliers (applied by the AddXP / weapon XP hooks)
 local death_save = true         -- seed option death_save: write the save to disk the moment the player dies
 local start_items, seed_name = {}, nil   -- generator seeds: items handed out once at the start (AP sends them through the inbox)
 -- save binding (defined below): the seed only touches the save it was started on
@@ -65,7 +65,7 @@ local function load_seed()
         return (v and v > 0) and v or 1
     end
     player_xp, weapon_xp = mult("player_xp"), mult("weapon_xp")
-    if player_xp ~= 1 or weapon_xp ~= 1 then log(string.format("experience x%s, weapon experience x%s requested: not applied in this version", player_xp, weapon_xp)) end
+    if player_xp ~= 1 or weapon_xp ~= 1 then log(string.format("experience x%s, weapon experience x%s", player_xp, weapon_xp)) end
     seed_name = tostring(seed.seed)
     start_items = seed.slot_data and {} or (seed.start_inventory or {})
     local n, ns, nd, ne, nshop = 0, 0, 0, 0, 0
@@ -818,6 +818,22 @@ local function patch_dialogues()
 end
 
 -- ------------------------------------------------------------------ hooks
+local function xp_bonus(kind, weapon, extra)
+    if not extra or extra <= 0 then return end
+    ExecuteWithDelay(100, function() ExecuteInGameThread(function()
+        local ok, err = pcall(function()
+            local s = active_save()
+            if not s then return end
+            if kind == "player" then s.XPAmount = s.XPAmount + extra return end
+            local done = false
+            s.WeaponXP:ForEach(function(k, v)
+                if not done and k:get():GetFullName() == weapon then v:set(v:get() + extra); done = true end
+            end)
+        end)
+        if not ok then log("xp bonus: " .. tostring(err)) end
+    end) end)
+end
+
 local HOOKS = {
     -- Save on death: FS_PlayerChar:Kill clears the suspend saves and the game then reloads the save on disk, losing
     -- everything picked up since the last rest (and, with Archipelago, items the server already counts as received).
@@ -835,8 +851,18 @@ local HOOKS = {
           end
       end },
     -- experience multipliers (seed options player_xp / weapon_xp): scale the amount before the game adds it
-    -- DISABLED 2026-12-02: with these pre-hooks rewriting the amount, the game hung on the first item picked up.
-    -- Left out until a safer way (adding the extra after the game's own call) has been tested.
+    -- Experience multipliers (seed options player_xp / weapon_xp). The amount is only read, never changed (rewriting
+    -- it inside the call hung the game, 2026-12-02); 0.1 s later the extra is added straight to the save's totals:
+    -- XPAmount for the player, the weapon's WeaponXP entry (Spirit Oil included). A level or weapon level the bonus
+    -- alone reaches shows at the next gain. Tested live at x2, 2026-12-02.
+    { fn = "/Game/Player/FS_PlayerChar.FS_PlayerChar_C:AddXP",
+      pre = function(self, xp) if player_xp ~= 1 and xp then xp_bonus("player", nil, math.floor(xp:get() * (player_xp - 1) + 0.5)) end end },
+    { fn = "/Game/Player/FS_PlayerChar.FS_PlayerChar_C:GrantXPDirectlyToWeapon",
+      pre = function(self, xp, w)
+          if weapon_xp == 1 or not xp or not w then return end
+          local wobj = w:get()
+          if wobj and wobj:IsValid() then xp_bonus("weapon", wobj:GetFullName(), xp:get() * (weapon_xp - 1)) end
+      end },
     { fn = "/Game/Enemies/EnemyBase.EnemyBase_C:Kill",
       pre = function(self, noRewards) if not (noRewards and noRewards:get() == true) then on_kill(self:get()) end end },
     { fn = "/Game/Items/Upgrades/SharedContent/Food_Pedestal_Base.Food_Pedestal_Base_C:Pickup",
