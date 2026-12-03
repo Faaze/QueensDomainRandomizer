@@ -34968,7 +34968,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "filler"
    },
    "x": 5892,
    "y": 46214,
@@ -35016,7 +35016,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "filler"
    },
    "x": 5892,
    "y": 46214,
@@ -35064,7 +35064,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "filler"
    },
    "x": 5892,
    "y": 46214,
@@ -35112,7 +35112,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "filler"
    },
    "x": 5892,
    "y": 46214,
@@ -35160,7 +35160,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "filler"
    },
    "x": 5892,
    "y": 46214,
@@ -35208,7 +35208,7 @@
       1
      ]
     ],
-    "classification": "useful"
+    "classification": "filler"
    },
    "x": 5892,
    "y": 46214,
@@ -43727,7 +43727,7 @@
    "name": "Meal Charm",
    "grants": [],
    "counts": {},
-   "classification": "useful",
+   "classification": "filler",
    "copies": 1,
    "assets": [
     [
@@ -43741,7 +43741,7 @@
    "name": "Egg Charm",
    "grants": [],
    "counts": {},
-   "classification": "useful",
+   "classification": "filler",
    "copies": 1,
    "assets": [
     [
@@ -43755,7 +43755,7 @@
    "name": "Skull Charm",
    "grants": [],
    "counts": {},
-   "classification": "useful",
+   "classification": "filler",
    "copies": 1,
    "assets": [
     [
@@ -43769,7 +43769,7 @@
    "name": "Treasure Charm",
    "grants": [],
    "counts": {},
-   "classification": "useful",
+   "classification": "filler",
    "copies": 1,
    "assets": [
     [
@@ -43783,7 +43783,7 @@
    "name": "Star Charm",
    "grants": [],
    "counts": {},
-   "classification": "useful",
+   "classification": "filler",
    "copies": 1,
    "assets": [
     [
@@ -43797,7 +43797,7 @@
    "name": "Data Charm",
    "grants": [],
    "counts": {},
-   "classification": "useful",
+   "classification": "filler",
    "copies": 1,
    "assets": [
     [

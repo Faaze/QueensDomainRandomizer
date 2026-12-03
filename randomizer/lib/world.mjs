@@ -283,7 +283,7 @@ export function buildWorld(root) {
 
   // ---- the item pool: one entry per vanilla item, identical items merged into copies ----
   const items = new Map();
-  const FILLER_NAME = /^Supplies:|Coin|Herb|Potion|Cure|Panacea|Fruit|capacity|Statuette|Figurine|Bottle|Crab|Watch|Roasted|Grilled|Broiled|Baked|Steamed|Food:|Bug|Pouch/;
+  const FILLER_NAME = /^Supplies:|Coin|Herb|Potion|Cure|Panacea|Fruit|capacity|Statuette|Figurine|Bottle|Crab|Watch|Roasted|Grilled|Broiled|Baked|Steamed|Food:|Bug|Pouch|^(Meal|Egg|Skull|Treasure|Star|Data) Charm$/; // the Mask of Second Sight's finder charms: filler
   const classify = v => {
     // a treasure whose only use is its sell value: counted in bulk for the shop's coin logic
     const ck = Object.keys(v.counts || {});
