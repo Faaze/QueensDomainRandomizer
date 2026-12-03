@@ -86,6 +86,13 @@ python tools/package-release.py               # apworld, tracker pack and the re
 Rebuilding the compiled world (`randomizer/data/world.json`) from the logic also needs data extracted from your
 own copy of the game, which isn't included here.
 
+## AI disclosure
+
+AI tools (Anthropic's Claude) were used in developing this project, mainly to write code and documentation from the
+maintainer's direction. The design, the logic and the decisions about how the randomizer behaves are the
+maintainer's, and every change is reviewed and tested in game before it is published. No game art, audio or other
+assets were created with AI.
+
 ## Credits
 
 - The developers of Queen's Domain
