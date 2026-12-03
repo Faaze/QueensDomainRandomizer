@@ -208,8 +208,7 @@ local function save_given()
 end
 
 -- Items go straight into the inventory through SaveFunctions:AddItemToInventory, the call FS_Cheats:GiveItem makes
--- once the item is loaded. GiveItem itself handed out 2-3x the count asked for (150 -> 300, 50 -> 150 coins,
--- 2026-12-02), cause unknown, so it is not used.
+-- once the item is loaded.
 local function give(entry)
     local sf = StaticFindObject("/Game/Blueprints/SaveSystem/SaveFunctions.Default__SaveFunctions_C")
     local pawn = FindFirstOf("FS_PlayerChar_C")
