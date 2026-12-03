@@ -561,6 +561,16 @@ end
 
 -- runtime pickup class -> the placed pickup whose location it hands out (logic.json "runtime" actors)
 local HANDOVER = { Knight_RustySwordPickup_C = "100_GR/Knight_RustySwordPickup_2" }
+-- story bosses hand their reward over through a dummy NPC that spawns the pickup (not an enemy drop): reward pickup
+-- class -> the boss location. The Necronomicon drops two (Gold Duck + Acid Vial): the location's item goes in the
+-- first, the second is emptied (2026-12-02: the Shrine Guardian still gave its Stone Duck).
+local BOSS_REWARDS = {
+    StoneDuckShopUnlock_BP_C = { "100_GR/ShrinebossSpawner" },
+    SilverDuckShopUnlockKey_BP_C = { "210_AQ_underground/WhaleKingSpawner" },
+    GoldDuckShopUnlockKey_BP_C = { "300_LIB/Necronomicon_Boss_Spawner" },
+    AcidVial_Pickup_C = { "300_LIB/Necronomicon_Boss_Spawner", empty = true },
+    MechDuckShopUnlock_BP_C = { "500_AUT/LargeRobot_Rusted_Spawner_2" },
+}
 -- pickup class a mastery drops -> the weapon whose mastery it is (evolve/<weapon> in the seed)
 local EVOLVE_DROPS = { TridentKey_02_BP_C = "TridentKeyTrident_Item", JarHammerTreasure_Pickup_C = "JarHammer_Item" }
 
@@ -600,6 +610,13 @@ local function on_pickup_spawned(pickup)
     if placed then
         local ok, err = pcall(swap_contents, pickup, placed)
         log(ok and ("hand-over " .. cls .. " swapped") or ("hand-over swap failed: " .. tostring(err)))
+        return
+    end
+    local boss = BOSS_REWARDS[cls]
+    local bitem = boss and placements[boss[1]]
+    if bitem then
+        local ok, err = pcall(swap_contents, pickup, boss.empty and EMPTY or bitem)
+        log(ok and ("boss reward " .. cls .. (boss.empty and " emptied" or (" -> " .. tostring(bitem.name or bitem.item)))) or ("boss reward swap failed: " .. tostring(err)))
         return
     end
     -- masteries that break the weapon and drop their result as a pickup (the Trident drops the Ruby Trident Head, the
@@ -897,12 +914,14 @@ local hooks_left = #HOOKS
 -- After a death save the respawn restores the HP the save held at the moment of death (a sliver). Once the respawned
 -- player has been up for three ticks (the game has finished restoring from the save), heal to full as resting would.
 heal_tick = function()
+    if not pending_heal then return end   -- calls queued while a level loaded can run after the heal is done
     local pawn = FindFirstOf("FS_PlayerChar_C")
     if pawn and pawn:IsValid() and pawn.IsDead == true then pending_heal.was_dead = true end
-    if not pawn or not pawn:IsValid() or pawn.IsDead == true then pending_heal.seen = 0 return end
+    if not pawn or not pawn:IsValid() or pawn.IsDead == true then pending_heal.seen = 0; pending_heal.since = nil return end
     if pawn:GetFullName() == pending_heal.dead and pending_heal.seen == 0 and not pending_heal.was_dead then return end
     pending_heal.seen = pending_heal.seen + 1
-    if pending_heal.seen < 3 then return end
+    pending_heal.since = pending_heal.since or os.time()
+    if pending_heal.seen < 3 or os.time() - pending_heal.since < 2 then return end
     pending_heal = nil
     pawn:HealToFull()
     log("respawned after a death save: healed to full")
