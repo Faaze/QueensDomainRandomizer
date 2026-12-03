@@ -394,6 +394,7 @@ local function on_pedestal_pickup(pedestal)
         pending_pedestal = { item = item, t = os.time(), key = key }
     end
 end
+local is_meal   -- defined with the stand-ins below
 local function on_any_pickup(pickup)   -- pre-hook: runs before the pickup grants anything; true when handled
     if not pending_pedestal or os.time() - pending_pedestal.t > 3 then pending_pedestal = nil return false end
     local spawned, cls = is_runtime_spawn(pickup)
@@ -406,7 +407,8 @@ local function on_any_pickup(pickup)   -- pre-hook: runs before the pickup grant
     if pending_pedestal.used == pickup:GetFullName() then return true end   -- the same food, seen again
     if not pending_pedestal.used then
         pending_pedestal.used = pickup:GetFullName()
-        swap_contents(pickup, pending_pedestal.item, true)   -- the food being eaten keeps its food model
+        -- the food being eaten keeps its food model, unless the seed item is itself a meal: then it shows that meal
+        swap_contents(pickup, pending_pedestal.item, not is_meal(pending_pedestal.item))
         log("meal pedestal " .. pending_pedestal.key .. " swapped (" .. cls .. ")")
         return true
     end
@@ -451,7 +453,7 @@ end
 -- looked up by object path every time.
 local MEAL_ASSETS = { Chicken_Upgrade = true, Clam_Upgrade = true, Fish_Upgrade_Data = true, Lobster_Upgrade = true,
     Meat_Upgrade = true, Pizza_Upgrade = true }
-local function is_meal(item)
+is_meal = function(item)
     for _, a in ipairs(item.assets or {}) do if MEAL_ASSETS[a[1]] then return true end end
     return false
 end
@@ -580,7 +582,8 @@ local function on_pickup_spawned(pickup)
             -- keep the pedestal's own food: its pickup sequence spawns and eats that food's pickup and waits for it
             -- (a seed item's pickup class there froze the player, 2026-12-02). The spawned food gets the seed item
             -- (on_any_pickup); here only the model under the cloche changes.
-            ok = true   -- a meal on a meal pedestal: the pedestal's own food under the cloche is close enough
+            -- a meal on a meal pedestal: show the seed meal's own model under the cloche (fish where the chicken was)
+            ok, err = pcall(set_visual, pickup, item)
         else
             ok, err = pcall(swap_contents, pickup, item)
         end
