@@ -43,7 +43,7 @@ local shop_level = {}   -- shop entry key -> the duck level (ShopkeepUnlock1-4) 
 local akunra_no_boost = false   -- seed option akunra = no_boost
 local pending_heal = nil        -- set by a death save: heal the respawned player to full
 local heal_tick
-local player_xp, weapon_xp = 1, 1   -- seed options: experience multipliers
+local player_xp, weapon_xp = 1, 1   -- seed options: experience multipliers (read but not applied yet: see the hooks list)
 local death_save = true         -- seed option death_save: write the save to disk the moment the player dies
 local start_items, seed_name = {}, nil   -- generator seeds: items handed out once at the start (AP sends them through the inbox)
 -- save binding (defined below): the seed only touches the save it was started on
@@ -65,7 +65,7 @@ local function load_seed()
         return (v and v > 0) and v or 1
     end
     player_xp, weapon_xp = mult("player_xp"), mult("weapon_xp")
-    if player_xp ~= 1 or weapon_xp ~= 1 then log(string.format("experience x%s, weapon experience x%s", player_xp, weapon_xp)) end
+    if player_xp ~= 1 or weapon_xp ~= 1 then log(string.format("experience x%s, weapon experience x%s requested: not applied in this version", player_xp, weapon_xp)) end
     seed_name = tostring(seed.seed)
     start_items = seed.slot_data and {} or (seed.start_inventory or {})
     local n, ns, nd, ne, nshop = 0, 0, 0, 0, 0
@@ -832,10 +832,8 @@ local HOOKS = {
           end
       end },
     -- experience multipliers (seed options player_xp / weapon_xp): scale the amount before the game adds it
-    { fn = "/Game/Player/FS_PlayerChar.FS_PlayerChar_C:AddXP",
-      pre = function(self, xp) if player_xp ~= 1 and xp then xp:set(math.floor(xp:get() * player_xp + 0.5)) end end },
-    { fn = "/Game/Player/FS_PlayerChar.FS_PlayerChar_C:GrantXPDirectlyToWeapon",
-      pre = function(self, xp) if weapon_xp ~= 1 and xp then xp:set(xp:get() * weapon_xp) end end },
+    -- DISABLED 2026-12-02: with these pre-hooks rewriting the amount, the game hung on the first item picked up.
+    -- Left out until a safer way (adding the extra after the game's own call) has been tested.
     { fn = "/Game/Enemies/EnemyBase.EnemyBase_C:Kill",
       pre = function(self, noRewards) if not (noRewards and noRewards:get() == true) then on_kill(self:get()) end end },
     { fn = "/Game/Items/Upgrades/SharedContent/Food_Pedestal_Base.Food_Pedestal_Base_C:Pickup",
