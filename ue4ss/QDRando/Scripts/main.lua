@@ -476,9 +476,14 @@ local function report_pedestal(pedestal, key)
     local f = io.open(DATA_DIR .. "pickups.jsonl", "a")
     if f then f:write(line) f:close() end
 end
+-- where the stand-in would appear (the food's spot), or nil for a pedestal with no real position yet: pedestals in
+-- levels that are loaded but not placed report the world origin, which once put them all "near" the player
 local function placed_at(ped)
+    local function real(v) return v and (math.abs(v.X) + math.abs(v.Y) + math.abs(v.Z)) > 1 end
+    local a = ped:K2_GetActorLocation()
     local v = ped.PickupGraphics and ped.PickupGraphics:K2_GetComponentLocation()
-    return v and (math.abs(v.X) + math.abs(v.Y) + math.abs(v.Z)) > 1
+    if not real(a) or not real(v) then return nil end
+    return { v.X, v.Y, v.Z }
 end
 local function on_stand_in_pickup(pickup)   -- pre-hook on every ItemPickup_Base Pickup
     if not next(stand_in_paths) or not pickup or not pickup:IsValid() then return end
@@ -515,7 +520,7 @@ local function stand_in_tick()
         local ped = find(path)
         if not ped then pending_stand_ins[path] = nil             -- unloaded: NotifyOnNewObject queues it again
         elseif ped.Acquired == true or stand_ins[path] then pending_stand_ins[path] = nil
-        elseif placed_at(ped) and dist(p, pos_of(ped)) < STAND_IN_RANGE then
+        elseif placed_at(ped) and dist(p, placed_at(ped)) < STAND_IN_RANGE then
             pending_stand_ins[path] = nil
             local ok, err = pcall(make_stand_in, ped, path, w.key, w.item)
             if not ok then log("stand-in failed at " .. w.key .. ": " .. tostring(err)) end
