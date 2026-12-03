@@ -27,7 +27,8 @@ def default_data_dir() -> str:
 class LocationMatcher:
     """Maps the mod's log lines to location ids, using the same keys the overlay uses."""
     # runtime copies of placed pickups, logged under their class: Knight Ekonta hands you a copy of his sword
-    ALIASES = {"spawn/Knight_RustySwordPickup_C": "100_GR/Knight_RustySwordPickup_2"}
+    ALIASES = {"spawn/Knight_RustySwordPickup_C": "100_GR/Knight_RustySwordPickup_2",
+               "spawn/TridentKey_02_BP_C": "evolve/TridentKeyTrident_Item"}
 
     def __init__(self):
         data = world_data()

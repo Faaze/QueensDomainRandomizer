@@ -541,6 +541,8 @@ end
 
 -- runtime pickup class -> the placed pickup whose location it hands out (logic.json "runtime" actors)
 local HANDOVER = { Knight_RustySwordPickup_C = "100_GR/Knight_RustySwordPickup_2" }
+-- pickup class a mastery drops -> the weapon whose mastery it is (evolve/<weapon> in the seed)
+local EVOLVE_DROPS = { TridentKey_02_BP_C = "TridentKeyTrident_Item" }
 
 local spawn_queue = {}     -- pickups that loaded before the save's binding was known: object paths
 local function on_pickup_spawned(pickup)
@@ -579,6 +581,16 @@ local function on_pickup_spawned(pickup)
         log(ok and ("hand-over " .. cls .. " swapped") or ("hand-over swap failed: " .. tostring(err)))
         return
     end
+    -- masteries that break the weapon and drop their result as a pickup (the Trident drops the Ruby Trident Head;
+    -- "DoEvo Weapon Swap" never runs for it, 2026-12-02)
+    local weapon = EVOLVE_DROPS[cls]
+    local m = weapon and by_evolve[weapon]
+    if m and m.item and not m.done then
+        m.done = true
+        local ok, err = pcall(swap_contents, pickup, m.item)
+        log(ok and ("mastery drop " .. cls .. " -> " .. tostring(m.item.name or m.item.item)) or ("mastery drop swap failed: " .. tostring(err)))
+        return
+    end
     if try_drop(pickup) then return end
     local list, n = reward_for_class(cls)
     if n ~= 1 or not list[1] then return end      -- several locations share the class: SetUpReward picks
@@ -596,7 +608,8 @@ end
 local function save_fns() return StaticFindObject("/Game/Blueprints/SaveSystem/SaveFunctions.Default__SaveFunctions_C") end
 local function on_evolve(weapon)
     local m = by_evolve[obj_name(weapon)]
-    if not m or not m.item or m.item["local"] == false then return end
+    if not m or not m.item or m.item["local"] == false or m.done then return end
+    m.done = true
     local sf, pawn = save_fns(), FindFirstOf("FS_PlayerChar_C")
     if not sf or not sf:IsValid() then log("mastery: SaveFunctions not found") return end
     for _, a in ipairs(m.vanilla_assets or {}) do

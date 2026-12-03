@@ -64,7 +64,7 @@ function Load-Seed {
 }
 
 # runtime copies of placed pickups, logged under their class: Knight Ekonta hands you a copy of his sword
-$Aliases = @{ "spawn/Knight_RustySwordPickup_C" = "100_GR/Knight_RustySwordPickup_2" }
+$Aliases = @{ "spawn/Knight_RustySwordPickup_C" = "100_GR/Knight_RustySwordPickup_2"; "spawn/TridentKey_02_BP_C" = "evolve/TridentKeyTrident_Item" }
 
 function Match-Line($line) {
     if ($line.kind -eq "npcreward-offered") { return $false }
